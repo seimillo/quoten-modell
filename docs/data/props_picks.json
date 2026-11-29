@@ -2623,7 +2623,22 @@
   "game": "IND @ CHI",
   "commence": "2026-11-29T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "schwächer",
+   "odds": 2.15,
+   "ev": 0.1412,
+   "pSim": 0.4612,
+   "pOut": 0.0,
+   "at": "2026-11-29T00:00+00:00"
+  },
+  "close": {
+   "odds": 2.15,
+   "pMkt": 0.5564,
+   "clv": 0.6692,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
  },
  "1ef1f5b9c8c88c584772f64a0d9a9435|jalen smith|pts|14.5|over": {
   "src": "mittags",
@@ -2663,7 +2678,15 @@
   "game": "IND @ CHI",
   "commence": "2026-11-29T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "Linie jetzt 13.5",
+   "line": 13.5,
+   "odds": 1.87,
+   "ev": 0.1167,
+   "pSim": 0.7417,
+   "at": "2026-11-29T00:00+00:00"
+  }
  },
  "c4b53c6aebbd7b81fd821526ad9503e8|tyrese maxey|pts|29.5|over": {
   "src": "mittags",
@@ -2691,7 +2714,22 @@
   "game": "PHI @ HOU",
   "commence": "2026-11-29T01:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 2.45,
+   "ev": 0.3696,
+   "pSim": 0.7471,
+   "pOut": 0.0,
+   "at": "2026-11-29T00:00+00:00"
+  },
+  "close": {
+   "odds": 2.45,
+   "pMkt": 0.4326,
+   "clv": 0.1031,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
  },
  "c4b53c6aebbd7b81fd821526ad9503e8|vj edgecombe|pts|19.5|over": {
   "src": "mittags",
@@ -2719,7 +2757,22 @@
   "game": "PHI @ HOU",
   "commence": "2026-11-29T01:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 2.6,
+   "ev": 0.2449,
+   "pSim": 0.5316,
+   "pOut": 0.0,
+   "at": "2026-11-29T00:00+00:00"
+  },
+  "close": {
+   "odds": 2.6,
+   "pMkt": 0.3858,
+   "clv": 0.088,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
  },
  "c4b53c6aebbd7b81fd821526ad9503e8|kentavious caldwell pope|pts|9.5|over": {
   "src": "mittags",
@@ -2747,7 +2800,22 @@
   "game": "PHI @ HOU",
   "commence": "2026-11-29T01:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "schwächer",
+   "odds": 2.35,
+   "ev": 0.2105,
+   "pSim": 0.6303,
+   "pOut": 0.45,
+   "at": "2026-11-29T00:00+00:00"
+  },
+  "close": {
+   "odds": 2.35,
+   "pMkt": 0.4377,
+   "clv": 0.0942,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
  },
  "2f2c60fafdc3fd106d71517a9de4f2b1|aj dybantsa|pts|17.5|under": {
   "src": "mittags",
@@ -2814,6 +2882,228 @@
   "game": "OKC @ MIL",
   "commence": "2026-11-29T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 2.7,
+   "ev": 0.1616,
+   "pSim": 0.4793,
+   "pOut": 0.1,
+   "at": "2026-11-29T00:00+00:00"
+  },
+  "close": {
+   "odds": 2.7,
+   "pMkt": 0.4121,
+   "clv": -0.0316,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
+ },
+ "638cefeed67cdd691e1686e024981563|brayden burries|pts|19.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Brayden Burries",
+  "key": "brayden burries",
+  "team": "MIL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 19.5,
+  "side": "over",
+  "odds": 3.35,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6346,
+  "p": 0.4476,
+  "ev": 0.4994,
+  "stake": 0.01,
+  "mean": 23.0,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "OKC @ MIL",
+  "commence": "2026-11-29T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 3.35,
+   "pMkt": 0.3218,
+   "clv": 0.078,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
+ },
+ "638cefeed67cdd691e1686e024981563|myles turner|pts|14.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Myles Turner",
+  "key": "myles turner",
+  "team": "MIL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 3.2,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5556,
+  "p": 0.3969,
+  "ev": 0.2699,
+  "stake": 0.01,
+  "mean": 16.2,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "OKC @ MIL",
+  "commence": "2026-11-29T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 3.2,
+   "pMkt": 0.2901,
+   "clv": -0.0717,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
+ },
+ "c4b53c6aebbd7b81fd821526ad9503e8|anfernee simons|pts|19.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Anfernee Simons",
+  "key": "anfernee simons",
+  "team": "PHI",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 19.5,
+  "side": "over",
+  "odds": 3.1,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.473,
+  "p": 0.4274,
+  "ev": 0.325,
+  "stake": 0.01,
+  "mean": 19.8,
+  "safe": false,
+  "risks": [
+   "Mitspieler Kentavious Caldwell-Pope fraglich"
+  ],
+  "alt": [],
+  "game": "PHI @ HOU",
+  "commence": "2026-11-29T01:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 3.1,
+   "pMkt": 0.3471,
+   "clv": 0.076,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
+ },
+ "1ef1f5b9c8c88c584772f64a0d9a9435|matas buzelis|pts|19.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Matas Buzelis",
+  "key": "matas buzelis",
+  "team": "CHI",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 19.5,
+  "side": "over",
+  "odds": 2.3,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5436,
+  "p": 0.5054,
+  "ev": 0.1625,
+  "stake": 0.01,
+  "mean": 21.1,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "IND @ CHI",
+  "commence": "2026-11-29T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.3,
+   "pMkt": 0.4382,
+   "clv": 0.0079,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
+ },
+ "1ef1f5b9c8c88c584772f64a0d9a9435|andrew nembhard|pts|19.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Andrew Nembhard",
+  "key": "andrew nembhard",
+  "team": "IND",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 19.5,
+  "side": "over",
+  "odds": 3.25,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.3471,
+  "p": 0.3491,
+  "ev": 0.1345,
+  "stake": 0.01,
+  "mean": 17.4,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "IND @ CHI",
+  "commence": "2026-11-29T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 3.25,
+   "pMkt": 0.3498,
+   "clv": 0.1368,
+   "book": "bet365",
+   "at": "2026-11-29T00:00+00:00"
+  }
+ },
+ "1ef1f5b9c8c88c584772f64a0d9a9435|jalen smith|pts|13.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Jalen Smith",
+  "key": "jalen smith",
+  "team": "CHI",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 13.5,
+  "side": "over",
+  "odds": 1.87,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.7417,
+  "p": 0.5972,
+  "ev": 0.1167,
+  "stake": 0.01,
+  "mean": 18.7,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 12.5,
+    "pSim": 0.7857,
+    "p": 0.6412,
+    "minOdds": 1.56
+   },
+   {
+    "line": 14.5,
+    "pSim": 0.6898,
+    "p": 0.5453,
+    "minOdds": 1.83
+   }
+  ],
+  "game": "IND @ CHI",
+  "commence": "2026-11-29T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.87,
+   "pMkt": 0.5,
+   "clv": -0.065,
+   "book": "bwin",
+   "at": "2026-11-29T00:00+00:00"
+  }
  }
 }

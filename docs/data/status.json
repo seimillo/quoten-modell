@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-28T10:02:12.768237+00:00",
  "credits": {
-  "remaining": 341.0,
+  "remaining": 338.0,
   "used_now": 3.0
  },
  "stats": {
@@ -11,7 +11,7 @@
   "brierMarket": 0.2316806775,
   "brierRaw": 0.21752558250000004,
   "clvN": 43,
-  "clvAvg": -0.0268,
+  "clvAvg": -0.0274,
   "clvPos": 0.326,
   "calibration": [
    {
@@ -122,15 +122,15 @@
     "roi": -0.7867
    }
   },
-  "clvPos": 0.5,
-  "bets": 77,
+  "clvPos": 0.534,
+  "bets": 83,
   "settled": 70,
   "profit": -87.97,
   "roi": -0.1257,
   "hit": 0.371,
   "expHit": 0.469,
-  "clv": 0.0082,
-  "clvN": 62
+  "clv": 0.0218,
+  "clvN": 73
  },
  "closeUpdated": "2026-11-28T23:20:23.924980+00:00",
  "closeLog": [
@@ -167,5 +167,30 @@
   "n": {
    "nba": 40
   }
- }
+ },
+ "pregameUpdated": "2026-11-29T00:00:55.120605+00:00",
+ "pregameLog": [
+  "Kalshi KXNBAGAME: 31 Events",
+  "Polymarket nba: 100 Events",
+  "Basketball-Reference Ratings 2027: 30 Teams",
+  "Basketball-Reference Ratings 2026: 30 Teams",
+  "Basketball-Reference Tempo 2027: 31 Teams",
+  "Basketball-Reference Spieler 2027: 487 Einträge",
+  "Basketball-Reference Spieler 2026: 661 Einträge",
+  "ESPN Verletzungen: 108 Einträge",
+  "NBA-Verletzungsbericht 28.11. 19:00 ET: 122 Spieler, 0 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 14 Events, 14 mit Buchmacher-Quoten",
+  "OddsPapi: 904 Spielerwetten-Linien",
+  "OddsPapi: 23 Buchmacher-Einträge an 12 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 18, verworfen 0 · 188 von 250 Abfragen diesen Monat",
+  "Streuung: Markt 13.2, Modell nutzt 14.5352",
+  "NBA: 12 Spiele bewertet, 1 mit Value-Wette",
+  "Basketball-Reference Saisonwerte 2027: 484 Spieler",
+  "Spielerwetten: 959 Linien in 4 Spielen simuliert, 12 ✓",
+  "Spielerwetten vor Spielbeginn: 3 bestätigt, 2 schwächer, 0 zurückziehen, 6 geprüft",
+  "Spielerwetten Schlussquoten: 11",
+  "Push-Nachricht „Spielerwetten vor Spielbeginn“: gesendet",
+  "Abend-Update NBA: 2 Spiele mit geänderter Empfehlung",
+  "Push-Nachricht „Abend-Update: neue ✓-Wetten“: gesendet",
+  "Schlussquoten: 5 Prognosen mit CLV"
+ ]
 }
