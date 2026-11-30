@@ -3260,7 +3260,22 @@
   "game": "MIN @ SAC",
   "commence": "2026-11-30T02:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "schwächer",
+   "odds": 3.65,
+   "ev": 0.2455,
+   "pSim": 0.4026,
+   "pOut": 0.0,
+   "at": "2026-11-30T00:05+00:00"
+  },
+  "close": {
+   "odds": 3.65,
+   "pMkt": 0.3149,
+   "clv": 0.1021,
+   "book": "bet365",
+   "at": "2026-11-30T00:05+00:00"
+  }
  },
  "99e180a053ac5458a110ad902fa0dd6e|deandre hunter|pts|14.5|over": {
   "src": "mittags",
@@ -3288,7 +3303,22 @@
   "game": "MIN @ SAC",
   "commence": "2026-11-30T02:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 1.92,
+   "ev": 0.1184,
+   "pSim": 0.6895,
+   "pOut": 0.0,
+   "at": "2026-11-30T00:05+00:00"
+  },
+  "close": {
+   "odds": 1.92,
+   "pMkt": 0.5164,
+   "clv": 0.0173,
+   "book": "bet365",
+   "at": "2026-11-30T00:05+00:00"
+  }
  },
  "f66a6f648547af78d03e6650d6d7ccc6|jakob poeltl|pts|14.5|over": {
   "src": "mittags",
@@ -3347,5 +3377,234 @@
   "commence": "2026-11-29T23:10:00Z",
   "result": null,
   "value": null
+ },
+ "99e180a053ac5458a110ad902fa0dd6e|emanuel sharp|pts|6.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Emanuel Sharp",
+  "key": "emanuel sharp",
+  "team": "SAC",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 6.5,
+  "side": "under",
+  "odds": 1.87,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6445,
+  "p": 0.5931,
+  "ev": 0.109,
+  "stake": 0.01,
+  "mean": 5.7,
+  "safe": false,
+  "risks": [
+   "Gegner Rudy Gobert fraglich"
+  ],
+  "alt": [
+   {
+    "line": 5.5,
+    "pSim": 0.5491,
+    "p": 0.4977,
+    "minOdds": 2.01
+   },
+   {
+    "line": 7.5,
+    "pSim": 0.7256,
+    "p": 0.6742,
+    "minOdds": 1.48
+   }
+  ],
+  "game": "MIN @ SAC",
+  "commence": "2026-11-30T02:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.87,
+   "pMkt": 0.5,
+   "clv": -0.065,
+   "book": "bwin",
+   "at": "2026-11-30T00:05+00:00"
+  }
+ },
+ "99e180a053ac5458a110ad902fa0dd6e|terrence shannon|pts|15.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Terrence Shannon Jr.",
+  "key": "terrence shannon",
+  "team": "MIN",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 15.5,
+  "side": "under",
+  "odds": 2.2,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.5521,
+  "p": 0.5035,
+  "ev": 0.1077,
+  "stake": 0.01,
+  "mean": 15.4,
+  "safe": false,
+  "risks": [
+   "Mitspieler Rudy Gobert fraglich"
+  ],
+  "alt": [
+   {
+    "line": 14.5,
+    "pSim": 0.4932,
+    "p": 0.4446,
+    "minOdds": 2.25
+   },
+   {
+    "line": 16.5,
+    "pSim": 0.6131,
+    "p": 0.5645,
+    "minOdds": 1.77
+   }
+  ],
+  "game": "MIN @ SAC",
+  "commence": "2026-11-30T02:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.2,
+   "pMkt": 0.4156,
+   "clv": -0.0857,
+   "book": "bwin",
+   "at": "2026-11-30T00:05+00:00"
+  }
+ },
+ "077041bb6b66ea722682979bcf86f66e|rui hachimura|pts|13.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Rui Hachimura",
+  "key": "rui hachimura",
+  "team": "LAC",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 13.5,
+  "side": "under",
+  "odds": 1.87,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6209,
+  "p": 0.5779,
+  "ev": 0.0806,
+  "stake": 0.01,
+  "mean": 12.3,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 12.5,
+    "pSim": 0.5618,
+    "p": 0.5188,
+    "minOdds": 1.93
+   },
+   {
+    "line": 14.5,
+    "pSim": 0.6858,
+    "p": 0.6428,
+    "minOdds": 1.56
+   }
+  ],
+  "game": "LAC @ GSW",
+  "commence": "2026-11-30T01:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.87,
+   "pMkt": 0.5,
+   "clv": -0.065,
+   "book": "bwin",
+   "at": "2026-11-30T00:05+00:00"
+  }
+ },
+ "077041bb6b66ea722682979bcf86f66e|draymond green|pts|5.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Draymond Green",
+  "key": "draymond green",
+  "team": "GSW",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 5.5,
+  "side": "under",
+  "odds": 1.98,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.577,
+  "p": 0.5373,
+  "ev": 0.0639,
+  "stake": 0.01,
+  "mean": 5.5,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 4.5,
+    "pSim": 0.4706,
+    "p": 0.4309,
+    "minOdds": 2.32
+   },
+   {
+    "line": 6.5,
+    "pSim": 0.6727,
+    "p": 0.633,
+    "minOdds": 1.58
+   }
+  ],
+  "game": "LAC @ GSW",
+  "commence": "2026-11-30T01:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.98,
+   "pMkt": 0.4655,
+   "clv": -0.0783,
+   "book": "Betano",
+   "at": "2026-11-30T00:05+00:00"
+  }
+ },
+ "077041bb6b66ea722682979bcf86f66e|charles bassey|reb|7.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Charles Bassey",
+  "key": "charles bassey",
+  "team": "GSW",
+  "stat": "reb",
+  "statName": "Rebounds",
+  "line": 7.5,
+  "side": "under",
+  "odds": 1.95,
+  "book": "op_888sport",
+  "bookName": "888sport",
+  "pSim": 0.588,
+  "p": 0.5425,
+  "ev": 0.0579,
+  "stake": 0.01,
+  "mean": 7.1,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 6.5,
+    "pSim": 0.4683,
+    "p": 0.4228,
+    "minOdds": 2.37
+   },
+   {
+    "line": 8.5,
+    "pSim": 0.6919,
+    "p": 0.6464,
+    "minOdds": 1.55
+   }
+  ],
+  "game": "LAC @ GSW",
+  "commence": "2026-11-30T01:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.95,
+   "pMkt": 0.4602,
+   "clv": -0.1026,
+   "book": "888sport",
+   "at": "2026-11-30T00:05+00:00"
+  }
  }
 }
