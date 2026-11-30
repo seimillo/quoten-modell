@@ -3681,5 +3681,177 @@
   "commence": "2026-12-01T00:40:00Z",
   "result": null,
   "value": null
+ },
+ "31e81e4a50181633553a1cc4f91472de|payton pritchard|pts|14.5|under": {
+  "src": "mittags",
+  "player": "Payton Pritchard",
+  "key": "payton pritchard",
+  "team": "BOS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "under",
+  "odds": 1.91,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6203,
+  "p": 0.5763,
+  "ev": 0.1007,
+  "stake": 0.01,
+  "mean": 13.4,
+  "safe": false,
+  "risks": [
+   "Verletzungsbericht des Teams fehlt noch"
+  ],
+  "alt": [
+   {
+    "line": 13.5,
+    "pSim": 0.5551,
+    "p": 0.5111,
+    "minOdds": 1.96
+   },
+   {
+    "line": 15.5,
+    "pSim": 0.6736,
+    "p": 0.6296,
+    "minOdds": 1.59
+   }
+  ],
+  "game": "BOS @ DAL",
+  "commence": "2026-12-01T01:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "31e81e4a50181633553a1cc4f91472de|derrick white|pts|13.5|under": {
+  "src": "mittags",
+  "player": "Derrick White",
+  "key": "derrick white",
+  "team": "BOS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 13.5,
+  "side": "under",
+  "odds": 1.91,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6165,
+  "p": 0.5738,
+  "ev": 0.0959,
+  "stake": 0.01,
+  "mean": 12.5,
+  "safe": false,
+  "risks": [
+   "Verletzungsbericht des Teams fehlt noch"
+  ],
+  "alt": [
+   {
+    "line": 12.5,
+    "pSim": 0.5537,
+    "p": 0.5109,
+    "minOdds": 1.96
+   },
+   {
+    "line": 14.5,
+    "pSim": 0.6773,
+    "p": 0.6345,
+    "minOdds": 1.58
+   }
+  ],
+  "game": "BOS @ DAL",
+  "commence": "2026-12-01T01:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "31e81e4a50181633553a1cc4f91472de|jayson tatum|pts|27.5|under": {
+  "src": "mittags",
+  "player": "Jayson Tatum",
+  "key": "jayson tatum",
+  "team": "BOS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 27.5,
+  "side": "under",
+  "odds": 1.91,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6741,
+  "p": 0.5556,
+  "ev": 0.0613,
+  "stake": 0.01,
+  "mean": 24.4,
+  "safe": false,
+  "risks": [
+   "Verletzungsbericht des Teams fehlt noch"
+  ],
+  "alt": [
+   {
+    "line": 26.5,
+    "pSim": 0.6309,
+    "p": 0.5124,
+    "minOdds": 1.95
+   },
+   {
+    "line": 28.5,
+    "pSim": 0.7102,
+    "p": 0.5917,
+    "minOdds": 1.69
+   }
+  ],
+  "game": "BOS @ DAL",
+  "commence": "2026-12-01T01:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "d9f21ab3a43255f67dd938ca8cb7fed9|reed sheppard|pts|9.5|over": {
+  "src": "mittags",
+  "player": "Reed Sheppard",
+  "key": "reed sheppard",
+  "team": "HOU",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 3.05,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4146,
+  "p": 0.3786,
+  "ev": 0.1547,
+  "stake": 0.01,
+  "mean": 9.1,
+  "safe": false,
+  "risks": [
+   "Verletzungsbericht des Gegners fehlt noch"
+  ],
+  "alt": [],
+  "game": "LAL @ HOU",
+  "commence": "2026-12-01T00:40:00Z",
+  "result": null,
+  "value": null
+ },
+ "c0731b6c03ea0b01b78ee4293d1f0b9c|shai gilgeous alexander|pts|34.5|over": {
+  "src": "mittags",
+  "player": "Shai Gilgeous-Alexander",
+  "key": "shai gilgeous alexander",
+  "team": "OKC",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 34.5,
+  "side": "over",
+  "odds": 2.6,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4648,
+  "p": 0.4297,
+  "ev": 0.1173,
+  "stake": 0.01,
+  "mean": 34.5,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "OKC @ BKN",
+  "commence": "2026-12-01T00:40:00Z",
+  "result": null,
+  "value": null
  }
 }

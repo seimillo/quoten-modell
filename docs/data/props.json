@@ -1,7 +1,4141 @@
 {
- "updated": "2026-11-30T07:45:23.077799+00:00",
+ "updated": "2026-11-30T10:37:33.044734+00:00",
  "mode": "mittags",
  "games": [
+  {
+   "id": "31e81e4a50181633553a1cc4f91472de",
+   "commence": "2026-12-01T01:10:00Z",
+   "label": "BOS @ DAL",
+   "simSummary": {
+    "DAL|daniel gafford": {
+     "pts": [
+      9.16,
+      5.0,
+      12.0
+     ],
+     "reb": [
+      6.33,
+      4.0,
+      8.0
+     ],
+     "ast": [
+      1.81,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.07,
+      0.0,
+      0.0
+     ]
+    },
+    "DAL|pj washington": {
+     "pts": [
+      12.15,
+      8.0,
+      16.0
+     ],
+     "reb": [
+      6.53,
+      4.0,
+      9.0
+     ],
+     "ast": [
+      1.36,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.56,
+      0.0,
+      2.0
+     ]
+    },
+    "DAL|cooper flagg": {
+     "pts": [
+      23.72,
+      17.0,
+      29.0
+     ],
+     "reb": [
+      7.28,
+      5.0,
+      9.0
+     ],
+     "ast": [
+      6.54,
+      4.0,
+      9.0
+     ],
+     "fg3m": [
+      1.4,
+      0.0,
+      2.0
+     ]
+    },
+    "DAL|max christie": {
+     "pts": [
+      4.1,
+      2.0,
+      6.0
+     ],
+     "reb": [
+      1.57,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.74,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.71,
+      0.0,
+      1.0
+     ]
+    },
+    "DAL|naji marshall": {
+     "pts": [
+      11.68,
+      7.0,
+      15.0
+     ],
+     "reb": [
+      3.39,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      3.59,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      0.91,
+      0.0,
+      1.0
+     ]
+    },
+    "DAL|morez johnson": {
+     "pts": [
+      6.87,
+      4.0,
+      9.0
+     ],
+     "reb": [
+      5.34,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      1.75,
+      0.0,
+      3.0
+     ],
+     "fg3m": [
+      0.37,
+      0.0,
+      1.0
+     ]
+    },
+    "DAL|zaccharie risacher": {
+     "pts": [
+      9.15,
+      5.0,
+      12.0
+     ],
+     "reb": [
+      4.99,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      1.25,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.1,
+      0.0,
+      2.0
+     ]
+    },
+    "DAL|moussa cisse": {
+     "pts": [
+      0.8,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.4,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.21,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.08,
+      0.0,
+      0.0
+     ]
+    },
+    "DAL|walter clayton": {
+     "pts": [
+      9.13,
+      5.0,
+      12.0
+     ],
+     "reb": [
+      3.07,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      4.33,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      1.38,
+      0.0,
+      2.0
+     ]
+    },
+    "DAL|kyrie irving": {
+     "pts": [
+      21.05,
+      15.0,
+      26.0
+     ],
+     "reb": [
+      4.5,
+      3.0,
+      6.0
+     ],
+     "ast": [
+      5.07,
+      3.0,
+      7.0
+     ],
+     "fg3m": [
+      2.85,
+      1.0,
+      4.0
+     ]
+    },
+    "DAL|santi aldama": {
+     "pts": [
+      5.76,
+      3.0,
+      8.0
+     ],
+     "reb": [
+      2.92,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      1.12,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.64,
+      0.0,
+      1.0
+     ]
+    },
+    "BOS|jayson tatum": {
+     "pts": [
+      24.39,
+      18.0,
+      30.0
+     ],
+     "reb": [
+      7.91,
+      5.0,
+      10.0
+     ],
+     "ast": [
+      6.12,
+      4.0,
+      8.0
+     ],
+     "fg3m": [
+      2.75,
+      1.0,
+      4.0
+     ]
+    },
+    "BOS|neemias queta": {
+     "pts": [
+      10.41,
+      6.0,
+      14.0
+     ],
+     "reb": [
+      8.22,
+      6.0,
+      10.0
+     ],
+     "ast": [
+      1.96,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.18,
+      0.0,
+      0.0
+     ]
+    },
+    "BOS|derrick white": {
+     "pts": [
+      12.47,
+      8.0,
+      16.0
+     ],
+     "reb": [
+      3.38,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      4.53,
+      3.0,
+      6.0
+     ],
+     "fg3m": [
+      1.85,
+      1.0,
+      3.0
+     ]
+    },
+    "BOS|baylor scheierman": {
+     "pts": [
+      5.11,
+      2.0,
+      7.0
+     ],
+     "reb": [
+      3.43,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      1.35,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.13,
+      0.0,
+      2.0
+     ]
+    },
+    "BOS|hugo gonzalez": {
+     "pts": [
+      4.11,
+      2.0,
+      6.0
+     ],
+     "reb": [
+      3.21,
+      2.0,
+      4.0
+     ],
+     "ast": [
+      0.6,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.58,
+      0.0,
+      1.0
+     ]
+    },
+    "BOS|sam hauser": {
+     "pts": [
+      8.32,
+      5.0,
+      11.0
+     ],
+     "reb": [
+      3.34,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      1.26,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      2.27,
+      1.0,
+      3.0
+     ]
+    },
+    "BOS|chris cenac": {
+     "pts": [
+      2.19,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      1.77,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      0.47,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.18,
+      0.0,
+      0.0
+     ]
+    },
+    "BOS|luka garza": {
+     "pts": [
+      6.59,
+      3.0,
+      9.0
+     ],
+     "reb": [
+      3.44,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      1.17,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.8,
+      0.0,
+      1.0
+     ]
+    },
+    "BOS|mitchell robinson": {
+     "pts": [
+      2.41,
+      1.0,
+      4.0
+     ],
+     "reb": [
+      3.11,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.4,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "BOS|mike conley": {
+     "pts": [
+      1.31,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      0.47,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.65,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.29,
+      0.0,
+      0.0
+     ]
+    },
+    "BOS|payton pritchard": {
+     "pts": [
+      13.38,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      3.32,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      4.09,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      2.2,
+      1.0,
+      3.0
+     ]
+    },
+    "BOS|ron harper": {
+     "pts": [
+      2.29,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      0.82,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.4,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.49,
+      0.0,
+      1.0
+     ]
+    },
+    "BOS|jordan walsh": {
+     "pts": [
+      3.05,
+      1.0,
+      4.0
+     ],
+     "reb": [
+      2.2,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      0.41,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.45,
+      0.0,
+      1.0
+     ]
+    },
+    "BOS|paul george": {
+     "pts": [
+      17.53,
+      12.0,
+      22.0
+     ],
+     "reb": [
+      5.12,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      3.59,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      2.85,
+      1.0,
+      4.0
+     ]
+    }
+   },
+   "home": "Dallas Mavericks",
+   "away": "Boston Celtics",
+   "nProps": 20,
+   "props": [
+    {
+     "player": "Payton Pritchard",
+     "key": "payton pritchard",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "under",
+     "odds": 1.91,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.4,
+     "median": 13.0,
+     "expMin": 27.8,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.6203,
+     "pMkt": 0.4881,
+     "p": 0.5763,
+     "ev": 0.1007,
+     "w": 0.667,
+     "evRaw": 0.1848,
+     "value": true,
+     "stake": 0.01,
+     "checkApp": false,
+     "alt": [
+      {
+       "line": 13.5,
+       "pSim": 0.5551,
+       "p": 0.5111,
+       "minOdds": 1.96
+      },
+      {
+       "line": 15.5,
+       "pSim": 0.6736,
+       "p": 0.6296,
+       "minOdds": 1.59
+      }
+     ],
+     "risks": [
+      "Verletzungsbericht des Teams fehlt noch"
+     ],
+     "safe": false
+    },
+    {
+     "player": "Derrick White",
+     "key": "derrick white",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 13.5,
+     "side": "under",
+     "odds": 1.91,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.5,
+     "median": 12.0,
+     "expMin": 28.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.6165,
+     "pMkt": 0.4881,
+     "p": 0.5738,
+     "ev": 0.0959,
+     "w": 0.667,
+     "evRaw": 0.1775,
+     "value": true,
+     "stake": 0.01,
+     "checkApp": false,
+     "alt": [
+      {
+       "line": 12.5,
+       "pSim": 0.5537,
+       "p": 0.5109,
+       "minOdds": 1.96
+      },
+      {
+       "line": 14.5,
+       "pSim": 0.6773,
+       "p": 0.6345,
+       "minOdds": 1.58
+      }
+     ],
+     "risks": [
+      "Verletzungsbericht des Teams fehlt noch"
+     ],
+     "safe": false
+    },
+    {
+     "player": "Jayson Tatum",
+     "key": "jayson tatum",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 27.5,
+     "side": "under",
+     "odds": 1.91,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 24.4,
+     "median": 24.0,
+     "expMin": 33.3,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.6741,
+     "pMkt": 0.4881,
+     "p": 0.5556,
+     "ev": 0.0613,
+     "w": 0.363,
+     "evRaw": 0.2875,
+     "value": true,
+     "stake": 0.01,
+     "checkApp": false,
+     "alt": [
+      {
+       "line": 26.5,
+       "pSim": 0.6309,
+       "p": 0.5124,
+       "minOdds": 1.95
+      },
+      {
+       "line": 28.5,
+       "pSim": 0.7102,
+       "p": 0.5917,
+       "minOdds": 1.69
+      }
+     ],
+     "risks": [
+      "Verletzungsbericht des Teams fehlt noch"
+     ],
+     "safe": false
+    },
+    {
+     "player": "Neemias Queta",
+     "key": "neemias queta",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "under",
+     "odds": 1.95,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 10.4,
+     "median": 10.0,
+     "expMin": 24.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5663,
+     "pMkt": 0.4779,
+     "p": 0.4986,
+     "ev": -0.0278,
+     "w": 0.234,
+     "evRaw": 0.1043
+    },
+    {
+     "player": "P.J. Washington",
+     "key": "pj washington",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.1,
+     "median": 11.0,
+     "expMin": 29.3,
+     "pOut": 0.1,
+     "gp": 11,
+     "pSim": 0.564,
+     "pMkt": 0.5221,
+     "p": 0.533,
+     "ev": -0.0406,
+     "w": 0.26,
+     "evRaw": 0.0152
+    },
+    {
+     "player": "Kyrie Irving",
+     "key": "kyrie irving",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 19.5,
+     "side": "over",
+     "odds": 1.91,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 21.1,
+     "median": 20.0,
+     "expMin": 35.7,
+     "pOut": 0.1,
+     "gp": 10,
+     "pSim": 0.5381,
+     "pMkt": 0.4881,
+     "p": 0.5011,
+     "ev": -0.0429,
+     "w": 0.26,
+     "evRaw": 0.0277
+    },
+    {
+     "player": "Paul George",
+     "key": "paul george",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 17.5,
+     "side": "under",
+     "odds": 1.83,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 17.5,
+     "median": 17.0,
+     "expMin": 28.5,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.5378,
+     "pMkt": 0.5119,
+     "p": 0.5186,
+     "ev": -0.051,
+     "w": 0.26,
+     "evRaw": -0.0158
+    },
+    {
+     "player": "Cooper Flagg",
+     "key": "cooper flagg",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "over",
+     "odds": 1.91,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 23.7,
+     "median": 23.0,
+     "expMin": 37.9,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5179,
+     "pMkt": 0.4881,
+     "p": 0.4959,
+     "ev": -0.0529,
+     "w": 0.26,
+     "evRaw": -0.0108
+    },
+    {
+     "player": "Daniel Gafford",
+     "key": "daniel gafford",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 8.5,
+     "side": "over",
+     "odds": 2.1,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.2,
+     "median": 8.0,
+     "expMin": 23.9,
+     "pOut": 0.45,
+     "gp": 13,
+     "pSim": 0.4955,
+     "pMkt": 0.4363,
+     "p": 0.4502,
+     "ev": -0.0547,
+     "w": 0.234,
+     "evRaw": 0.0405
+    },
+    {
+     "player": "Naji Marshall",
+     "key": "naji marshall",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "over",
+     "odds": 1.78,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 11.7,
+     "median": 11.0,
+     "expMin": 26.8,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5243,
+     "pMkt": 0.5254,
+     "p": 0.5251,
+     "ev": -0.0653,
+     "w": 0.26,
+     "evRaw": -0.0667
+    },
+    {
+     "player": "Naji Marshall",
+     "key": "naji marshall",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "under",
+     "odds": 1.95,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 11.7,
+     "median": 11.0,
+     "expMin": 26.8,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4757,
+     "pMkt": 0.4746,
+     "p": 0.4749,
+     "ev": -0.074,
+     "w": 0.26,
+     "evRaw": -0.0724
+    },
+    {
+     "player": "Cooper Flagg",
+     "key": "cooper flagg",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "under",
+     "odds": 1.83,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 23.7,
+     "median": 23.0,
+     "expMin": 37.9,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4821,
+     "pMkt": 0.5119,
+     "p": 0.5041,
+     "ev": -0.0775,
+     "w": 0.26,
+     "evRaw": -0.1178
+    },
+    {
+     "player": "Paul George",
+     "key": "paul george",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 17.5,
+     "side": "over",
+     "odds": 1.91,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 17.5,
+     "median": 17.0,
+     "expMin": 28.5,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.4622,
+     "pMkt": 0.4881,
+     "p": 0.4814,
+     "ev": -0.0805,
+     "w": 0.26,
+     "evRaw": -0.1172
+    },
+    {
+     "player": "Daniel Gafford",
+     "key": "daniel gafford",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 8.5,
+     "side": "under",
+     "odds": 1.67,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.2,
+     "median": 8.0,
+     "expMin": 23.9,
+     "pOut": 0.45,
+     "gp": 13,
+     "pSim": 0.5045,
+     "pMkt": 0.5637,
+     "p": 0.5498,
+     "ev": -0.0818,
+     "w": 0.234,
+     "evRaw": -0.1575
+    },
+    {
+     "player": "Kyrie Irving",
+     "key": "kyrie irving",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 19.5,
+     "side": "under",
+     "odds": 1.83,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 21.1,
+     "median": 20.0,
+     "expMin": 35.7,
+     "pOut": 0.1,
+     "gp": 10,
+     "pSim": 0.4619,
+     "pMkt": 0.5119,
+     "p": 0.4989,
+     "ev": -0.0871,
+     "w": 0.26,
+     "evRaw": -0.1546
+    },
+    {
+     "player": "P.J. Washington",
+     "key": "pj washington",
+     "team": "DAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "under",
+     "odds": 1.95,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.1,
+     "median": 11.0,
+     "expMin": 29.3,
+     "pOut": 0.1,
+     "gp": 11,
+     "pSim": 0.436,
+     "pMkt": 0.4779,
+     "p": 0.467,
+     "ev": -0.0893,
+     "w": 0.26,
+     "evRaw": -0.1498
+    },
+    {
+     "player": "Neemias Queta",
+     "key": "neemias queta",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 10.4,
+     "median": 10.0,
+     "expMin": 24.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4337,
+     "pMkt": 0.5221,
+     "p": 0.5014,
+     "ev": -0.0974,
+     "w": 0.234,
+     "evRaw": -0.2193
+    },
+    {
+     "player": "Jayson Tatum",
+     "key": "jayson tatum",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 27.5,
+     "side": "over",
+     "odds": 1.83,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 24.4,
+     "median": 24.0,
+     "expMin": 33.3,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.3259,
+     "pMkt": 0.5119,
+     "p": 0.4444,
+     "ev": -0.1868,
+     "w": 0.363,
+     "evRaw": -0.4036
+    },
+    {
+     "player": "Derrick White",
+     "key": "derrick white",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 13.5,
+     "side": "over",
+     "odds": 1.83,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.5,
+     "median": 12.0,
+     "expMin": 28.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.3835,
+     "pMkt": 0.5119,
+     "p": 0.4262,
+     "ev": -0.22,
+     "w": 0.667,
+     "evRaw": -0.2982
+    },
+    {
+     "player": "Payton Pritchard",
+     "key": "payton pritchard",
+     "team": "BOS",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "over",
+     "odds": 1.83,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.4,
+     "median": 13.0,
+     "expMin": 27.8,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.3797,
+     "pMkt": 0.5119,
+     "p": 0.4237,
+     "ev": -0.2246,
+     "w": 0.667,
+     "evRaw": -0.3051
+    }
+   ],
+   "links": {
+    "op_bet365": "https://www.bet365.de/",
+    "op_bwin": "https://sports.bwin.de/en/sports/events/20131934"
+   }
+  },
+  {
+   "id": "de9f19b83a0f6edafafcecfa5b541362",
+   "commence": "2026-12-01T00:10:00Z",
+   "label": "DEN @ DET",
+   "simSummary": {
+    "DET|duncan robinson": {
+     "pts": [
+      13.84,
+      9.0,
+      18.0
+     ],
+     "reb": [
+      2.02,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      2.06,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      3.1,
+      1.0,
+      4.0
+     ]
+    },
+    "DET|john collins": {
+     "pts": [
+      10.94,
+      7.0,
+      14.0
+     ],
+     "reb": [
+      4.87,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      0.78,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      1.32,
+      0.0,
+      2.0
+     ]
+    },
+    "DET|paul reed": {
+     "pts": [
+      11.91,
+      8.0,
+      15.0
+     ],
+     "reb": [
+      6.76,
+      4.0,
+      9.0
+     ],
+     "ast": [
+      2.17,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.38,
+      0.0,
+      1.0
+     ]
+    },
+    "DET|cade cunningham": {
+     "pts": [
+      21.03,
+      15.0,
+      26.0
+     ],
+     "reb": [
+      4.65,
+      3.0,
+      6.0
+     ],
+     "ast": [
+      8.07,
+      5.0,
+      10.0
+     ],
+     "fg3m": [
+      1.81,
+      1.0,
+      3.0
+     ]
+    },
+    "DET|ausar thompson": {
+     "pts": [
+      10.78,
+      7.0,
+      14.0
+     ],
+     "reb": [
+      7.31,
+      5.0,
+      9.0
+     ],
+     "ast": [
+      5.18,
+      3.0,
+      7.0
+     ],
+     "fg3m": [
+      0.03,
+      0.0,
+      0.0
+     ]
+    },
+    "DET|tolu smith": {
+     "pts": [
+      0.53,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.33,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.1,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.04,
+      0.0,
+      0.0
+     ]
+    },
+    "DET|ronald holland": {
+     "pts": [
+      4.7,
+      2.0,
+      7.0
+     ],
+     "reb": [
+      2.52,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.88,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.79,
+      0.0,
+      1.0
+     ]
+    },
+    "DET|javonte green": {
+     "pts": [
+      7.5,
+      4.0,
+      10.0
+     ],
+     "reb": [
+      3.01,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.61,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      1.35,
+      0.0,
+      2.0
+     ]
+    },
+    "DET|kevin huerter": {
+     "pts": [
+      11.4,
+      7.0,
+      15.0
+     ],
+     "reb": [
+      3.4,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      3.43,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      1.66,
+      0.0,
+      2.0
+     ]
+    },
+    "DET|chaz lanier": {
+     "pts": [
+      2.59,
+      1.0,
+      4.0
+     ],
+     "reb": [
+      0.71,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.36,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.56,
+      0.0,
+      1.0
+     ]
+    },
+    "DET|daniss jenkins": {
+     "pts": [
+      14.85,
+      10.0,
+      19.0
+     ],
+     "reb": [
+      3.7,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      5.83,
+      3.0,
+      8.0
+     ],
+     "fg3m": [
+      2.13,
+      1.0,
+      3.0
+     ]
+    },
+    "DET|elijah harkless": {
+     "pts": [
+      2.2,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      0.66,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      1.22,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.28,
+      0.0,
+      0.0
+     ]
+    },
+    "DET|isaiah joe": {
+     "pts": [
+      13.72,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      2.54,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      1.68,
+      0.0,
+      3.0
+     ],
+     "fg3m": [
+      3.06,
+      1.0,
+      4.0
+     ]
+    },
+    "DEN|aaron gordon": {
+     "pts": [
+      12.36,
+      8.0,
+      16.0
+     ],
+     "reb": [
+      5.39,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      2.43,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      1.09,
+      0.0,
+      2.0
+     ]
+    },
+    "DEN|cameron johnson": {
+     "pts": [
+      12.06,
+      8.0,
+      15.0
+     ],
+     "reb": [
+      3.76,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      2.4,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      1.79,
+      0.0,
+      3.0
+     ]
+    },
+    "DEN|nikola jokic": {
+     "pts": [
+      23.04,
+      17.0,
+      28.0
+     ],
+     "reb": [
+      10.98,
+      8.0,
+      14.0
+     ],
+     "ast": [
+      8.25,
+      6.0,
+      11.0
+     ],
+     "fg3m": [
+      1.31,
+      0.0,
+      2.0
+     ]
+    },
+    "DEN|jamal murray": {
+     "pts": [
+      23.92,
+      18.0,
+      29.0
+     ],
+     "reb": [
+      4.84,
+      3.0,
+      6.0
+     ],
+     "ast": [
+      5.7,
+      4.0,
+      8.0
+     ],
+     "fg3m": [
+      2.71,
+      1.0,
+      4.0
+     ]
+    },
+    "DEN|christian braun": {
+     "pts": [
+      12.53,
+      8.0,
+      16.0
+     ],
+     "reb": [
+      4.75,
+      3.0,
+      6.0
+     ],
+     "ast": [
+      2.61,
+      1.0,
+      4.0
+     ],
+     "fg3m": [
+      1.36,
+      0.0,
+      2.0
+     ]
+    },
+    "DEN|alpha diallo": {
+     "pts": [
+      0.2,
+      0.0,
+      0.0
+     ],
+     "reb": [
+      0.1,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.06,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.02,
+      0.0,
+      0.0
+     ]
+    },
+    "DEN|marvin bagley": {
+     "pts": [
+      5.47,
+      3.0,
+      8.0
+     ],
+     "reb": [
+      3.57,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      0.65,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.2,
+      0.0,
+      0.0
+     ]
+    },
+    "DEN|trevon brazile": {
+     "pts": [
+      4.51,
+      2.0,
+      6.0
+     ],
+     "reb": [
+      3.54,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      0.4,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.51,
+      0.0,
+      1.0
+     ]
+    },
+    "DEN|demar derozan": {
+     "pts": [
+      9.92,
+      6.0,
+      13.0
+     ],
+     "reb": [
+      2.01,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      2.4,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.27,
+      0.0,
+      0.0
+     ]
+    },
+    "DEN|tyus jones": {
+     "pts": [
+      1.72,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      0.65,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      1.46,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.27,
+      0.0,
+      0.0
+     ]
+    },
+    "DEN|zeke nnaji": {
+     "pts": [
+      0.11,
+      0.0,
+      0.0
+     ],
+     "reb": [
+      0.09,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.02,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.01,
+      0.0,
+      0.0
+     ]
+    },
+    "DEN|daron holmes": {
+     "pts": [
+      0.18,
+      0.0,
+      0.0
+     ],
+     "reb": [
+      0.08,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.06,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.02,
+      0.0,
+      0.0
+     ]
+    },
+    "DEN|ryan nembhard": {
+     "pts": [
+      0.65,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.24,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.53,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.07,
+      0.0,
+      0.0
+     ]
+    },
+    "DEN|spencer jones": {
+     "pts": [
+      3.75,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      2.43,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      0.65,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.59,
+      0.0,
+      1.0
+     ]
+    },
+    "DEN|julian strawther": {
+     "pts": [
+      1.4,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      0.43,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.25,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.17,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "home": "Detroit Pistons",
+   "away": "Denver Nuggets",
+   "nProps": 12,
+   "props": [
+    {
+     "player": "Nikola Jokic",
+     "key": "nikola jokic",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 23.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 23.0,
+     "median": 22.0,
+     "expMin": 37.9,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5639,
+     "pMkt": 0.5074,
+     "p": 0.5206,
+     "ev": -0.0369,
+     "w": 0.234,
+     "evRaw": 0.0432
+    },
+    {
+     "player": "Jamal Murray",
+     "key": "jamal murray",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "over",
+     "odds": 1.95,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 23.9,
+     "median": 23.0,
+     "expMin": 37.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5324,
+     "pMkt": 0.4779,
+     "p": 0.4906,
+     "ev": -0.0432,
+     "w": 0.234,
+     "evRaw": 0.0382
+    },
+    {
+     "player": "Cameron Johnson",
+     "key": "cameron johnson",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "under",
+     "odds": 1.95,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.1,
+     "median": 11.0,
+     "expMin": 30.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5118,
+     "pMkt": 0.4746,
+     "p": 0.4843,
+     "ev": -0.0557,
+     "w": 0.26,
+     "evRaw": -0.002
+    },
+    {
+     "player": "Christian Braun",
+     "key": "christian braun",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "over",
+     "odds": 1.83,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.5,
+     "median": 12.0,
+     "expMin": 32.9,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5227,
+     "pMkt": 0.5119,
+     "p": 0.5147,
+     "ev": -0.0581,
+     "w": 0.26,
+     "evRaw": -0.0435
+    },
+    {
+     "player": "Aaron Gordon",
+     "key": "aaron gordon",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "over",
+     "odds": 1.87,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.4,
+     "median": 12.0,
+     "expMin": 29.5,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.505,
+     "pMkt": 0.5,
+     "p": 0.5013,
+     "ev": -0.0626,
+     "w": 0.26,
+     "evRaw": -0.0556
+    },
+    {
+     "player": "DeMar DeRozan",
+     "key": "demar derozan",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.9,
+     "median": 9.0,
+     "expMin": 21.3,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.528,
+     "pMkt": 0.537,
+     "p": 0.5347,
+     "ev": -0.0643,
+     "w": 0.26,
+     "evRaw": -0.076
+    },
+    {
+     "player": "Aaron Gordon",
+     "key": "aaron gordon",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "under",
+     "odds": 1.87,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.4,
+     "median": 12.0,
+     "expMin": 29.5,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.495,
+     "pMkt": 0.5,
+     "p": 0.4987,
+     "ev": -0.0674,
+     "w": 0.26,
+     "evRaw": -0.0743
+    },
+    {
+     "player": "DeMar DeRozan",
+     "key": "demar derozan",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "over",
+     "odds": 2.0,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.9,
+     "median": 9.0,
+     "expMin": 21.3,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.472,
+     "pMkt": 0.463,
+     "p": 0.4653,
+     "ev": -0.0693,
+     "w": 0.26,
+     "evRaw": -0.056
+    },
+    {
+     "player": "Christian Braun",
+     "key": "christian braun",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "under",
+     "odds": 1.91,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.5,
+     "median": 12.0,
+     "expMin": 32.9,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4773,
+     "pMkt": 0.4881,
+     "p": 0.4853,
+     "ev": -0.073,
+     "w": 0.26,
+     "evRaw": -0.0884
+    },
+    {
+     "player": "Cameron Johnson",
+     "key": "cameron johnson",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "over",
+     "odds": 1.78,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.1,
+     "median": 11.0,
+     "expMin": 30.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4882,
+     "pMkt": 0.5254,
+     "p": 0.5157,
+     "ev": -0.082,
+     "w": 0.26,
+     "evRaw": -0.131
+    },
+    {
+     "player": "Jamal Murray",
+     "key": "jamal murray",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "under",
+     "odds": 1.8,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 23.9,
+     "median": 23.0,
+     "expMin": 37.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4676,
+     "pMkt": 0.5221,
+     "p": 0.5094,
+     "ev": -0.0832,
+     "w": 0.234,
+     "evRaw": -0.1583
+    },
+    {
+     "player": "Nikola Jokic",
+     "key": "nikola jokic",
+     "team": "DEN",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 23.5,
+     "side": "over",
+     "odds": 1.9,
+     "book": "op_bwin",
+     "bookName": "bwin",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 23.0,
+     "median": 22.0,
+     "expMin": 37.9,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4361,
+     "pMkt": 0.4926,
+     "p": 0.4794,
+     "ev": -0.0891,
+     "w": 0.234,
+     "evRaw": -0.1714
+    }
+   ],
+   "links": {
+    "op_bet365": "https://www.bet365.de/",
+    "op_bwin": "https://sports.bwin.de/en/sports/events/20131931"
+   }
+  },
+  {
+   "id": "d9f21ab3a43255f67dd938ca8cb7fed9",
+   "commence": "2026-12-01T00:40:00Z",
+   "label": "LAL @ HOU",
+   "simSummary": {
+    "HOU|kevin durant": {
+     "pts": [
+      20.64,
+      15.0,
+      25.0
+     ],
+     "reb": [
+      5.46,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      3.79,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      1.64,
+      0.0,
+      2.0
+     ]
+    },
+    "HOU|jabari smith": {
+     "pts": [
+      13.83,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      6.09,
+      4.0,
+      8.0
+     ],
+     "ast": [
+      1.82,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      2.05,
+      1.0,
+      3.0
+     ]
+    },
+    "HOU|alperen sengun": {
+     "pts": [
+      19.68,
+      14.0,
+      24.0
+     ],
+     "reb": [
+      9.07,
+      6.0,
+      11.0
+     ],
+     "ast": [
+      6.37,
+      4.0,
+      8.0
+     ],
+     "fg3m": [
+      1.03,
+      0.0,
+      2.0
+     ]
+    },
+    "HOU|fred vanvleet": {
+     "pts": [
+      13.41,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      3.17,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      5.21,
+      3.0,
+      7.0
+     ],
+     "fg3m": [
+      2.52,
+      1.0,
+      4.0
+     ]
+    },
+    "HOU|amen thompson": {
+     "pts": [
+      15.28,
+      10.0,
+      19.0
+     ],
+     "reb": [
+      6.94,
+      5.0,
+      9.0
+     ],
+     "ast": [
+      3.6,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      0.3,
+      0.0,
+      0.0
+     ]
+    },
+    "HOU|jaesean tate": {
+     "pts": [
+      0.76,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.49,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.18,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.05,
+      0.0,
+      0.0
+     ]
+    },
+    "HOU|tari eason": {
+     "pts": [
+      9.81,
+      6.0,
+      13.0
+     ],
+     "reb": [
+      5.93,
+      4.0,
+      8.0
+     ],
+     "ast": [
+      1.56,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.18,
+      0.0,
+      2.0
+     ]
+    },
+    "HOU|isaiah crawford": {
+     "pts": [
+      1.68,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      0.81,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.24,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.24,
+      0.0,
+      0.0
+     ]
+    },
+    "HOU|oscar tshiebwe": {
+     "pts": [
+      1.93,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      1.88,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      0.37,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "HOU|marcus smart": {
+     "pts": [
+      4.8,
+      2.0,
+      7.0
+     ],
+     "reb": [
+      1.75,
+      0.0,
+      3.0
+     ],
+     "ast": [
+      1.7,
+      0.0,
+      3.0
+     ],
+     "fg3m": [
+      0.86,
+      0.0,
+      1.0
+     ]
+    },
+    "HOU|bogdan bogdanovic": {
+     "pts": [
+      4.59,
+      2.0,
+      6.0
+     ],
+     "reb": [
+      1.74,
+      0.0,
+      3.0
+     ],
+     "ast": [
+      1.38,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.85,
+      0.0,
+      1.0
+     ]
+    },
+    "HOU|reed sheppard": {
+     "pts": [
+      9.13,
+      5.0,
+      12.0
+     ],
+     "reb": [
+      2.09,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      2.69,
+      1.0,
+      4.0
+     ],
+     "fg3m": [
+      1.9,
+      1.0,
+      3.0
+     ]
+    },
+    "HOU|bruce thornton": {
+     "pts": [
+      1.48,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      0.28,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.15,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.19,
+      0.0,
+      0.0
+     ]
+    },
+    "HOU|clint capela": {
+     "pts": [
+      0.22,
+      0.0,
+      0.0
+     ],
+     "reb": [
+      0.29,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.06,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "LAL|jake laravia": {
+     "pts": [
+      6.65,
+      3.0,
+      9.0
+     ],
+     "reb": [
+      4.18,
+      2.0,
+      6.0
+     ],
+     "ast": [
+      1.85,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.88,
+      0.0,
+      1.0
+     ]
+    },
+    "LAL|walker kessler": {
+     "pts": [
+      11.5,
+      7.0,
+      15.0
+     ],
+     "reb": [
+      9.4,
+      7.0,
+      12.0
+     ],
+     "ast": [
+      1.83,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.15,
+      0.0,
+      0.0
+     ]
+    },
+    "LAL|matisse thybulle": {
+     "pts": [
+      7.02,
+      4.0,
+      10.0
+     ],
+     "reb": [
+      2.47,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      1.13,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.43,
+      0.0,
+      2.0
+     ]
+    },
+    "LAL|luka doncic": {
+     "pts": [
+      26.51,
+      20.0,
+      32.0
+     ],
+     "reb": [
+      5.33,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      6.73,
+      4.0,
+      9.0
+     ],
+     "fg3m": [
+      2.88,
+      1.0,
+      4.0
+     ]
+    },
+    "LAL|austin reaves": {
+     "pts": [
+      18.11,
+      13.0,
+      23.0
+     ],
+     "reb": [
+      3.5,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      4.17,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      1.79,
+      0.0,
+      3.0
+     ]
+    },
+    "LAL|jarred vanderbilt": {
+     "pts": [
+      2.12,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      2.79,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.83,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.15,
+      0.0,
+      0.0
+     ]
+    },
+    "LAL|sandro mamukelashvili": {
+     "pts": [
+      7.8,
+      4.0,
+      10.0
+     ],
+     "reb": [
+      4.04,
+      2.0,
+      6.0
+     ],
+     "ast": [
+      1.53,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.99,
+      0.0,
+      2.0
+     ]
+    },
+    "LAL|ziaire williams": {
+     "pts": [
+      7.41,
+      4.0,
+      10.0
+     ],
+     "reb": [
+      2.07,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      1.33,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.13,
+      0.0,
+      2.0
+     ]
+    },
+    "LAL|collin sexton": {
+     "pts": [
+      10.37,
+      6.0,
+      14.0
+     ],
+     "reb": [
+      1.86,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      2.66,
+      1.0,
+      4.0
+     ],
+     "fg3m": [
+      0.99,
+      0.0,
+      2.0
+     ]
+    },
+    "LAL|quentin grimes": {
+     "pts": [
+      11.26,
+      7.0,
+      15.0
+     ],
+     "reb": [
+      3.3,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      3.18,
+      2.0,
+      4.0
+     ],
+     "fg3m": [
+      1.52,
+      0.0,
+      2.0
+     ]
+    },
+    "LAL|cameron carr": {
+     "pts": [
+      1.65,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      0.59,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.25,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.2,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "home": "Houston Rockets",
+   "away": "Los Angeles Lakers",
+   "nProps": 241,
+   "props": [
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "over",
+     "odds": 3.05,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 9.1,
+     "median": 8.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4146,
+     "pMkt": 0.3064,
+     "p": 0.3786,
+     "ev": 0.1547,
+     "w": 0.667,
+     "evRaw": 0.2645,
+     "value": true,
+     "stake": 0.01,
+     "checkApp": false,
+     "risks": [
+      "Verletzungsbericht des Gegners fehlt noch"
+     ],
+     "safe": false
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 6.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.2,
+     "median": 3.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.2444,
+     "pMkt": 0.1385,
+     "p": 0.2091,
+     "ev": 0.4116,
+     "w": 0.667,
+     "evRaw": 0.6497
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 2.5,
+     "side": "over",
+     "odds": 4.2,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.1,
+     "median": 2.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.3425,
+     "pMkt": 0.2225,
+     "p": 0.3025,
+     "ev": 0.2707,
+     "w": 0.667,
+     "evRaw": 0.4385
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 17.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.1,
+     "median": 2.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1015,
+     "pMkt": 0.055,
+     "p": 0.0671,
+     "ev": 0.1402,
+     "w": 0.26,
+     "evRaw": 0.7255
+    },
+    {
+     "player": "Kevin Durant",
+     "key": "kevin durant",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "over",
+     "odds": 16.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.5,
+     "median": 5.0,
+     "expMin": 32.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0952,
+     "pMkt": 0.0584,
+     "p": 0.068,
+     "ev": 0.0876,
+     "w": 0.26,
+     "evRaw": 0.5232
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 18.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.2,
+     "median": 3.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.0815,
+     "pMkt": 0.0519,
+     "p": 0.0596,
+     "ev": 0.073,
+     "w": 0.26,
+     "evRaw": 0.467
+    },
+    {
+     "player": "Alperen Sengun",
+     "key": "alperen sengun",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 2.5,
+     "side": "over",
+     "odds": 12.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.0,
+     "median": 1.0,
+     "expMin": 31.6,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1211,
+     "pMkt": 0.0779,
+     "p": 0.0891,
+     "ev": 0.0694,
+     "w": 0.26,
+     "evRaw": 0.4532
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 8.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.7,
+     "median": 2.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1751,
+     "pMkt": 0.11,
+     "p": 0.1252,
+     "ev": 0.0642,
+     "w": 0.234,
+     "evRaw": 0.4884
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.33,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 9.1,
+     "median": 8.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.8242,
+     "pMkt": 0.7027,
+     "p": 0.7837,
+     "ev": 0.0424,
+     "w": 0.667,
+     "evRaw": 0.0962
+    },
+    {
+     "player": "Alperen Sengun",
+     "key": "alperen sengun",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 1.5,
+     "side": "over",
+     "odds": 5.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.0,
+     "median": 1.0,
+     "expMin": 31.6,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.2671,
+     "pMkt": 0.1869,
+     "p": 0.2057,
+     "ev": 0.0284,
+     "w": 0.234,
+     "evRaw": 0.3355
+    },
+    {
+     "player": "Kevin Durant",
+     "key": "kevin durant",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 4.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.5,
+     "median": 5.0,
+     "expMin": 32.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.3255,
+     "pMkt": 0.2336,
+     "p": 0.2551,
+     "ev": 0.0206,
+     "w": 0.234,
+     "evRaw": 0.302
+    },
+    {
+     "player": "Tari Eason",
+     "key": "tari eason",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "over",
+     "odds": 10.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.9,
+     "median": 6.0,
+     "expMin": 24.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1261,
+     "pMkt": 0.0935,
+     "p": 0.1019,
+     "ev": 0.0194,
+     "w": 0.26,
+     "evRaw": 0.261
+    },
+    {
+     "player": "Amen Thompson",
+     "key": "amen thompson",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "over",
+     "odds": 10.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.6,
+     "median": 3.0,
+     "expMin": 31.4,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.1193,
+     "pMkt": 0.089,
+     "p": 0.0969,
+     "ev": 0.0173,
+     "w": 0.26,
+     "evRaw": 0.2527
+    },
+    {
+     "player": "Alperen Sengun",
+     "key": "alperen sengun",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 3.5,
+     "side": "over",
+     "odds": 23.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.0,
+     "median": 1.0,
+     "expMin": 31.6,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0533,
+     "pMkt": 0.0406,
+     "p": 0.0439,
+     "ev": 0.0103,
+     "w": 0.26,
+     "evRaw": 0.2259
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 17.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.8,
+     "median": 1.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0705,
+     "pMkt": 0.055,
+     "p": 0.059,
+     "ev": 0.0032,
+     "w": 0.26,
+     "evRaw": 0.1985
+    },
+    {
+     "player": "Tari Eason",
+     "key": "tari eason",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 3.2,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.9,
+     "median": 6.0,
+     "expMin": 24.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.3805,
+     "pMkt": 0.2921,
+     "p": 0.3128,
+     "ev": 0.0008,
+     "w": 0.234,
+     "evRaw": 0.2176
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "over",
+     "odds": 8.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 9.1,
+     "median": 8.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1394,
+     "pMkt": 0.11,
+     "p": 0.1176,
+     "ev": -0.0003,
+     "w": 0.26,
+     "evRaw": 0.1849
+    },
+    {
+     "player": "Quentin Grimes",
+     "key": "quentin grimes",
+     "team": "LAL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 4.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.3,
+     "median": 3.0,
+     "expMin": 28.7,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.2562,
+     "pMkt": 0.2077,
+     "p": 0.2203,
+     "ev": -0.0087,
+     "w": 0.26,
+     "evRaw": 0.1529
+    },
+    {
+     "player": "Amen Thompson",
+     "key": "amen thompson",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "over",
+     "odds": 5.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 6.9,
+     "median": 7.0,
+     "expMin": 31.4,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.2094,
+     "pMkt": 0.1699,
+     "p": 0.1802,
+     "ev": -0.009,
+     "w": 0.26,
+     "evRaw": 0.1517
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 4.5,
+     "side": "over",
+     "odds": 11.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.0,
+     "median": 2.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0998,
+     "pMkt": 0.0813,
+     "p": 0.0861,
+     "ev": -0.01,
+     "w": 0.26,
+     "evRaw": 0.1477
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 2.5,
+     "side": "over",
+     "odds": 2.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.7,
+     "median": 2.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4617,
+     "pMkt": 0.3738,
+     "p": 0.3944,
+     "ev": -0.014,
+     "w": 0.234,
+     "evRaw": 0.1542
+    },
+    {
+     "player": "Walker Kessler",
+     "key": "walker kessler",
+     "team": "LAL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 2.5,
+     "side": "over",
+     "odds": 4.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.8,
+     "median": 1.0,
+     "expMin": 28.8,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.2824,
+     "pMkt": 0.2336,
+     "p": 0.2463,
+     "ev": -0.0147,
+     "w": 0.26,
+     "evRaw": 0.1296
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 9.5,
+     "side": "over",
+     "odds": 14.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.2,
+     "median": 5.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.08,
+     "pMkt": 0.0668,
+     "p": 0.0702,
+     "ev": -0.0172,
+     "w": 0.26,
+     "evRaw": 0.12
+    },
+    {
+     "player": "Quentin Grimes",
+     "key": "quentin grimes",
+     "team": "LAL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 12.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.3,
+     "median": 3.0,
+     "expMin": 28.7,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.093,
+     "pMkt": 0.0779,
+     "p": 0.0818,
+     "ev": -0.0183,
+     "w": 0.26,
+     "evRaw": 0.116
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "over",
+     "odds": 3.8,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.2,
+     "median": 5.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.2935,
+     "pMkt": 0.2459,
+     "p": 0.2583,
+     "ev": -0.0184,
+     "w": 0.26,
+     "evRaw": 0.1153
+    },
+    {
+     "player": "Amen Thompson",
+     "key": "amen thompson",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 3.7,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.6,
+     "median": 3.0,
+     "expMin": 31.4,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.3068,
+     "pMkt": 0.2526,
+     "p": 0.2653,
+     "ev": -0.0185,
+     "w": 0.234,
+     "evRaw": 0.1352
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 2.5,
+     "side": "over",
+     "odds": 4.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.8,
+     "median": 1.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.2785,
+     "pMkt": 0.2336,
+     "p": 0.2453,
+     "ev": -0.0188,
+     "w": 0.26,
+     "evRaw": 0.114
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 2.5,
+     "side": "over",
+     "odds": 1.97,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.2,
+     "median": 3.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.5604,
+     "pMkt": 0.4744,
+     "p": 0.4945,
+     "ev": -0.0258,
+     "w": 0.234,
+     "evRaw": 0.104
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 19.5,
+     "side": "over",
+     "odds": 6.25,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.8,
+     "median": 13.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1725,
+     "pMkt": 0.1495,
+     "p": 0.1555,
+     "ev": -0.0281,
+     "w": 0.26,
+     "evRaw": 0.0781
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 3.5,
+     "side": "over",
+     "odds": 5.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.0,
+     "median": 2.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1849,
+     "pMkt": 0.1625,
+     "p": 0.1684,
+     "ev": -0.032,
+     "w": 0.26,
+     "evRaw": 0.0632
+    },
+    {
+     "player": "Walker Kessler",
+     "key": "walker kessler",
+     "team": "LAL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 14.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.8,
+     "median": 1.0,
+     "expMin": 28.8,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.0751,
+     "pMkt": 0.0668,
+     "p": 0.0689,
+     "ev": -0.035,
+     "w": 0.26,
+     "evRaw": 0.0514
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 19.5,
+     "side": "over",
+     "odds": 6.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.4,
+     "median": 13.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.1609,
+     "pMkt": 0.1438,
+     "p": 0.1482,
+     "ev": -0.0365,
+     "w": 0.26,
+     "evRaw": 0.0458
+    },
+    {
+     "player": "Kevin Durant",
+     "key": "kevin durant",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "over",
+     "odds": 7.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.8,
+     "median": 3.0,
+     "expMin": 32.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1338,
+     "pMkt": 0.1206,
+     "p": 0.124,
+     "ev": -0.0388,
+     "w": 0.26,
+     "evRaw": 0.037
+    },
+    {
+     "player": "Kevin Durant",
+     "key": "kevin durant",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.77,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.5,
+     "median": 5.0,
+     "expMin": 32.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5832,
+     "pMkt": 0.528,
+     "p": 0.5409,
+     "ev": -0.0426,
+     "w": 0.234,
+     "evRaw": 0.0323
+    },
+    {
+     "player": "Tari Eason",
+     "key": "tari eason",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.57,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.9,
+     "median": 6.0,
+     "expMin": 24.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.6441,
+     "pMkt": 0.5953,
+     "p": 0.608,
+     "ev": -0.0455,
+     "w": 0.26,
+     "evRaw": 0.0112
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "over",
+     "odds": 7.25,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 6.1,
+     "median": 6.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1386,
+     "pMkt": 0.1289,
+     "p": 0.1314,
+     "ev": -0.0472,
+     "w": 0.26,
+     "evRaw": 0.0049
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "over",
+     "odds": 2.6,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.4,
+     "median": 13.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.3861,
+     "pMkt": 0.3595,
+     "p": 0.3664,
+     "ev": -0.0474,
+     "w": 0.26,
+     "evRaw": 0.0039
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "over",
+     "odds": 2.45,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.8,
+     "median": 13.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4079,
+     "pMkt": 0.3815,
+     "p": 0.3883,
+     "ev": -0.0486,
+     "w": 0.26,
+     "evRaw": -0.0006
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "over",
+     "odds": 19.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.7,
+     "median": 2.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0519,
+     "pMkt": 0.0492,
+     "p": 0.0499,
+     "ev": -0.052,
+     "w": 0.26,
+     "evRaw": -0.0139
+    },
+    {
+     "player": "Quentin Grimes",
+     "key": "quentin grimes",
+     "team": "LAL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 2.5,
+     "side": "over",
+     "odds": 1.68,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.3,
+     "median": 3.0,
+     "expMin": 28.7,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.5868,
+     "pMkt": 0.5563,
+     "p": 0.5642,
+     "ev": -0.0521,
+     "w": 0.26,
+     "evRaw": -0.0142
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.03,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.4,
+     "median": 13.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.9563,
+     "pMkt": 0.9074,
+     "p": 0.9201,
+     "ev": -0.0523,
+     "w": 0.26,
+     "evRaw": -0.015
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.023,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.8,
+     "median": 13.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.9606,
+     "pMkt": 0.9136,
+     "p": 0.9258,
+     "ev": -0.0529,
+     "w": 0.26,
+     "evRaw": -0.0173
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.77,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.2,
+     "median": 5.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.5552,
+     "pMkt": 0.528,
+     "p": 0.5351,
+     "ev": -0.0529,
+     "w": 0.26,
+     "evRaw": -0.0173
+    },
+    {
+     "player": "Amen Thompson",
+     "key": "amen thompson",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.006,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 15.3,
+     "median": 14.0,
+     "expMin": 31.4,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.9733,
+     "pMkt": 0.929,
+     "p": 0.9405,
+     "ev": -0.0538,
+     "w": 0.26,
+     "evRaw": -0.0209
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "over",
+     "odds": 1.31,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.8,
+     "median": 13.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.7427,
+     "pMkt": 0.7134,
+     "p": 0.721,
+     "ev": -0.0554,
+     "w": 0.26,
+     "evRaw": -0.0271
+    },
+    {
+     "player": "Amen Thompson",
+     "key": "amen thompson",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 1.92,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 6.9,
+     "median": 7.0,
+     "expMin": 31.4,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.5066,
+     "pMkt": 0.4868,
+     "p": 0.4919,
+     "ev": -0.0555,
+     "w": 0.26,
+     "evRaw": -0.0273
+    },
+    {
+     "player": "Fred VanVleet",
+     "key": "fred vanvleet",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "over",
+     "odds": 1.37,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 13.4,
+     "median": 13.0,
+     "expMin": 29.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.7073,
+     "pMkt": 0.6822,
+     "p": 0.6887,
+     "ev": -0.0565,
+     "w": 0.26,
+     "evRaw": -0.031
+    },
+    {
+     "player": "Jabari Smith Jr.",
+     "key": "jabari smith",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 5.5,
+     "side": "over",
+     "odds": 19.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.0,
+     "median": 2.0,
+     "expMin": 30.7,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0509,
+     "pMkt": 0.0492,
+     "p": 0.0496,
+     "ev": -0.057,
+     "w": 0.26,
+     "evRaw": -0.0329
+    },
+    {
+     "player": "Amen Thompson",
+     "key": "amen thompson",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 2.5,
+     "side": "over",
+     "odds": 1.037,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 6.9,
+     "median": 7.0,
+     "expMin": 31.4,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.9313,
+     "pMkt": 0.9012,
+     "p": 0.9091,
+     "ev": -0.0573,
+     "w": 0.26,
+     "evRaw": -0.0342
+    },
+    {
+     "player": "Tari Eason",
+     "key": "tari eason",
+     "team": "HOU",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 2.5,
+     "side": "over",
+     "odds": 1.091,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.9,
+     "median": 6.0,
+     "expMin": 24.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.883,
+     "pMkt": 0.8566,
+     "p": 0.8635,
+     "ev": -0.0579,
+     "w": 0.26,
+     "evRaw": -0.0366
+    },
+    {
+     "player": "Kevin Durant",
+     "key": "kevin durant",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "over",
+     "odds": 1.02,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 20.6,
+     "median": 20.0,
+     "expMin": 32.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.9441,
+     "pMkt": 0.9163,
+     "p": 0.9235,
+     "ev": -0.058,
+     "w": 0.26,
+     "evRaw": -0.037
+    },
+    {
+     "player": "Kevin Durant",
+     "key": "kevin durant",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 29.5,
+     "side": "over",
+     "odds": 7.25,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 20.6,
+     "median": 20.0,
+     "expMin": 32.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.132,
+     "pMkt": 0.1289,
+     "p": 0.1297,
+     "ev": -0.0596,
+     "w": 0.26,
+     "evRaw": -0.043
+    },
+    {
+     "player": "Austin Reaves",
+     "key": "austin reaves",
+     "team": "LAL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 9.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.5,
+     "median": 3.0,
+     "expMin": 30.3,
+     "pOut": 0.1,
+     "gp": 7,
+     "pSim": 0.1062,
+     "pMkt": 0.1038,
+     "p": 0.1045,
+     "ev": -0.0598,
+     "w": 0.26,
+     "evRaw": -0.0439
+    },
+    {
+     "player": "Quentin Grimes",
+     "key": "quentin grimes",
+     "team": "LAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.052,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 11.3,
+     "median": 10.0,
+     "expMin": 28.7,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.9072,
+     "pMkt": 0.8884,
+     "p": 0.8933,
+     "ev": -0.0603,
+     "w": 0.26,
+     "evRaw": -0.0456
+    },
+    {
+     "player": "Reed Sheppard",
+     "key": "reed sheppard",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 3.5,
+     "side": "over",
+     "odds": 5.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.9,
+     "median": 2.0,
+     "expMin": 20.0,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1659,
+     "pMkt": 0.1625,
+     "p": 0.1634,
+     "ev": -0.0604,
+     "w": 0.26,
+     "evRaw": -0.0461
+    },
+    {
+     "player": "Walker Kessler",
+     "key": "walker kessler",
+     "team": "LAL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.035,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 11.5,
+     "median": 11.0,
+     "expMin": 28.8,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.9164,
+     "pMkt": 0.903,
+     "p": 0.9065,
+     "ev": -0.0618,
+     "w": 0.26,
+     "evRaw": -0.0515
+    },
+    {
+     "player": "Alperen Sengun",
+     "key": "alperen sengun",
+     "team": "HOU",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 0.5,
+     "side": "over",
+     "odds": 1.73,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.0,
+     "median": 1.0,
+     "expMin": 31.6,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5481,
+     "pMkt": 0.5402,
+     "p": 0.5423,
+     "ev": -0.0619,
+     "w": 0.26,
+     "evRaw": -0.0518
+    },
+    {
+     "player": "Alperen Sengun",
+     "key": "alperen sengun",
+     "team": "HOU",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "over",
+     "odds": 1.02,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 19.7,
+     "median": 19.0,
+     "expMin": 31.6,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.9257,
+     "pMkt": 0.9163,
+     "p": 0.9187,
+     "ev": -0.0629,
+     "w": 0.26,
+     "evRaw": -0.0558
+    },
+    {
+     "player": "Luka Doncic",
+     "key": "luka doncic",
+     "team": "LAL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 2.5,
+     "side": "over",
+     "odds": 1.016,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 6.7,
+     "median": 6.0,
+     "expMin": 33.1,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.9252,
+     "pMkt": 0.9199,
+     "p": 0.9212,
+     "ev": -0.064,
+     "w": 0.26,
+     "evRaw": -0.06
+    },
+    {
+     "player": "Walker Kessler",
+     "key": "walker kessler",
+     "team": "LAL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.032,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 9.4,
+     "median": 9.0,
+     "expMin": 28.8,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.9077,
+     "pMkt": 0.9056,
+     "p": 0.9061,
+     "ev": -0.0649,
+     "w": 0.26,
+     "evRaw": -0.0633
+    }
+   ],
+   "links": {
+    "op_bet365": "https://www.bet365.de/",
+    "op_bwin": "https://sports.bwin.de/en/sports/events/20131933"
+   }
+  },
   {
    "id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
    "commence": "2026-12-01T00:40:00Z",
@@ -9,7 +4143,7 @@
    "simSummary": {
     "BKN|julius randle": {
      "pts": [
-      21.9,
+      21.83,
       16.0,
       27.0
      ],
@@ -19,43 +4153,43 @@
       9.0
      ],
      "ast": [
-      5.0,
+      4.99,
       3.0,
       7.0
      ],
      "fg3m": [
-      1.7,
+      1.72,
       0.0,
       3.0
      ]
     },
     "BKN|michael porter": {
      "pts": [
-      20.96,
+      20.84,
       15.0,
       26.0
      ],
      "reb": [
-      7.3,
+      7.36,
       5.0,
       9.0
      ],
      "ast": [
-      2.31,
+      2.29,
       1.0,
       3.0
      ],
      "fg3m": [
-      3.37,
+      3.36,
       2.0,
       5.0
      ]
     },
     "BKN|chaney johnson": {
      "pts": [
-      2.42,
-      1.0,
-      4.0
+      2.38,
+      0.0,
+      3.0
      ],
      "reb": [
       1.48,
@@ -63,31 +4197,31 @@
       2.0
      ],
      "ast": [
-      0.63,
+      0.6,
       0.0,
       1.0
      ],
      "fg3m": [
-      0.24,
+      0.23,
       0.0,
       0.0
      ]
     },
     "BKN|dayron sharpe": {
      "pts": [
-      10.43,
-      6.0,
+      10.44,
+      7.0,
       14.0
      ],
      "reb": [
-      8.62,
+      8.7,
       6.0,
       11.0
      ],
      "ast": [
-      4.07,
+      4.06,
       2.0,
-      6.0
+      5.0
      ],
      "fg3m": [
       0.34,
@@ -97,12 +4231,12 @@
     },
     "BKN|noah clowney": {
      "pts": [
-      8.86,
+      8.84,
       5.0,
       12.0
      ],
      "reb": [
-      4.16,
+      4.19,
       2.0,
       6.0
      ],
@@ -112,24 +4246,24 @@
       2.0
      ],
      "fg3m": [
-      1.48,
+      1.47,
       0.0,
       2.0
      ]
     },
     "BKN|keon ellis": {
      "pts": [
-      4.89,
+      4.86,
       2.0,
       7.0
      ],
      "reb": [
-      1.67,
+      1.69,
       0.0,
-      2.0
+      3.0
      ],
      "ast": [
-      1.39,
+      1.35,
       0.0,
       2.0
      ],
@@ -141,105 +4275,105 @@
     },
     "BKN|mikel brown": {
      "pts": [
-      12.62,
+      12.6,
       8.0,
       16.0
      ],
      "reb": [
-      2.28,
+      2.31,
       1.0,
       3.0
      ],
      "ast": [
-      3.86,
+      3.81,
       2.0,
       5.0
      ],
      "fg3m": [
-      2.18,
+      2.2,
       1.0,
       3.0
      ]
     },
     "BKN|josh minott": {
      "pts": [
-      1.68,
+      1.66,
       0.0,
-      3.0
+      2.0
      ],
      "reb": [
-      0.76,
+      0.77,
       0.0,
       1.0
      ],
      "ast": [
-      0.21,
+      0.22,
       0.0,
       0.0
      ],
      "fg3m": [
-      0.33,
+      0.31,
       0.0,
       0.0
      ]
     },
     "BKN|danny wolf": {
      "pts": [
-      10.25,
+      10.3,
       6.0,
       13.0
      ],
      "reb": [
-      5.69,
-      4.0,
-      7.0
+      5.7,
+      3.0,
+      8.0
      ],
      "ast": [
-      2.55,
+      2.54,
       1.0,
       4.0
      ],
      "fg3m": [
-      1.97,
+      1.93,
       1.0,
       3.0
      ]
     },
     "BKN|terance mann": {
      "pts": [
-      1.77,
+      1.68,
       0.0,
-      3.0
+      2.0
      ],
      "reb": [
-      0.85,
+      0.89,
       0.0,
       1.0
      ],
      "ast": [
-      0.87,
+      0.84,
       0.0,
       1.0
      ],
      "fg3m": [
-      0.24,
+      0.23,
       0.0,
       0.0
      ]
     },
     "BKN|egor demin": {
      "pts": [
-      13.05,
+      13.15,
       9.0,
       17.0
      ],
      "reb": [
-      2.87,
+      2.89,
       1.0,
       4.0
      ],
      "ast": [
-      3.01,
+      2.98,
       1.0,
       4.0
      ],
@@ -251,7 +4385,7 @@
     },
     "BKN|grant nelson": {
      "pts": [
-      1.73,
+      1.74,
       0.0,
       3.0
      ],
@@ -261,19 +4395,19 @@
       2.0
      ],
      "ast": [
-      0.75,
+      0.72,
       0.0,
       1.0
      ],
      "fg3m": [
-      0.15,
+      0.14,
       0.0,
       0.0
      ]
     },
     "BKN|ben saraf": {
      "pts": [
-      0.35,
+      0.33,
       0.0,
       0.0
      ],
@@ -283,7 +4417,7 @@
       0.0
      ],
      "ast": [
-      0.14,
+      0.16,
       0.0,
       0.0
      ],
@@ -295,18 +4429,18 @@
     },
     "OKC|isaiah hartenstein": {
      "pts": [
-      9.68,
+      9.57,
       6.0,
       13.0
      ],
      "reb": [
-      12.9,
+      12.94,
       10.0,
       16.0
      ],
      "ast": [
       4.42,
-      3.0,
+      2.0,
       6.0
      ],
      "fg3m": [
@@ -317,12 +4451,12 @@
     },
     "OKC|kenrich williams": {
      "pts": [
-      10.62,
-      7.0,
+      10.44,
+      6.0,
       14.0
      ],
      "reb": [
-      5.52,
+      5.54,
       3.0,
       7.0
      ],
@@ -332,46 +4466,46 @@
       3.0
      ],
      "fg3m": [
-      1.62,
+      1.61,
       0.0,
       2.0
      ]
     },
     "OKC|shai gilgeous alexander": {
      "pts": [
-      34.26,
+      34.49,
       27.0,
       41.0
      ],
      "reb": [
-      4.58,
+      4.61,
       3.0,
       6.0
      ],
      "ast": [
-      5.9,
+      5.85,
       4.0,
       8.0
      ],
      "fg3m": [
-      2.28,
+      2.3,
       1.0,
       3.0
      ]
     },
     "OKC|ajay mitchell": {
      "pts": [
-      18.48,
+      18.47,
       13.0,
       23.0
      ],
      "reb": [
-      4.27,
+      4.25,
       2.0,
       6.0
      ],
      "ast": [
-      4.19,
+      4.23,
       2.0,
       6.0
      ],
@@ -383,95 +4517,95 @@
     },
     "OKC|micah peavy": {
      "pts": [
-      4.51,
+      4.53,
       2.0,
       6.0
      ],
      "reb": [
-      3.35,
+      3.38,
       2.0,
       5.0
      ],
      "ast": [
-      0.82,
+      0.84,
       0.0,
       1.0
      ],
      "fg3m": [
-      0.57,
+      0.56,
       0.0,
       1.0
      ]
     },
     "OKC|jared mccain": {
      "pts": [
-      15.74,
+      15.54,
       11.0,
       20.0
      ],
      "reb": [
-      4.01,
+      4.08,
       2.0,
-      5.0
+      6.0
      ],
      "ast": [
-      2.07,
+      2.06,
       1.0,
       3.0
      ],
      "fg3m": [
-      2.37,
+      2.31,
       1.0,
       3.0
      ]
     },
     "OKC|josh dix": {
      "pts": [
-      1.94,
+      1.97,
       0.0,
       3.0
      ],
      "reb": [
-      1.04,
+      1.03,
       0.0,
       2.0
      ],
      "ast": [
-      0.56,
+      0.55,
       0.0,
       1.0
      ],
      "fg3m": [
-      0.29,
+      0.3,
       0.0,
       0.0
      ]
     },
     "OKC|bennett stirtz": {
      "pts": [
-      9.8,
+      9.7,
       6.0,
       13.0
      ],
      "reb": [
-      2.22,
+      2.23,
       1.0,
       3.0
      ],
      "ast": [
-      1.86,
+      1.87,
       1.0,
       3.0
      ],
      "fg3m": [
-      1.88,
+      1.85,
       1.0,
       3.0
      ]
     },
     "OKC|alex caruso": {
      "pts": [
-      8.72,
+      8.8,
       5.0,
       12.0
      ],
@@ -481,24 +4615,24 @@
       6.0
      ],
      "ast": [
-      3.02,
+      3.0,
       1.0,
       4.0
      ],
      "fg3m": [
-      1.48,
+      1.47,
       0.0,
       2.0
      ]
     },
     "OKC|brooks barnhizer": {
      "pts": [
-      0.93,
+      0.91,
       0.0,
       1.0
      ],
      "reb": [
-      0.98,
+      1.01,
       0.0,
       2.0
      ],
@@ -515,7 +4649,7 @@
     },
     "OKC|nique clifford": {
      "pts": [
-      5.19,
+      5.2,
       2.0,
       7.0
      ],
@@ -525,12 +4659,12 @@
       4.0
      ],
      "ast": [
-      1.28,
+      1.26,
       0.0,
       2.0
      ],
      "fg3m": [
-      0.52,
+      0.49,
       0.0,
       1.0
      ]
@@ -538,7 +4672,7 @@
    },
    "home": "Brooklyn Nets",
    "away": "Oklahoma City Thunder",
-   "nProps": 293,
+   "nProps": 295,
    "props": [
     {
      "player": "Danny Wolf",
@@ -548,7 +4682,7 @@
      "statName": "Punkte",
      "line": 9.5,
      "side": "over",
-     "odds": 2.55,
+     "odds": 2.6,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
@@ -558,12 +4692,12 @@
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.5031,
-     "pMkt": 0.3665,
-     "p": 0.4545,
-     "ev": 0.1589,
-     "w": 0.644,
-     "evRaw": 0.2829,
+     "pSim": 0.5028,
+     "pMkt": 0.3595,
+     "p": 0.4551,
+     "ev": 0.1832,
+     "w": 0.667,
+     "evRaw": 0.3073,
      "value": true,
      "stake": 0.01,
      "checkApp": false,
@@ -571,64 +4705,59 @@
      "safe": true
     },
     {
-     "player": "Bennett Stirtz",
-     "key": "bennett stirtz",
+     "player": "Shai Gilgeous-Alexander",
+     "key": "shai gilgeous alexander",
      "team": "OKC",
      "stat": "pts",
      "statName": "Punkte",
-     "line": 9.5,
-     "side": "over",
-     "odds": 2.7,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 9.8,
-     "median": 9.0,
-     "expMin": 22.5,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.4592,
-     "pMkt": 0.3461,
-     "p": 0.419,
-     "ev": 0.1312,
-     "w": 0.644,
-     "evRaw": 0.2398,
-     "value": true,
-     "stake": 0.01,
-     "checkApp": false,
-     "risks": [],
-     "safe": true
-    },
-    {
-     "player": "Kenrich Williams",
-     "key": "kenrich williams",
-     "team": "OKC",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 9.5,
+     "line": 34.5,
      "side": "over",
      "odds": 2.6,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 10.6,
-     "median": 10.0,
-     "expMin": 25.7,
+     "mean": 34.5,
+     "median": 34.0,
+     "expMin": 36.2,
      "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.5292,
+     "gp": 13,
+     "pSim": 0.4648,
      "pMkt": 0.3595,
-     "p": 0.4243,
-     "ev": 0.1032,
-     "w": 0.382,
-     "evRaw": 0.3759,
+     "p": 0.4297,
+     "ev": 0.1173,
+     "w": 0.667,
+     "evRaw": 0.2085,
      "value": true,
      "stake": 0.01,
      "checkApp": false,
      "risks": [],
      "safe": true
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "key": "michael porter",
+     "team": "BKN",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "over",
+     "odds": 6.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 7.4,
+     "median": 7.0,
+     "expMin": 34.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.2483,
+     "pMkt": 0.1385,
+     "p": 0.2117,
+     "ev": 0.4291,
+     "w": 0.667,
+     "evRaw": 0.676
     },
     {
      "player": "Jared McCain",
@@ -648,12 +4777,37 @@
      "expMin": 31.5,
      "pOut": 0.0,
      "gp": 14,
-     "pSim": 0.3344,
+     "pSim": 0.3306,
      "pMkt": 0.2077,
-     "p": 0.2893,
-     "ev": 0.3018,
-     "w": 0.644,
-     "evRaw": 0.5048
+     "p": 0.2897,
+     "ev": 0.3035,
+     "w": 0.667,
+     "evRaw": 0.4877
+    },
+    {
+     "player": "Danny Wolf",
+     "key": "danny wolf",
+     "team": "BKN",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 2.5,
+     "side": "over",
+     "odds": 4.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.9,
+     "median": 2.0,
+     "expMin": 26.0,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.3044,
+     "pMkt": 0.1968,
+     "p": 0.2686,
+     "ev": 0.2756,
+     "w": 0.667,
+     "evRaw": 0.4459
     },
     {
      "player": "Kenrich Williams",
@@ -673,37 +4827,37 @@
      "expMin": 25.7,
      "pOut": 0.0,
      "gp": 14,
-     "pSim": 0.3443,
+     "pSim": 0.3442,
      "pMkt": 0.2225,
-     "p": 0.3009,
-     "ev": 0.264,
-     "w": 0.644,
-     "evRaw": 0.4461
+     "p": 0.3037,
+     "ev": 0.2755,
+     "w": 0.667,
+     "evRaw": 0.4456
     },
     {
      "player": "Danny Wolf",
      "key": "danny wolf",
      "team": "BKN",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 2.5,
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
      "side": "over",
-     "odds": 4.5,
+     "odds": 3.9,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 2.0,
-     "median": 2.0,
+     "mean": 5.7,
+     "median": 5.0,
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.3117,
-     "pMkt": 0.2077,
-     "p": 0.2747,
-     "ev": 0.236,
-     "w": 0.644,
-     "evRaw": 0.4026
+     "pSim": 0.3503,
+     "pMkt": 0.2396,
+     "p": 0.3134,
+     "ev": 0.2225,
+     "w": 0.667,
+     "evRaw": 0.3662
     },
     {
      "player": "Jared McCain",
@@ -713,47 +4867,22 @@
      "statName": "Rebounds",
      "line": 4.5,
      "side": "over",
-     "odds": 3.65,
+     "odds": 3.5,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 4.0,
+     "mean": 4.1,
      "median": 4.0,
      "expMin": 31.5,
      "pOut": 0.0,
      "gp": 14,
-     "pSim": 0.3752,
-     "pMkt": 0.256,
-     "p": 0.3328,
-     "ev": 0.2147,
-     "w": 0.644,
-     "evRaw": 0.3695
-    },
-    {
-     "player": "Danny Wolf",
-     "key": "danny wolf",
-     "team": "BKN",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 3.5,
-     "side": "over",
-     "odds": 9.75,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 2.0,
-     "median": 2.0,
-     "expMin": 26.0,
-     "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.1734,
-     "pMkt": 0.0959,
-     "p": 0.1191,
-     "ev": 0.1614,
-     "w": 0.3,
-     "evRaw": 0.6906
+     "pSim": 0.3808,
+     "pMkt": 0.267,
+     "p": 0.3429,
+     "ev": 0.2002,
+     "w": 0.667,
+     "evRaw": 0.3328
     },
     {
      "player": "Danny Wolf",
@@ -768,17 +4897,117 @@
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 2.6,
+     "mean": 2.5,
      "median": 2.0,
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.4343,
+     "pSim": 0.4379,
      "pMkt": 0.3168,
-     "p": 0.3925,
-     "ev": 0.1578,
-     "w": 0.644,
-     "evRaw": 0.2812
+     "p": 0.3976,
+     "ev": 0.1728,
+     "w": 0.667,
+     "evRaw": 0.2918
+    },
+    {
+     "player": "Jared McCain",
+     "key": "jared mccain",
+     "team": "OKC",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 17.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.1,
+     "median": 2.0,
+     "expMin": 31.5,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.0963,
+     "pMkt": 0.055,
+     "p": 0.0657,
+     "ev": 0.1172,
+     "w": 0.26,
+     "evRaw": 0.6371
+    },
+    {
+     "player": "Danny Wolf",
+     "key": "danny wolf",
+     "team": "BKN",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 3.5,
+     "side": "over",
+     "odds": 10.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.9,
+     "median": 2.0,
+     "expMin": 26.0,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.1687,
+     "pMkt": 0.0935,
+     "p": 0.1111,
+     "ev": 0.1106,
+     "w": 0.234,
+     "evRaw": 0.687
+    },
+    {
+     "player": "Kenrich Williams",
+     "key": "kenrich williams",
+     "team": "OKC",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 16.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.1,
+     "median": 2.0,
+     "expMin": 25.7,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.0989,
+     "pMkt": 0.0584,
+     "p": 0.0689,
+     "ev": 0.103,
+     "w": 0.26,
+     "evRaw": 0.5824
+    },
+    {
+     "player": "Jared McCain",
+     "key": "jared mccain",
+     "team": "OKC",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 10.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 4.1,
+     "median": 4.0,
+     "expMin": 31.5,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.1646,
+     "pMkt": 0.0935,
+     "p": 0.1101,
+     "ev": 0.1011,
+     "w": 0.234,
+     "evRaw": 0.646
     },
     {
      "player": "Danny Wolf",
@@ -793,67 +5022,17 @@
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 2.0,
+     "mean": 1.9,
      "median": 2.0,
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.0496,
+     "pSim": 0.0433,
      "pMkt": 0.026,
-     "p": 0.0321,
-     "ev": 0.1567,
-     "w": 0.261,
-     "evRaw": 0.7856
-    },
-    {
-     "player": "Jared McCain",
-     "key": "jared mccain",
-     "team": "OKC",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 4.5,
-     "side": "over",
-     "odds": 18.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 2.1,
-     "median": 2.0,
-     "expMin": 31.5,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.0984,
-     "pMkt": 0.0519,
-     "p": 0.0641,
-     "ev": 0.1529,
-     "w": 0.261,
-     "evRaw": 0.7712
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
-     "team": "OKC",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 6.5,
-     "side": "over",
-     "odds": 7.5,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 4.6,
-     "median": 4.0,
-     "expMin": 36.1,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.221,
-     "pMkt": 0.1246,
-     "p": 0.1535,
-     "ev": 0.1515,
-     "w": 0.3,
-     "evRaw": 0.6575
+     "p": 0.0305,
+     "ev": 0.0969,
+     "w": 0.26,
+     "evRaw": 0.5588
     },
     {
      "player": "Danny Wolf",
@@ -868,42 +5047,17 @@
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 2.0,
+     "mean": 1.9,
      "median": 2.0,
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.0959,
+     "pSim": 0.0855,
      "pMkt": 0.0519,
-     "p": 0.0634,
-     "ev": 0.1412,
-     "w": 0.261,
-     "evRaw": 0.7262
-    },
-    {
-     "player": "Kenrich Williams",
-     "key": "kenrich williams",
-     "team": "OKC",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 4.5,
-     "side": "over",
-     "odds": 17.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 2.1,
-     "median": 2.0,
-     "expMin": 25.7,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.1013,
-     "pMkt": 0.055,
-     "p": 0.0671,
-     "ev": 0.1401,
-     "w": 0.261,
-     "evRaw": 0.7221
+     "p": 0.0607,
+     "ev": 0.0917,
+     "w": 0.26,
+     "evRaw": 0.539
     },
     {
      "player": "Danny Wolf",
@@ -913,122 +5067,97 @@
      "statName": "Assists",
      "line": 4.5,
      "side": "over",
-     "odds": 10.5,
+     "odds": 10.0,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 2.6,
+     "mean": 2.5,
      "median": 2.0,
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.1538,
-     "pMkt": 0.089,
+     "pSim": 0.1571,
+     "pMkt": 0.0935,
      "p": 0.1084,
-     "ev": 0.1387,
-     "w": 0.3,
-     "evRaw": 0.6149
+     "ev": 0.0835,
+     "w": 0.234,
+     "evRaw": 0.571
     },
     {
-     "player": "Jared McCain",
-     "key": "jared mccain",
-     "team": "OKC",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 6.5,
-     "side": "over",
-     "odds": 10.5,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 4.0,
-     "median": 4.0,
-     "expMin": 31.5,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.1516,
-     "pMkt": 0.089,
-     "p": 0.1078,
-     "ev": 0.1317,
-     "w": 0.3,
-     "evRaw": 0.5918
-    },
-    {
-     "player": "Kenrich Williams",
-     "key": "kenrich williams",
+     "player": "Shai Gilgeous-Alexander",
+     "key": "shai gilgeous alexander",
      "team": "OKC",
      "stat": "pts",
      "statName": "Punkte",
-     "line": 14.5,
+     "line": 44.5,
      "side": "over",
-     "odds": 7.25,
+     "odds": 9.5,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 10.6,
-     "median": 10.0,
-     "expMin": 25.7,
+     "mean": 34.5,
+     "median": 34.0,
+     "expMin": 36.2,
      "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.2152,
-     "pMkt": 0.1289,
-     "p": 0.1548,
-     "ev": 0.1223,
-     "w": 0.3,
-     "evRaw": 0.5602
+     "gp": 13,
+     "pSim": 0.1616,
+     "pMkt": 0.0984,
+     "p": 0.1132,
+     "ev": 0.0751,
+     "w": 0.234,
+     "evRaw": 0.5352
     },
     {
-     "player": "Ajay Mitchell",
-     "key": "ajay mitchell",
-     "team": "OKC",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 6.5,
-     "side": "over",
-     "odds": 8.25,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 4.3,
-     "median": 4.0,
-     "expMin": 31.0,
-     "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.1821,
-     "pMkt": 0.1133,
-     "p": 0.1339,
-     "ev": 0.1049,
-     "w": 0.3,
-     "evRaw": 0.5023
-    },
-    {
-     "player": "Michael Porter Jr.",
-     "key": "michael porter",
+     "player": "Danny Wolf",
+     "key": "danny wolf",
      "team": "BKN",
      "stat": "reb",
      "statName": "Rebounds",
      "line": 9.5,
      "side": "over",
-     "odds": 6.0,
+     "odds": 13.0,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 7.3,
-     "median": 7.0,
-     "expMin": 34.9,
+     "mean": 5.7,
+     "median": 5.0,
+     "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.2432,
-     "pMkt": 0.1558,
-     "p": 0.182,
-     "ev": 0.092,
-     "w": 0.3,
-     "evRaw": 0.4592
+     "pSim": 0.1132,
+     "pMkt": 0.0719,
+     "p": 0.0826,
+     "ev": 0.0742,
+     "w": 0.26,
+     "evRaw": 0.4716
+    },
+    {
+     "player": "Danny Wolf",
+     "key": "danny wolf",
+     "team": "BKN",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.86,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.7,
+     "median": 5.0,
+     "expMin": 26.0,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.6086,
+     "pMkt": 0.5025,
+     "p": 0.5733,
+     "ev": 0.0663,
+     "w": 0.667,
+     "evRaw": 0.132
     },
     {
      "player": "Danny Wolf",
@@ -1048,12 +5177,62 @@
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.2002,
+     "pSim": 0.2001,
      "pMkt": 0.1289,
-     "p": 0.1503,
-     "ev": 0.0896,
-     "w": 0.3,
-     "evRaw": 0.4514
+     "p": 0.1456,
+     "ev": 0.0554,
+     "w": 0.234,
+     "evRaw": 0.4507
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "key": "shai gilgeous alexander",
+     "team": "OKC",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 39.5,
+     "side": "over",
+     "odds": 4.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 34.5,
+     "median": 34.0,
+     "expMin": 36.2,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.2959,
+     "pMkt": 0.1968,
+     "p": 0.22,
+     "ev": 0.0448,
+     "w": 0.234,
+     "evRaw": 0.4055
+    },
+    {
+     "player": "Julius Randle",
+     "key": "julius randle",
+     "team": "BKN",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "over",
+     "odds": 7.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 6.6,
+     "median": 6.0,
+     "expMin": 35.3,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.182,
+     "pMkt": 0.1246,
+     "p": 0.138,
+     "ev": 0.0353,
+     "w": 0.234,
+     "evRaw": 0.365
     },
     {
      "player": "Kenrich Williams",
@@ -1063,7 +5242,7 @@
      "statName": "Dreier",
      "line": 3.5,
      "side": "over",
-     "odds": 12.0,
+     "odds": 10.5,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
@@ -1073,112 +5252,62 @@
      "expMin": 25.7,
      "pOut": 0.0,
      "gp": 14,
-     "pSim": 0.1263,
-     "pMkt": 0.0779,
-     "p": 0.0905,
-     "ev": 0.0862,
-     "w": 0.261,
-     "evRaw": 0.5156
+     "pSim": 0.1249,
+     "pMkt": 0.089,
+     "p": 0.0983,
+     "ev": 0.0326,
+     "w": 0.26,
+     "evRaw": 0.3115
     },
     {
-     "player": "Kenrich Williams",
-     "key": "kenrich williams",
-     "team": "OKC",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 2.5,
-     "side": "over",
-     "odds": 6.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 1.6,
-     "median": 1.0,
-     "expMin": 25.7,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.2362,
-     "pMkt": 0.1558,
-     "p": 0.1799,
-     "ev": 0.0794,
-     "w": 0.3,
-     "evRaw": 0.4172
-    },
-    {
-     "player": "Michael Porter Jr.",
-     "key": "michael porter",
+     "player": "Danny Wolf",
+     "key": "danny wolf",
      "team": "BKN",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 5.5,
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
      "side": "over",
-     "odds": 8.25,
+     "odds": 1.23,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 3.4,
-     "median": 3.0,
-     "expMin": 34.9,
+     "mean": 10.3,
+     "median": 10.0,
+     "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.169,
-     "pMkt": 0.1133,
-     "p": 0.13,
-     "ev": 0.0725,
-     "w": 0.3,
-     "evRaw": 0.3942
+     "pSim": 0.8785,
+     "pMkt": 0.7598,
+     "p": 0.839,
+     "ev": 0.0319,
+     "w": 0.667,
+     "evRaw": 0.0806
     },
     {
-     "player": "Michael Porter Jr.",
-     "key": "michael porter",
-     "team": "BKN",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 6.5,
-     "side": "over",
-     "odds": 14.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 3.4,
-     "median": 3.0,
-     "expMin": 34.9,
-     "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.1017,
-     "pMkt": 0.0668,
-     "p": 0.0759,
-     "ev": 0.0623,
-     "w": 0.261,
-     "evRaw": 0.4238
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
+     "player": "Ajay Mitchell",
+     "key": "ajay mitchell",
      "team": "OKC",
      "stat": "reb",
      "statName": "Rebounds",
-     "line": 9.5,
+     "line": 6.5,
      "side": "over",
-     "odds": 26.0,
+     "odds": 7.5,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 4.6,
+     "mean": 4.3,
      "median": 4.0,
-     "expMin": 36.1,
+     "expMin": 31.1,
      "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.0542,
-     "pMkt": 0.0359,
-     "p": 0.0407,
-     "ev": 0.0585,
-     "w": 0.261,
-     "evRaw": 0.4092
+     "gp": 12,
+     "pSim": 0.1795,
+     "pMkt": 0.1246,
+     "p": 0.1375,
+     "ev": 0.0309,
+     "w": 0.234,
+     "evRaw": 0.3462
     },
     {
      "player": "Julius Randle",
@@ -1198,137 +5327,37 @@
      "expMin": 35.3,
      "pOut": 0.0,
      "gp": 13,
-     "pSim": 0.2675,
+     "pSim": 0.268,
      "pMkt": 0.1869,
-     "p": 0.2111,
-     "ev": 0.0555,
-     "w": 0.3,
-     "evRaw": 0.3375
+     "p": 0.2059,
+     "ev": 0.0294,
+     "w": 0.234,
+     "evRaw": 0.34
     },
     {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
-     "team": "OKC",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 9.5,
-     "side": "over",
-     "odds": 11.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 5.9,
-     "median": 6.0,
-     "expMin": 36.1,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.1247,
-     "pMkt": 0.085,
-     "p": 0.0953,
-     "ev": 0.0487,
-     "w": 0.261,
-     "evRaw": 0.3717
-    },
-    {
-     "player": "Bennett Stirtz",
-     "key": "bennett stirtz",
-     "team": "OKC",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 14.5,
-     "side": "over",
-     "odds": 7.5,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 9.8,
-     "median": 9.0,
-     "expMin": 22.5,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.1749,
-     "pMkt": 0.1246,
-     "p": 0.1397,
-     "ev": 0.0477,
-     "w": 0.3,
-     "evRaw": 0.3117
-    },
-    {
-     "player": "Kenrich Williams",
-     "key": "kenrich williams",
-     "team": "OKC",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 4.5,
-     "side": "over",
-     "odds": 1.23,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 10.6,
-     "median": 10.0,
-     "expMin": 25.7,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.8851,
-     "pMkt": 0.7598,
-     "p": 0.8405,
-     "ev": 0.0338,
-     "w": 0.644,
-     "evRaw": 0.0887
-    },
-    {
-     "player": "Danny Wolf",
-     "key": "danny wolf",
+     "player": "Michael Porter Jr.",
+     "key": "michael porter",
      "team": "BKN",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 6.5,
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 5.5,
      "side": "over",
-     "odds": 3.55,
+     "odds": 7.75,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 5.7,
-     "median": 5.0,
-     "expMin": 26.0,
+     "mean": 3.4,
+     "median": 3.0,
+     "expMin": 34.9,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.3555,
-     "pMkt": 0.2633,
-     "p": 0.2909,
-     "ev": 0.0328,
-     "w": 0.3,
-     "evRaw": 0.262
-    },
-    {
-     "player": "Bennett Stirtz",
-     "key": "bennett stirtz",
-     "team": "OKC",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 4.5,
-     "side": "over",
-     "odds": 1.27,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 9.8,
-     "median": 9.0,
-     "expMin": 22.5,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.8519,
-     "pMkt": 0.7359,
-     "p": 0.8106,
-     "ev": 0.0295,
-     "w": 0.644,
-     "evRaw": 0.0819
+     "pSim": 0.1673,
+     "pMkt": 0.1206,
+     "p": 0.1327,
+     "ev": 0.0287,
+     "w": 0.26,
+     "evRaw": 0.2966
     },
     {
      "player": "Alex Caruso",
@@ -1348,12 +5377,237 @@
      "expMin": 23.0,
      "pOut": 0.1,
      "gp": 10,
-     "pSim": 0.1661,
+     "pSim": 0.1656,
      "pMkt": 0.1206,
-     "p": 0.1325,
-     "ev": 0.0267,
-     "w": 0.261,
-     "evRaw": 0.2874
+     "p": 0.1323,
+     "ev": 0.0254,
+     "w": 0.26,
+     "evRaw": 0.2838
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "key": "michael porter",
+     "team": "BKN",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 6.5,
+     "side": "over",
+     "odds": 13.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 3.4,
+     "median": 3.0,
+     "expMin": 34.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.0978,
+     "pMkt": 0.0719,
+     "p": 0.0786,
+     "ev": 0.0222,
+     "w": 0.26,
+     "evRaw": 0.2714
+    },
+    {
+     "player": "Bennett Stirtz",
+     "key": "bennett stirtz",
+     "team": "OKC",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.25,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 9.7,
+     "median": 9.0,
+     "expMin": 22.5,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.8523,
+     "pMkt": 0.7477,
+     "p": 0.8175,
+     "ev": 0.0218,
+     "w": 0.667,
+     "evRaw": 0.0654
+    },
+    {
+     "player": "Egor Demin",
+     "key": "egor demin",
+     "team": "BKN",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 6.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 2.9,
+     "median": 3.0,
+     "expMin": 25.8,
+     "pOut": 0.0,
+     "gp": 9,
+     "pSim": 0.1997,
+     "pMkt": 0.1438,
+     "p": 0.1569,
+     "ev": 0.0196,
+     "w": 0.234,
+     "evRaw": 0.298
+    },
+    {
+     "player": "Bennett Stirtz",
+     "key": "bennett stirtz",
+     "team": "OKC",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "over",
+     "odds": 7.25,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 9.7,
+     "median": 9.0,
+     "expMin": 22.5,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.1702,
+     "pMkt": 0.1289,
+     "p": 0.1396,
+     "ev": 0.0124,
+     "w": 0.26,
+     "evRaw": 0.2339
+    },
+    {
+     "player": "Julius Randle",
+     "key": "julius randle",
+     "team": "BKN",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 9.5,
+     "side": "over",
+     "odds": 18.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.0,
+     "median": 5.0,
+     "expMin": 35.3,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0682,
+     "pMkt": 0.0519,
+     "p": 0.0562,
+     "ev": 0.0108,
+     "w": 0.26,
+     "evRaw": 0.2276
+    },
+    {
+     "player": "Kenrich Williams",
+     "key": "kenrich williams",
+     "team": "OKC",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "over",
+     "odds": 5.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 10.4,
+     "median": 10.0,
+     "expMin": 25.7,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.2107,
+     "pMkt": 0.1625,
+     "p": 0.1751,
+     "ev": 0.0066,
+     "w": 0.26,
+     "evRaw": 0.2115
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "key": "shai gilgeous alexander",
+     "team": "OKC",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 5.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 4.6,
+     "median": 4.0,
+     "expMin": 36.2,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.2251,
+     "pMkt": 0.1699,
+     "p": 0.1828,
+     "ev": 0.0056,
+     "w": 0.234,
+     "evRaw": 0.238
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "key": "shai gilgeous alexander",
+     "team": "OKC",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 9.5,
+     "side": "over",
+     "odds": 9.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 5.8,
+     "median": 5.0,
+     "expMin": 36.2,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.126,
+     "pMkt": 0.0984,
+     "p": 0.1056,
+     "ev": 0.0028,
+     "w": 0.26,
+     "evRaw": 0.197
+    },
+    {
+     "player": "Bennett Stirtz",
+     "key": "bennett stirtz",
+     "team": "OKC",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 3.5,
+     "side": "over",
+     "odds": 7.75,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.8,
+     "median": 1.0,
+     "expMin": 22.5,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.1542,
+     "pMkt": 0.1206,
+     "p": 0.1293,
+     "ev": 0.0023,
+     "w": 0.26,
+     "evRaw": 0.195
     },
     {
      "player": "Kenrich Williams",
@@ -1363,7 +5617,7 @@
      "statName": "Dreier",
      "line": 4.5,
      "side": "over",
-     "odds": 21.0,
+     "odds": 19.0,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
@@ -1373,87 +5627,87 @@
      "expMin": 25.7,
      "pOut": 0.0,
      "gp": 14,
-     "pSim": 0.0613,
-     "pMkt": 0.0445,
-     "p": 0.0489,
-     "ev": 0.0266,
-     "w": 0.261,
-     "evRaw": 0.2873
+     "pSim": 0.0629,
+     "pMkt": 0.0492,
+     "p": 0.0528,
+     "ev": 0.0023,
+     "w": 0.26,
+     "evRaw": 0.1951
     },
     {
-     "player": "Danny Wolf",
-     "key": "danny wolf",
-     "team": "BKN",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 4.5,
+     "player": "Ajay Mitchell",
+     "key": "ajay mitchell",
+     "team": "OKC",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
      "side": "over",
-     "odds": 1.23,
+     "odds": 6.75,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 10.3,
-     "median": 10.0,
-     "expMin": 26.0,
+     "mean": 4.2,
+     "median": 4.0,
+     "expMin": 31.1,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.8756,
-     "pMkt": 0.7598,
-     "p": 0.8344,
-     "ev": 0.0263,
-     "w": 0.644,
-     "evRaw": 0.077
+     "pSim": 0.1759,
+     "pMkt": 0.1385,
+     "p": 0.1482,
+     "ev": 0.0003,
+     "w": 0.26,
+     "evRaw": 0.1873
     },
     {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
+     "player": "Kenrich Williams",
+     "key": "kenrich williams",
      "team": "OKC",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 44.5,
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 2.5,
      "side": "over",
-     "odds": 8.25,
+     "odds": 5.0,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 34.3,
-     "median": 33.0,
-     "expMin": 36.1,
+     "mean": 1.6,
+     "median": 1.0,
+     "expMin": 25.7,
      "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.1557,
-     "pMkt": 0.1133,
-     "p": 0.1244,
-     "ev": 0.0259,
-     "w": 0.261,
-     "evRaw": 0.2845
+     "gp": 14,
+     "pSim": 0.2357,
+     "pMkt": 0.1869,
+     "p": 0.1996,
+     "ev": -0.002,
+     "w": 0.26,
+     "evRaw": 0.1785
     },
     {
-     "player": "Julius Randle",
-     "key": "julius randle",
-     "team": "BKN",
+     "player": "Jared McCain",
+     "key": "jared mccain",
+     "team": "OKC",
      "stat": "reb",
      "statName": "Rebounds",
      "line": 9.5,
      "side": "over",
-     "odds": 7.0,
+     "odds": 36.0,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 6.6,
-     "median": 6.0,
-     "expMin": 35.3,
+     "mean": 4.1,
+     "median": 4.0,
+     "expMin": 31.5,
      "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.182,
-     "pMkt": 0.1335,
-     "p": 0.1462,
-     "ev": 0.0232,
-     "w": 0.261,
-     "evRaw": 0.274
+     "gp": 14,
+     "pSim": 0.0327,
+     "pMkt": 0.026,
+     "p": 0.0277,
+     "ev": -0.0023,
+     "w": 0.26,
+     "evRaw": 0.1772
     },
     {
      "player": "Michael Porter Jr.",
@@ -1473,162 +5727,12 @@
      "expMin": 34.9,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.2723,
+     "pSim": 0.2652,
      "pMkt": 0.2077,
-     "p": 0.2271,
-     "ev": 0.0218,
-     "w": 0.3,
-     "evRaw": 0.2253
-    },
-    {
-     "player": "Kenrich Williams",
-     "key": "kenrich williams",
-     "team": "OKC",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 19.5,
-     "side": "over",
-     "odds": 18.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 10.6,
-     "median": 10.0,
-     "expMin": 25.7,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.0701,
-     "pMkt": 0.0519,
-     "p": 0.0567,
-     "ev": 0.02,
-     "w": 0.261,
-     "evRaw": 0.2618
-    },
-    {
-     "player": "Bennett Stirtz",
-     "key": "bennett stirtz",
-     "team": "OKC",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 3.5,
-     "side": "over",
-     "odds": 7.75,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 1.9,
-     "median": 1.0,
-     "expMin": 22.5,
-     "pOut": 0.0,
-     "gp": 14,
-     "pSim": 0.1628,
-     "pMkt": 0.1206,
-     "p": 0.1316,
-     "ev": 0.02,
-     "w": 0.261,
-     "evRaw": 0.2617
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
-     "team": "OKC",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 4.5,
-     "side": "over",
-     "odds": 9.75,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 2.3,
-     "median": 2.0,
-     "expMin": 36.1,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.1294,
-     "pMkt": 0.0959,
-     "p": 0.1046,
-     "ev": 0.0199,
-     "w": 0.261,
-     "evRaw": 0.2616
-    },
-    {
-     "player": "Danny Wolf",
-     "key": "danny wolf",
-     "team": "BKN",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 9.5,
-     "side": "over",
-     "odds": 11.5,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 5.7,
-     "median": 5.0,
-     "expMin": 26.0,
-     "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.109,
-     "pMkt": 0.0813,
-     "p": 0.0885,
-     "ev": 0.0178,
-     "w": 0.261,
-     "evRaw": 0.2535
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
-     "team": "OKC",
-     "stat": "pts",
-     "statName": "Punkte",
-     "line": 39.5,
-     "side": "over",
-     "odds": 4.2,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 34.3,
-     "median": 33.0,
-     "expMin": 36.1,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.286,
-     "pMkt": 0.2225,
-     "p": 0.2416,
-     "ev": 0.0146,
-     "w": 0.3,
-     "evRaw": 0.2012
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
-     "team": "OKC",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 4.5,
-     "side": "over",
-     "odds": 2.6,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 4.6,
-     "median": 4.0,
-     "expMin": 36.1,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.4551,
-     "pMkt": 0.3595,
-     "p": 0.3881,
-     "ev": 0.0092,
-     "w": 0.3,
-     "evRaw": 0.1833
+     "p": 0.2211,
+     "ev": -0.0049,
+     "w": 0.234,
+     "evRaw": 0.1934
     },
     {
      "player": "Michael Porter Jr.",
@@ -1648,137 +5752,137 @@
      "expMin": 34.9,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.1276,
+     "pSim": 0.1225,
      "pMkt": 0.0984,
-     "p": 0.106,
-     "ev": 0.007,
-     "w": 0.261,
-     "evRaw": 0.2122
-    },
-    {
-     "player": "Danny Wolf",
-     "key": "danny wolf",
-     "team": "BKN",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 6.5,
-     "side": "over",
-     "odds": 26.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 2.6,
-     "median": 2.0,
-     "expMin": 26.0,
-     "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.0458,
-     "pMkt": 0.0359,
-     "p": 0.0385,
-     "ev": 0.0015,
-     "w": 0.261,
-     "evRaw": 0.1908
-    },
-    {
-     "player": "Ajay Mitchell",
-     "key": "ajay mitchell",
-     "team": "OKC",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 4.5,
-     "side": "over",
-     "odds": 2.8,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 4.3,
-     "median": 4.0,
-     "expMin": 31.0,
-     "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.4131,
-     "pMkt": 0.3338,
-     "p": 0.3576,
-     "ev": 0.0012,
-     "w": 0.3,
-     "evRaw": 0.1567
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
-     "team": "OKC",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 6.5,
-     "side": "over",
-     "odds": 3.05,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 5.9,
-     "median": 6.0,
-     "expMin": 36.1,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.3782,
-     "pMkt": 0.3064,
-     "p": 0.328,
-     "ev": 0.0003,
-     "w": 0.3,
-     "evRaw": 0.1535
+     "p": 0.1046,
+     "ev": -0.0058,
+     "w": 0.26,
+     "evRaw": 0.1638
     },
     {
      "player": "Bennett Stirtz",
      "key": "bennett stirtz",
      "team": "OKC",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 2.5,
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
      "side": "over",
-     "odds": 3.9,
+     "odds": 2.6,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 1.9,
-     "median": 1.0,
+     "mean": 9.7,
+     "median": 9.0,
      "expMin": 22.5,
      "pOut": 0.0,
      "gp": 14,
-     "pSim": 0.2921,
-     "pMkt": 0.2396,
-     "p": 0.2554,
-     "ev": -0.004,
-     "w": 0.3,
-     "evRaw": 0.1392
+     "pSim": 0.456,
+     "pMkt": 0.3595,
+     "p": 0.382,
+     "ev": -0.0067,
+     "w": 0.234,
+     "evRaw": 0.1856
     },
     {
-     "player": "Alex Caruso",
-     "key": "alex caruso",
-     "team": "OKC",
+     "player": "Julius Randle",
+     "key": "julius randle",
+     "team": "BKN",
      "stat": "fg3m",
      "statName": "Dreier",
      "line": 3.5,
      "side": "over",
-     "odds": 11.5,
+     "odds": 8.5,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 1.5,
+     "mean": 1.7,
      "median": 1.0,
-     "expMin": 23.0,
-     "pOut": 0.1,
-     "gp": 10,
-     "pSim": 0.1015,
-     "pMkt": 0.0813,
-     "p": 0.0865,
-     "ev": -0.0048,
-     "w": 0.261,
-     "evRaw": 0.1669
+     "expMin": 35.3,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.1363,
+     "pMkt": 0.11,
+     "p": 0.1168,
+     "ev": -0.0072,
+     "w": 0.26,
+     "evRaw": 0.1585
+    },
+    {
+     "player": "Jared McCain",
+     "key": "jared mccain",
+     "team": "OKC",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 19.5,
+     "side": "over",
+     "odds": 4.5,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 15.5,
+     "median": 15.0,
+     "expMin": 31.5,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.2527,
+     "pMkt": 0.2077,
+     "p": 0.2194,
+     "ev": -0.0128,
+     "w": 0.26,
+     "evRaw": 0.1371
+    },
+    {
+     "player": "Ajay Mitchell",
+     "key": "ajay mitchell",
+     "team": "OKC",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 4.5,
+     "side": "over",
+     "odds": 36.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.2,
+     "median": 1.0,
+     "expMin": 31.1,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.0315,
+     "pMkt": 0.026,
+     "p": 0.0274,
+     "ev": -0.0136,
+     "w": 0.26,
+     "evRaw": 0.134
+    },
+    {
+     "player": "Julius Randle",
+     "key": "julius randle",
+     "team": "BKN",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 4.5,
+     "side": "over",
+     "odds": 17.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.7,
+     "median": 1.0,
+     "expMin": 35.3,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.0664,
+     "pMkt": 0.055,
+     "p": 0.0579,
+     "ev": -0.0149,
+     "w": 0.26,
+     "evRaw": 0.1288
     },
     {
      "player": "Bennett Stirtz",
@@ -1793,67 +5897,117 @@
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 1.9,
+     "mean": 1.8,
      "median": 1.0,
      "expMin": 22.5,
      "pOut": 0.0,
      "gp": 14,
-     "pSim": 0.0829,
+     "pSim": 0.0803,
      "pMkt": 0.0668,
-     "p": 0.071,
-     "ev": -0.0064,
-     "w": 0.261,
-     "evRaw": 0.1606
+     "p": 0.0703,
+     "ev": -0.0161,
+     "w": 0.26,
+     "evRaw": 0.1242
     },
     {
-     "player": "Michael Porter Jr.",
-     "key": "michael porter",
+     "player": "Egor Demin",
+     "key": "egor demin",
      "team": "BKN",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 7.5,
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
      "side": "over",
-     "odds": 19.0,
+     "odds": 18.0,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 3.4,
+     "mean": 2.9,
      "median": 3.0,
-     "expMin": 34.9,
+     "expMin": 25.8,
      "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.0601,
-     "pMkt": 0.0492,
-     "p": 0.052,
-     "ev": -0.0113,
-     "w": 0.261,
-     "evRaw": 0.1419
+     "gp": 9,
+     "pSim": 0.0621,
+     "pMkt": 0.0519,
+     "p": 0.0546,
+     "ev": -0.0178,
+     "w": 0.26,
+     "evRaw": 0.1178
+    },
+    {
+     "player": "Alex Caruso",
+     "key": "alex caruso",
+     "team": "OKC",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 3.5,
+     "side": "over",
+     "odds": 11.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.5,
+     "median": 1.0,
+     "expMin": 23.0,
+     "pOut": 0.1,
+     "gp": 10,
+     "pSim": 0.1015,
+     "pMkt": 0.085,
+     "p": 0.0893,
+     "ev": -0.018,
+     "w": 0.26,
+     "evRaw": 0.117
     },
     {
      "player": "Danny Wolf",
      "key": "danny wolf",
      "team": "BKN",
-     "stat": "reb",
-     "statName": "Rebounds",
-     "line": 4.5,
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
      "side": "over",
-     "odds": 1.8,
+     "odds": 26.0,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 5.7,
-     "median": 5.0,
+     "mean": 2.5,
+     "median": 2.0,
      "expMin": 26.0,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.6185,
-     "pMkt": 0.5192,
-     "p": 0.549,
-     "ev": -0.0118,
-     "w": 0.3,
-     "evRaw": 0.1133
+     "pSim": 0.0428,
+     "pMkt": 0.0359,
+     "p": 0.0377,
+     "ev": -0.0191,
+     "w": 0.26,
+     "evRaw": 0.1128
+    },
+    {
+     "player": "Michael Porter Jr.",
+     "key": "michael porter",
+     "team": "BKN",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 2.02,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 7.4,
+     "median": 7.0,
+     "expMin": 34.9,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.5607,
+     "pMkt": 0.4627,
+     "p": 0.4856,
+     "ev": -0.0191,
+     "w": 0.234,
+     "evRaw": 0.1326
     },
     {
      "player": "Ajay Mitchell",
@@ -1861,49 +6015,74 @@
      "team": "OKC",
      "stat": "reb",
      "statName": "Rebounds",
-     "line": 9.5,
+     "line": 4.5,
      "side": "over",
-     "odds": 29.0,
+     "odds": 2.75,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
      "mean": 4.3,
      "median": 4.0,
-     "expMin": 31.0,
+     "expMin": 31.1,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.0393,
-     "pMkt": 0.0322,
-     "p": 0.0341,
-     "ev": -0.0119,
-     "w": 0.261,
-     "evRaw": 0.1397
+     "pSim": 0.4061,
+     "pMkt": 0.3398,
+     "p": 0.3554,
+     "ev": -0.0228,
+     "w": 0.234,
+     "evRaw": 0.1168
     },
     {
-     "player": "Ajay Mitchell",
-     "key": "ajay mitchell",
-     "team": "OKC",
+     "player": "Julius Randle",
+     "key": "julius randle",
+     "team": "BKN",
      "stat": "ast",
      "statName": "Assists",
-     "line": 6.5,
+     "line": 4.5,
      "side": "over",
-     "odds": 6.5,
+     "odds": 2.15,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 4.2,
-     "median": 4.0,
-     "expMin": 31.0,
+     "mean": 5.0,
+     "median": 5.0,
+     "expMin": 35.3,
      "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.1748,
-     "pMkt": 0.1438,
-     "p": 0.1519,
-     "ev": -0.0128,
-     "w": 0.261,
-     "evRaw": 0.1362
+     "gp": 13,
+     "pSim": 0.5158,
+     "pMkt": 0.4347,
+     "p": 0.4537,
+     "ev": -0.0246,
+     "w": 0.234,
+     "evRaw": 0.109
+    },
+    {
+     "player": "Kenrich Williams",
+     "key": "kenrich williams",
+     "team": "OKC",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 9.5,
+     "side": "over",
+     "odds": 2.15,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 10.4,
+     "median": 10.0,
+     "expMin": 25.7,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.5153,
+     "pMkt": 0.4347,
+     "p": 0.4536,
+     "ev": -0.0249,
+     "w": 0.234,
+     "evRaw": 0.1079
     },
     {
      "player": "Michael Porter Jr.",
@@ -1911,49 +6090,74 @@
      "team": "BKN",
      "stat": "pts",
      "statName": "Punkte",
-     "line": 29.5,
+     "line": 24.5,
      "side": "over",
-     "odds": 8.25,
+     "odds": 3.75,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 21.0,
+     "mean": 20.8,
      "median": 20.0,
      "expMin": 34.9,
      "pOut": 0.0,
      "gp": 12,
-     "pSim": 0.1375,
-     "pMkt": 0.1133,
-     "p": 0.1196,
-     "ev": -0.0133,
-     "w": 0.261,
-     "evRaw": 0.1344
+     "pSim": 0.2885,
+     "pMkt": 0.2492,
+     "p": 0.2594,
+     "ev": -0.0271,
+     "w": 0.26,
+     "evRaw": 0.0819
     },
     {
-     "player": "Shai Gilgeous-Alexander",
-     "key": "shai gilgeous alexander",
-     "team": "OKC",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 12.5,
+     "player": "Danny Wolf",
+     "key": "danny wolf",
+     "team": "BKN",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 1.5,
      "side": "over",
-     "odds": 36.0,
+     "odds": 2.15,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
      "anchored": false,
-     "mean": 5.9,
-     "median": 6.0,
-     "expMin": 36.1,
+     "mean": 1.9,
+     "median": 2.0,
+     "expMin": 26.0,
      "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.0315,
-     "pMkt": 0.026,
-     "p": 0.0274,
-     "ev": -0.0134,
-     "w": 0.261,
-     "evRaw": 0.134
+     "gp": 12,
+     "pSim": 0.5103,
+     "pMkt": 0.4347,
+     "p": 0.4524,
+     "ev": -0.0274,
+     "w": 0.234,
+     "evRaw": 0.0971
+    },
+    {
+     "player": "Ajay Mitchell",
+     "key": "ajay mitchell",
+     "team": "OKC",
+     "stat": "fg3m",
+     "statName": "Dreier",
+     "line": 2.5,
+     "side": "over",
+     "odds": 7.0,
+     "book": "op_bet365",
+     "bookName": "bet365",
+     "twoSided": false,
+     "anchored": false,
+     "mean": 1.2,
+     "median": 1.0,
+     "expMin": 31.1,
+     "pOut": 0.0,
+     "gp": 12,
+     "pSim": 0.1533,
+     "pMkt": 0.1335,
+     "p": 0.1387,
+     "ev": -0.0294,
+     "w": 0.26,
+     "evRaw": 0.0731
     },
     {
      "player": "Alex Caruso",
@@ -1963,7 +6167,7 @@
      "statName": "Rebounds",
      "line": 4.5,
      "side": "over",
-     "odds": 2.9,
+     "odds": 2.85,
      "book": "op_bet365",
      "bookName": "bet365",
      "twoSided": false,
@@ -1973,87 +6177,12 @@
      "expMin": 23.0,
      "pOut": 0.1,
      "gp": 10,
-     "pSim": 0.382,
-     "pMkt": 0.3223,
-     "p": 0.3402,
-     "ev": -0.0135,
-     "w": 0.3,
-     "evRaw": 0.1077
-    },
-    {
-     "player": "Julius Randle",
-     "key": "julius randle",
-     "team": "BKN",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 4.5,
-     "side": "over",
-     "odds": 2.1,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 5.0,
-     "median": 5.0,
-     "expMin": 35.3,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.5262,
-     "pMkt": 0.445,
-     "p": 0.4694,
-     "ev": -0.0143,
-     "w": 0.3,
-     "evRaw": 0.105
-    },
-    {
-     "player": "Ajay Mitchell",
-     "key": "ajay mitchell",
-     "team": "OKC",
-     "stat": "fg3m",
-     "statName": "Dreier",
-     "line": 3.5,
-     "side": "over",
-     "odds": 16.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 1.2,
-     "median": 1.0,
-     "expMin": 31.0,
-     "pOut": 0.0,
-     "gp": 12,
-     "pSim": 0.0705,
-     "pMkt": 0.0584,
-     "p": 0.0616,
-     "ev": -0.0149,
-     "w": 0.261,
-     "evRaw": 0.128
-    },
-    {
-     "player": "Julius Randle",
-     "key": "julius randle",
-     "team": "BKN",
-     "stat": "ast",
-     "statName": "Assists",
-     "line": 9.5,
-     "side": "over",
-     "odds": 17.0,
-     "book": "op_bet365",
-     "bookName": "bet365",
-     "twoSided": false,
-     "anchored": false,
-     "mean": 5.0,
-     "median": 5.0,
-     "expMin": 35.3,
-     "pOut": 0.0,
-     "gp": 13,
-     "pSim": 0.0663,
-     "pMkt": 0.055,
-     "p": 0.0579,
-     "ev": -0.0152,
-     "w": 0.261,
-     "evRaw": 0.1271
+     "pSim": 0.3811,
+     "pMkt": 0.3279,
+     "p": 0.3404,
+     "ev": -0.03,
+     "w": 0.234,
+     "evRaw": 0.086
     }
    ],
    "links": {
