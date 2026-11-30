@@ -12,6 +12,7 @@ from .common import load_json, log, parse_time, save_json
 
 BERLIN, ET = ZoneInfo("Europe/Berlin"), ZoneInfo("America/New_York")
 START, EUR, MAX_BETS = 100.0, 10.0, 10
+START_DAY = "2026-12-01"                 # erster Spieltag der virtuellen Kasse (US-Datum)
 KOMBI_MIN, KOMBI_LEGS = 4.0, 4
 FREEZE = (12, 30)                       # ab dieser Uhrzeit (deutsche Zeit) ist der Schein des Tages fest
 IDX = {"pts": 2, "reb": 3, "ast": 4, "fg3m": 5}
@@ -81,6 +82,9 @@ def bankroll(S):
 def build(nba, prop_games, now):
     S = load_json(FILE, {"start": START, "eur": EUR, "since": None, "days": {}})
     day = now.astimezone(ET).date().isoformat()                 # US-Spieltag = kommende Nacht
+    if day < START_DAY:
+        log(f"Tagesschein: virtuelle Kasse startet erst am {START_DAY}")
+        return None
     local = now.astimezone(BERLIN)
     old = S["days"].get(day)
     if old and (old.get("frozen") or (local.hour, local.minute) >= FREEZE):
