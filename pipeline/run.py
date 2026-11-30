@@ -316,6 +316,13 @@ def main():
     notify_value_bets(nba)
     T_before = {k for k, t in load_json("props_picks.json", {}).items() if not t.get("result")}
     T = PR.settle(pstats, now)
+    from . import schein
+    schein.notify_settled(schein.settle(picks, pstats, now))
+    if nba:
+        try:
+            schein.notify_built(schein.build(nba, prop_games, now))
+        except Exception as e:  # noqa: BLE001
+            log(f"Tagesschein fehlgeschlagen: {e}")
     PR.learn(pstats, now)
     PR.learn_conf(pstats, now)
     save_json("player_results.json", player_results(pstats, now))
@@ -394,6 +401,8 @@ def main_results():
     notify_results([picks[k] for k in open_ids if picks[k].get("result")])
     T_before = {k for k, t in load_json("props_picks.json", {}).items() if not t.get("result")}
     T = PR.settle(pstats, now)
+    from . import schein
+    schein.notify_settled(schein.settle(picks, pstats, now))
     save_json("player_results.json", player_results(pstats, now))
     from .notify import notify_props_results
     notify_props_results([T[k] for k in T_before if k in T and T[k].get("result")])

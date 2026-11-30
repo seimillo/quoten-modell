@@ -73,6 +73,8 @@ footer{max-width:900px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:
   </nav>
 </div></header>
 <main>
+<section class="card" id="schein"><h2>Tagesschein des Modells</h2><p class="hint">Lädt …</p></section>
+<h2 style="margin:22px 4px 8px">Deine eigenen Wetten</h2>
 <section class="card" id="kassecard"></section>
 <section class="card"><h2>Verlauf deiner Kasse</h2>
   <div class="seg" role="group" aria-label="Zeitraum"><button class="btn on" data-r="all">Alles</button><button class="btn" data-r="30">30 Tage</button><button class="btn" data-r="7">7 Tage</button></div>
@@ -105,7 +107,7 @@ const cls = x => x>0.0005?"pos":x<-0.0005?"neg":"";
 const when = iso => iso ? new Date(iso).toLocaleString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}) : "";
 const day = iso => new Date(iso).toLocaleDateString("sv-SE",{timeZone:"Europe/Berlin"});
 async function load(n, d){ try{ const r = await fetch("data/"+n+"?v="+Date.now()); return r.ok ? await r.json() : d; }catch(e){ return d; } }
-const [picksAll, PT, PRES] = await Promise.all([load("picks.json",{}), load("props_picks.json",{}), load("player_results.json",{players:{}})]);
+const [picksAll, PT, PRES, SCH] = await Promise.all([load("picks.json",{}), load("props_picks.json",{}), load("player_results.json",{players:{}}), load("schein.json",null)]);
 
 // ---- Speicher (gleich wie auf der Übersicht) ----
 const KEY="meineWetten"; let memMine=[];
@@ -279,6 +281,49 @@ $("imp").addEventListener("change", async e=>{
        setMine([...getMine(), ...add.filter(w=>w && (w.gameId||w.type==="manual") && !have.has(w.ts))]); }catch(err){ $("open").insertAdjacentHTML("afterbegin",'<p class="neg">Datei nicht lesbar.</p>'); }
 });
 render();
+renderSchein();
+
+// ---------- Tagesschein des Modells (von der Pipeline geführt) ----------
+function renderSchein(){
+  const el = $("schein");
+  if(!SCH || !SCH.days || !Object.keys(SCH.days).length){ el.innerHTML = `<h2>Tagesschein des Modells</h2><p class="hint">Der erste Schein kommt mit dem nächsten Mittagslauf. Ab dann führt das Modell den Schein selbst: virtuelle Kasse ${f((SCH&&SCH.start)||100,0)} €, ${f((SCH&&SCH.eur)||10,0)} € fest, höchstens 10 Wetten, Rest als Kombi – und wertet ihn jeden Morgen automatisch aus.</p>`; return; }
+  const days = Object.entries(SCH.days).sort((a,b)=>a[0].localeCompare(b[0]));
+  const G = e => e.result==="win" ? e.stake*((e.effOdds||e.odds)-1) : e.result==="loss" ? -e.stake : 0;
+  let k = SCH.start; const curve = [{d:"Start", k}];
+  const rows = days.map(([d,D])=>{ const g = D.bets.filter(e=>e.result).reduce((s,e)=>s+G(e),0), fin = D.bets.length && D.bets.every(e=>e.result);
+    k += g; curve.push({d, k, fin}); return {d, D, g, fin, k}; });
+  const kasse = SCH.start + rows.reduce((s,r)=>s+r.g,0);
+  const all = rows.flatMap(r=>r.D.bets), dec = all.filter(e=>e.result==="win"||e.result==="loss"), wins = dec.filter(e=>e.result==="win").length;
+  const staked = all.filter(e=>e.result).reduce((s,e)=>s+e.stake,0);
+  const dd = s => new Date(s+"T12:00:00").toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit"});
+  // Graph: Kasse nach jedem Spieltag
+  let chart = "";
+  if (curve.length >= 2) {
+    const W=420,H=200,PL=46,PR=8,PT_=16,PB=26, ks=curve.map(c=>c.k), lo=Math.min(SCH.start,...ks), hi=Math.max(SCH.start,...ks), pad=Math.max(1,(hi-lo)*.12), y0=lo-pad, y1=hi+pad;
+    const X=i=>PL+i*(W-PL-PR)/(curve.length-1), Y=v=>PT_+(y1-v)*(H-PT_-PB)/(y1-y0);
+    chart = `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Virtuelle Kasse von ${f(SCH.start,0)} auf ${f(kasse,2)} Euro">
+      <line x1="${PL}" x2="${W-PR}" y1="${Y(SCH.start)}" y2="${Y(SCH.start)}" stroke="var(--muted)" stroke-dasharray="4 4"/>
+      <text x="${PL-6}" y="${Y(SCH.start)+4}" text-anchor="end" font-size="13" fill="var(--muted)">${f(SCH.start,0)} €</text>
+      <path d="${curve.map((c,i)=>(i?"L":"M")+X(i).toFixed(1)+","+Y(c.k).toFixed(1)).join(" ")}" fill="none" stroke="var(--chart)" stroke-width="3" stroke-linejoin="round"/>
+      ${curve.map((c,i)=>i?`<circle cx="${X(i)}" cy="${Y(c.k)}" r="5" fill="${c.fin?(c.k>=curve[i-1].k?"var(--chart)":"var(--bad)"):"var(--muted)"}" stroke="var(--card)" stroke-width="1.5"/>`:"").join("")}
+      <text x="${W-PR}" y="${Y(kasse)-9}" text-anchor="end" font-size="13" fill="var(--ink)">${f(kasse,2)} €</text>
+      <text x="${PL}" y="${H-6}" font-size="13" fill="var(--muted)">${curve.length>1?dd(curve[1].d):""}</text>
+      <text x="${W-PR}" y="${H-6}" text-anchor="end" font-size="13" fill="var(--muted)">${dd(curve[curve.length-1].d)}</text></svg></div>`;
+  }
+  const betRow = e => `<tr><td>${e.nr}. ${esc(e.kind)} ${esc(e.pick)}<div class="small">${esc(e.game)} · ${esc(e.book)}${e.type==="kombi"?" · "+e.legs.map(l=>(l.result==="win"?"✓":l.result==="loss"?"✗":l.result==="push"?"↺":"…")).join(" "):""}</div></td>
+    <td><b>${f(e.odds,2)}</b><div class="small">${f(e.stake,2)} €</div></td>
+    <td>${!e.result?'<span class="small">offen</span>':e.result==="win"?`<b class="pos">+${f(G(e),2)} €</b>`:e.result==="loss"?`<b class="neg">−${f(e.stake,2)} €</b>`:"zurück"}${e.value!=null?`<div class="small">echt ${esc(e.value)}</div>`:""}</td></tr>`;
+  el.innerHTML = `<h2>Tagesschein des Modells</h2>
+    <div class="row"><div><div class="small">Virtuelle Kasse</div><div class="big ${cls(kasse-SCH.start)}">${f(kasse,2)} €</div>
+      <div class="small">Start ${f(SCH.start,0)} € am ${dd(SCH.since)} · ${sg(kasse-SCH.start,2)} € (${sg((kasse-SCH.start)/SCH.start*100,1)} %)</div></div>
+      <div style="text-align:right"><div class="small">Treffer</div><div class="t">${wins} von ${dec.length}</div><div class="small">Rendite ${staked?sg((kasse-SCH.start)/staked*100,1)+" %":"–"}</div></div></div>
+    <p class="hint">Die Pipeline baut den Schein jeden Mittag selbst (${f(SCH.eur,0)} € fest, höchstens 10 Wetten, Rest als Kombi ab Quote 4,0), hält ihn ab 12:30 Uhr fest und wertet ihn morgens um ca. 6:47 Uhr aus – ganz ohne Eintragen.</p>
+    ${chart}
+    <h3>Je Spieltag</h3><table><thead><tr><th>Spieltag</th><th>Wetten</th><th>Gewinn</th><th>Kasse</th></tr></thead><tbody>${rows.slice().reverse().map(r=>`<tr>
+      <td>${dd(r.d)}</td><td>${r.D.bets.length ? `${r.D.bets.filter(e=>e.result==="win").length}/${r.D.bets.filter(e=>e.result==="win"||e.result==="loss").length}${r.fin?"":" · offen"}` : "keine"}</td>
+      <td class="${cls(r.g)}">${r.D.bets.length?sg(r.g,2)+" €":"–"}</td><td>${f(r.k,2)} €</td></tr>`).join("")}</tbody></table>
+    ${rows.slice().reverse().slice(0,3).filter(r=>r.D.bets.length).map(r=>`<h3>Schein ${dd(r.d)}</h3><table><tbody>${r.D.bets.map(betRow).join("")}</tbody></table>`).join("")}`;
+}
 })();
 </script>
 </body>

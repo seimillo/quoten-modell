@@ -454,7 +454,20 @@ for (const g of PROPS.games) {
 slip.sort((a,b)=>String(a.t).localeCompare(String(b.t)) || b.ev-a.ev);
 // ---------- Tagesschein: passend zur Kasse, höchstens 10 Wetten ----------
 const MAX_SCHEIN = 10;
+const SCH = await load("schein.json", null);
+const schDay = new Date().toLocaleDateString("sv-SE",{timeZone:"America/New_York"});   // US-Spieltag = kommende Nacht
+const serverDay = SCH && SCH.days && SCH.days[schDay];
+const keyOf = x => x.log ? (x.log.pid || x.log.gameId+"|"+x.log.pick) : (x.pid || x.gameId+"|"+x.pick);
 const scheinInfo = (()=>{
+  if (serverDay) {                       // Schein der Pipeline: wird automatisch ausgewertet
+    const nr = {}; for (const e of serverDay.bets) if (e.type!=="kombi") nr[keyOf(e)] = e.nr;
+    slip.forEach(x=>{ if (nr[keyOf(x)]) x.schein = nr[keyOf(x)]; });
+    const kb = serverDay.bets.find(e=>e.type==="kombi");
+    const kombi = kb ? {...kb, legs: kb.legs.map(l=>({...l, t:l.commence, pMin:l.p, hint:"", log:l}))} : null;
+    const singles = serverDay.bets.filter(e=>e.type!=="kombi");
+    return {server:true, eur:SCH.eur, frei:serverDay.frei, kasse:serverDay.kasse, pick:singles.length, rest:kb?kb.stake:0, kombi,
+            frozen:serverDay.frozen, missing: singles.filter(e=>!slip.some(x=>keyOf(x)===keyOf(e)))};
+  }
   const eur = fest() || 10, mine = getMine().map(w=>({...w, res:settleMine(w)}));
   const frei = kasse() + mine.filter(w=>w.res).reduce((s,w)=>s+gainOf(w),0) - mine.filter(w=>!w.res).reduce((s,w)=>s+w.stake,0);
   const ids = new Set(slip.map(x=>x.log.gameId));
@@ -500,7 +513,11 @@ const scheinInfo = (()=>{
 // Schein zuerst (in Rangfolge), dann die übrigen Tipps nach Uhrzeit
 slip.sort((a,b)=>(a.schein||99)-(b.schein||99) || String(a.t).localeCompare(String(b.t)));
 const sumStake = slip.reduce((s,x)=>s+(x.stake||0),0);
-const scheinHead = !scheinInfo ? "" : scheinInfo.schon
+const scheinHead = !scheinInfo ? "" : scheinInfo.server
+  ? `<div class="card" style="background:var(--soft);margin-bottom:10px;padding:12px"><b>Tagesschein des Modells: ${scheinInfo.pick} Wette${scheinInfo.pick===1?"":"n"} à ${f(scheinInfo.eur,0)} €${scheinInfo.kombi?` + Rest-Kombi ${f(scheinInfo.kombi.stake,2)} €`:""}</b>
+     <div class="small">Virtuelle Kasse ${f(scheinInfo.kasse,2)} € · heute eingesetzt ${f(scheinInfo.pick*scheinInfo.eur+(scheinInfo.kombi?scheinInfo.kombi.stake:0),2)} € · ${scheinInfo.frozen?"fest seit 12:30 Uhr":"bis 12:30 Uhr kann ein neuer Lauf ihn mit frischen Quoten neu bauen"} · wird automatisch ausgewertet (<a href="meine.html">Ergebnisse</a>)</div>
+     ${scheinInfo.missing.length?`<div class="small">Schon begonnen oder nicht mehr im Wettzettel: ${scheinInfo.missing.map(e=>esc(e.pick)).join(", ")}</div>`:""}</div>` + kombiHtml(scheinInfo)
+  : scheinInfo.schon
   ? `<div class="card" style="background:var(--soft);margin-bottom:10px;padding:12px"><b>Für diesen Spieltag hast du schon ${scheinInfo.schon} Wette${scheinInfo.schon>1?"n":""} gesetzt.</b><div class="small">Der nächste Tagesschein kommt mit dem Mittagslauf. Darunter alle Tipps zum Nachschauen.</div></div>`
   : `<div class="card" style="background:var(--soft);margin-bottom:10px;padding:12px"><b>Dein Tagesschein: ${scheinInfo.pick} Wette${scheinInfo.pick===1?"":"n"} à ${f(scheinInfo.eur,0)} € = ${f(scheinInfo.pick*scheinInfo.eur,0)} €</b>
      <div class="small">${kasse()?`Frei verfügbar ${f(scheinInfo.frei,2)} € · `:"Trag unter <a href=\"meine.html\">Meine Wetten</a> deine Kasse ein, dann passt sich der Schein an. · "}höchstens ${MAX_SCHEIN} Wetten · je Spiel möglichst nur eine · 🟢 und Wetten mit echtem Marktpreis zuerst</div>
