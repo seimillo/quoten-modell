@@ -3630,7 +3630,22 @@
   "game": "OKC @ BKN",
   "commence": "2026-12-01T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 2.6,
+   "ev": 0.2247,
+   "pSim": 0.5056,
+   "pOut": 0.0,
+   "at": "2026-12-01T00:09+00:00"
+  },
+  "close": {
+   "odds": 2.6,
+   "pMkt": 0.4019,
+   "clv": 0.0248,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
  },
  "c0731b6c03ea0b01b78ee4293d1f0b9c|bennett stirtz|pts|9.5|over": {
   "src": "mittags",
@@ -3655,7 +3670,11 @@
   "game": "OKC @ BKN",
   "commence": "2026-12-01T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-01T00:09+00:00"
+  }
  },
  "c0731b6c03ea0b01b78ee4293d1f0b9c|kenrich williams|pts|9.5|over": {
   "src": "mittags",
@@ -3680,7 +3699,11 @@
   "game": "OKC @ BKN",
   "commence": "2026-12-01T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-01T00:09+00:00"
+  }
  },
  "31e81e4a50181633553a1cc4f91472de|payton pritchard|pts|14.5|under": {
   "src": "mittags",
@@ -3720,7 +3743,11 @@
   "game": "BOS @ DAL",
   "commence": "2026-12-01T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-01T00:09+00:00"
+  }
  },
  "31e81e4a50181633553a1cc4f91472de|derrick white|pts|13.5|under": {
   "src": "mittags",
@@ -3760,7 +3787,11 @@
   "game": "BOS @ DAL",
   "commence": "2026-12-01T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-01T00:09+00:00"
+  }
  },
  "31e81e4a50181633553a1cc4f91472de|jayson tatum|pts|27.5|under": {
   "src": "mittags",
@@ -3800,7 +3831,11 @@
   "game": "BOS @ DAL",
   "commence": "2026-12-01T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-01T00:09+00:00"
+  }
  },
  "d9f21ab3a43255f67dd938ca8cb7fed9|reed sheppard|pts|9.5|over": {
   "src": "mittags",
@@ -3827,7 +3862,22 @@
   "game": "LAL @ HOU",
   "commence": "2026-12-01T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 3.25,
+   "ev": 0.1539,
+   "pSim": 0.3968,
+   "pOut": 0.0,
+   "at": "2026-12-01T00:09+00:00"
+  },
+  "close": {
+   "odds": 3.25,
+   "pMkt": 0.3423,
+   "clv": 0.044,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
  },
  "c0731b6c03ea0b01b78ee4293d1f0b9c|shai gilgeous alexander|pts|34.5|over": {
   "src": "mittags",
@@ -3852,6 +3902,369 @@
   "game": "OKC @ BKN",
   "commence": "2026-12-01T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 2.75,
+   "ev": 0.1692,
+   "pSim": 0.4636,
+   "pOut": 0.0,
+   "at": "2026-12-01T00:09+00:00"
+  },
+  "close": {
+   "odds": 2.75,
+   "pMkt": 0.4134,
+   "clv": 0.0748,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "8d7d3f1801bfae92801ef12a01683623|deaaron fox|pts|14.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "De'Aaron Fox",
+  "key": "deaaron fox",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 2.4,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6921,
+  "p": 0.6489,
+  "ev": 0.5573,
+  "stake": 0.01,
+  "mean": 18.6,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "SAS @ MIL",
+  "commence": "2026-12-01T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.4,
+   "pMkt": 0.6357,
+   "clv": 0.5257,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "8d7d3f1801bfae92801ef12a01683623|devin vassell|pts|14.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Devin Vassell",
+  "key": "devin vassell",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 2.6,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6155,
+  "p": 0.5962,
+  "ev": 0.5501,
+  "stake": 0.01,
+  "mean": 17.3,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "SAS @ MIL",
+  "commence": "2026-12-01T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.6,
+   "pMkt": 0.5894,
+   "clv": 0.5324,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "8d7d3f1801bfae92801ef12a01683623|stephon castle|pts|19.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Stephon Castle",
+  "key": "stephon castle",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 19.5,
+  "side": "over",
+  "odds": 2.3,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.7529,
+  "p": 0.6484,
+  "ev": 0.4912,
+  "stake": 0.01,
+  "mean": 26.1,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "SAS @ MIL",
+  "commence": "2026-12-01T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.3,
+   "pMkt": 0.5888,
+   "clv": 0.3542,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "6f9f1ab05990653e8c9b6dc806d9ecae|darius acuff|pts|29.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Darius Acuff Jr.",
+  "key": "darius acuff",
+  "team": "SAC",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 29.5,
+  "side": "over",
+  "odds": 3.0,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4345,
+  "p": 0.4147,
+  "ev": 0.244,
+  "stake": 0.01,
+  "mean": 28.8,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "NOP @ SAC",
+  "commence": "2026-12-01T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 3.0,
+   "pMkt": 0.4077,
+   "clv": 0.2231,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "6f9f1ab05990653e8c9b6dc806d9ecae|deandre hunter|pts|14.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "De'Andre Hunter",
+  "key": "deandre hunter",
+  "team": "SAC",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 1.83,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.7196,
+  "p": 0.6746,
+  "ev": 0.2345,
+  "stake": 0.01,
+  "mean": 19.3,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "NOP @ SAC",
+  "commence": "2026-12-01T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.83,
+   "pMkt": 0.5845,
+   "clv": 0.0696,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "6f9f1ab05990653e8c9b6dc806d9ecae|zion williamson|pts|24.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Zion Williamson",
+  "key": "zion williamson",
+  "team": "NOP",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 24.5,
+  "side": "over",
+  "odds": 2.45,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5248,
+  "p": 0.4941,
+  "ev": 0.2106,
+  "stake": 0.01,
+  "mean": 25.9,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "NOP @ SAC",
+  "commence": "2026-12-01T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.45,
+   "pMkt": 0.4833,
+   "clv": 0.1841,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "d9f21ab3a43255f67dd938ca8cb7fed9|luka doncic|pts|33.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Luka Doncic",
+  "key": "luka doncic",
+  "team": "LAL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 33.5,
+  "side": "under",
+  "odds": 1.82,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.781,
+  "p": 0.6078,
+  "ev": 0.1062,
+  "stake": 0.01,
+  "mean": 26.8,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 32.5,
+    "pSim": 0.7513,
+    "p": 0.5781,
+    "minOdds": 1.73
+   },
+   {
+    "line": 34.5,
+    "pSim": 0.8068,
+    "p": 0.6336,
+    "minOdds": 1.58
+   }
+  ],
+  "game": "LAL @ HOU",
+  "commence": "2026-12-01T00:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.82,
+   "pMkt": 0.5091,
+   "clv": -0.0734,
+   "book": "Betano",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "d9f21ab3a43255f67dd938ca8cb7fed9|quentin grimes|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Quentin Grimes",
+  "key": "quentin grimes",
+  "team": "LAL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 2.35,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5756,
+  "p": 0.4702,
+  "ev": 0.1049,
+  "stake": 0.01,
+  "mean": 11.3,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "LAL @ HOU",
+  "commence": "2026-12-01T00:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.35,
+   "pMkt": 0.4101,
+   "clv": -0.0363,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "31e81e4a50181633553a1cc4f91472de|walter clayton|pts|6.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Walter Clayton Jr.",
+  "key": "walter clayton",
+  "team": "DAL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 6.5,
+  "side": "over",
+  "odds": 1.78,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.6392,
+  "p": 0.6004,
+  "ev": 0.0687,
+  "stake": 0.01,
+  "mean": 8.9,
+  "safe": false,
+  "risks": [
+   "Mitspieler Caleb Martin fraglich"
+  ],
+  "alt": [
+   {
+    "line": 5.5,
+    "pSim": 0.7258,
+    "p": 0.687,
+    "minOdds": 1.46
+   },
+   {
+    "line": 7.5,
+    "pSim": 0.5571,
+    "p": 0.5183,
+    "minOdds": 1.93
+   }
+  ],
+  "game": "BOS @ DAL",
+  "commence": "2026-12-01T01:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.78,
+   "pMkt": 0.5227,
+   "clv": -0.0696,
+   "book": "Betano",
+   "at": "2026-12-01T00:09+00:00"
+  }
+ },
+ "c0731b6c03ea0b01b78ee4293d1f0b9c|egor demin|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Egor Demin",
+  "key": "egor demin",
+  "team": "BKN",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 1.71,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6986,
+  "p": 0.6549,
+  "ev": 0.12,
+  "stake": 0.01,
+  "mean": 13.2,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "OKC @ BKN",
+  "commence": "2026-12-01T00:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.71,
+   "pMkt": 0.5675,
+   "clv": -0.0296,
+   "book": "bet365",
+   "at": "2026-12-01T00:09+00:00"
+  }
  }
 }
