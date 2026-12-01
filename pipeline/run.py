@@ -235,10 +235,13 @@ def main():
     if os.environ.get("MIDDAY_CHECK"):
         from zoneinfo import ZoneInfo
         from datetime import datetime
-        # Nach der Zeitumstellung entscheiden, nicht nach der Uhrzeit – GitHub startet oft bis zu einer Stunde zu spät
-        sommer = datetime.now(ZoneInfo("Europe/Berlin")).utcoffset().total_seconds() == 7200
-        if (os.environ["MIDDAY_CHECK"] == "sommer") != sommer:
-            log("Mittagslauf für die andere Jahreszeit – übersprungen")
+        # Mehrere Startversuche (GitHub verspätet sich oft): nur der erste zwischen 9 und 12:30 Uhr rechnet
+        loc = datetime.now(ZoneInfo("Europe/Berlin"))
+        last = load_json("status.json", {}).get("updated")
+        done_today = last and parse_time(last).astimezone(ZoneInfo("Europe/Berlin")).date() == loc.date() \
+            and parse_time(last).astimezone(ZoneInfo("Europe/Berlin")).hour >= 9
+        if not (9 <= loc.hour and (loc.hour, loc.minute) < (12, 30)) or done_today:
+            log("Mittagslauf: schon gelaufen oder außerhalb 9–12:30 Uhr – übersprungen")
             return
     if mode == "close":
         return main_close()
