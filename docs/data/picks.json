@@ -2393,7 +2393,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.2588,
+   "fairOdds": 3.863,
+   "clv": -0.0553,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "9a5909940102f54ed4492ad19236373b": {
   "id": "9a5909940102f54ed4492ad19236373b",
@@ -2439,7 +2445,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.5,
+   "fairOdds": 2.0,
+   "clv": -0.045,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "077041bb6b66ea722682979bcf86f66e": {
   "id": "077041bb6b66ea722682979bcf86f66e",
@@ -2957,7 +2969,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.3349,
+   "fairOdds": 2.986,
+   "clv": -0.0456,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "660e53501179ad96e6e960f9b259529e": {
   "id": "660e53501179ad96e6e960f9b259529e",
@@ -3003,7 +3021,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.4192,
+   "fairOdds": 2.385,
+   "clv": -0.0023,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "de9f19b83a0f6edafafcecfa5b541362": {
   "id": "de9f19b83a0f6edafafcecfa5b541362",
@@ -3474,7 +3498,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.524,
+   "fairOdds": 1.908,
+   "clv": 0.0009,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "53f52d3ce935c2d20ea97b9fa1ee197d": {
   "id": "53f52d3ce935c2d20ea97b9fa1ee197d",
@@ -3531,7 +3561,17 @@
    "evPin": 0.0151,
    "stake": 0.0018
   },
-  "flashResult": null
+  "flashResult": null,
+  "flashClose": {
+   "pFair": 0.3325,
+   "clv": 0.014
+  },
+  "close": {
+   "pFair": 0.3325,
+   "fairOdds": 3.008,
+   "clv": 0.014,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "2dbdfa1ac3e7b7800f68b2f5467dfe76": {
   "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
@@ -3577,7 +3617,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.5207,
+   "fairOdds": 1.921,
+   "clv": -0.0055,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "91ed2dba95756398ec7febd3bf857aab": {
   "id": "91ed2dba95756398ec7febd3bf857aab",
@@ -3623,7 +3669,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.3659,
+   "fairOdds": 2.733,
+   "clv": -0.0925,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "968478b41b6e76e76d67c222a52b2506": {
   "id": "968478b41b6e76e76d67c222a52b2506",
@@ -3715,7 +3767,13 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.2633,
+   "fairOdds": 3.798,
+   "clv": -0.039,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  },
  "9624072633d6831ccec878409de3e7f8": {
   "id": "9624072633d6831ccec878409de3e7f8",
@@ -3761,6 +3819,12 @@
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null
+  "flashResult": null,
+  "close": {
+   "pFair": 0.4243,
+   "fairOdds": 2.357,
+   "clv": -0.0835,
+   "ts": "2026-12-02T00:13+00:00"
+  }
  }
 }
