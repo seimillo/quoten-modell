@@ -4406,7 +4406,22 @@
   "game": "MIN @ POR",
   "commence": "2026-12-02T04:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 2.9,
+   "ev": 0.1834,
+   "pSim": 0.4574,
+   "pOut": 0.0,
+   "at": "2026-12-02T00:59+00:00"
+  },
+  "close": {
+   "odds": 2.9,
+   "pMkt": 0.3088,
+   "clv": 0.019,
+   "book": "bet365",
+   "at": "2026-12-02T00:59+00:00"
+  }
  },
  "91ed2dba95756398ec7febd3bf857aab|jaxson hayes|pts|9.5|over": {
   "src": "mittags",
@@ -4433,7 +4448,22 @@
   "game": "UTA @ GSW",
   "commence": "2026-12-02T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 3.4,
+   "ev": 0.2326,
+   "pSim": 0.4086,
+   "pOut": 0.1,
+   "at": "2026-12-02T00:59+00:00"
+  },
+  "close": {
+   "odds": 3.4,
+   "pMkt": 0.2697,
+   "clv": -0.0965,
+   "book": "bet365",
+   "at": "2026-12-02T00:59+00:00"
+  }
  },
  "91ed2dba95756398ec7febd3bf857aab|charles bassey|pts|14.5|over": {
   "src": "mittags",
@@ -4461,7 +4491,22 @@
   "game": "UTA @ GSW",
   "commence": "2026-12-02T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 3.3,
+   "ev": 0.3733,
+   "pSim": 0.4535,
+   "pOut": 0.0,
+   "at": "2026-12-02T00:59+00:00"
+  },
+  "close": {
+   "odds": 3.3,
+   "pMkt": 0.341,
+   "clv": 0.1424,
+   "book": "bet365",
+   "at": "2026-12-02T00:59+00:00"
+  }
  },
  "91ed2dba95756398ec7febd3bf857aab|brice sensabaugh|pts|14.5|over": {
   "src": "mittags",
@@ -4488,7 +4533,22 @@
   "game": "UTA @ GSW",
   "commence": "2026-12-02T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "schwächer",
+   "odds": 3.05,
+   "ev": 0.1446,
+   "pSim": 0.4481,
+   "pOut": 0.0,
+   "at": "2026-12-02T00:59+00:00"
+  },
+  "close": {
+   "odds": 3.05,
+   "pMkt": 0.3569,
+   "clv": 0.2135,
+   "book": "bet365",
+   "at": "2026-12-02T00:59+00:00"
+  }
  },
  "968478b41b6e76e76d67c222a52b2506|tyrese proctor|pts|9.5|over": {
   "src": "mittags",
@@ -4616,7 +4676,11 @@
   "game": "NYK @ CHI",
   "commence": "2026-12-02T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-02T00:59+00:00"
+  }
  },
  "0afc051c7af2551d2155356da71536b6|nic claxton|pts|9.5|over": {
   "src": "mittags",
@@ -4643,6 +4707,383 @@
   "game": "NYK @ CHI",
   "commence": "2026-12-02T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "2dbdfa1ac3e7b7800f68b2f5467dfe76|jordan goodwin|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Jordan Goodwin",
+  "key": "jordan goodwin",
+  "team": "PHX",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 2.6,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4154,
+  "p": 0.4205,
+  "ev": 0.0933,
+  "stake": 0.01,
+  "mean": 9.2,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "LAC @ PHX",
+  "commence": "2026-12-02T02:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.6,
+   "pMkt": 0.4223,
+   "clv": 0.098,
+   "book": "bet365",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "2dbdfa1ac3e7b7800f68b2f5467dfe76|oso ighodaro|pts|7.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Oso Ighodaro",
+  "key": "oso ighodaro",
+  "team": "PHX",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 7.5,
+  "side": "under",
+  "odds": 1.95,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.5953,
+  "p": 0.5535,
+  "ev": 0.0793,
+  "stake": 0.01,
+  "mean": 7.2,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 6.5,
+    "pSim": 0.5022,
+    "p": 0.4604,
+    "minOdds": 2.17
+   },
+   {
+    "line": 8.5,
+    "pSim": 0.6751,
+    "p": 0.6333,
+    "minOdds": 1.58
+   }
+  ],
+  "game": "LAC @ PHX",
+  "commence": "2026-12-02T02:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.95,
+   "pMkt": 0.4694,
+   "clv": -0.0847,
+   "book": "Betano",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "2dbdfa1ac3e7b7800f68b2f5467dfe76|devin booker|pts|27.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Devin Booker",
+  "key": "devin booker",
+  "team": "PHX",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 27.5,
+  "side": "under",
+  "odds": 1.78,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.624,
+  "p": 0.5904,
+  "ev": 0.0509,
+  "stake": 0.01,
+  "mean": 25.5,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 26.5,
+    "pSim": 0.5838,
+    "p": 0.5502,
+    "minOdds": 1.82
+   },
+   {
+    "line": 28.5,
+    "pSim": 0.6663,
+    "p": 0.6327,
+    "minOdds": 1.58
+   }
+  ],
+  "game": "LAC @ PHX",
+  "commence": "2026-12-02T02:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.78,
+   "pMkt": 0.5227,
+   "clv": -0.0696,
+   "book": "Betano",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "91ed2dba95756398ec7febd3bf857aab|yaxel lendeborg|pts|24.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Yaxel Lendeborg",
+  "key": "yaxel lendeborg",
+  "team": "GSW",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 24.5,
+  "side": "over",
+  "odds": 3.1,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4487,
+  "p": 0.3872,
+  "ev": 0.2003,
+  "stake": 0.01,
+  "mean": 24.3,
+  "safe": false,
+  "risks": [
+   "Mitspieler Brandin Podziemski fraglich",
+   "Mitspieler De'Anthony Melton fraglich"
+  ],
+  "alt": [],
+  "game": "UTA @ GSW",
+  "commence": "2026-12-02T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 3.1,
+   "pMkt": 0.3717,
+   "clv": 0.1523,
+   "book": "bet365",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "53f52d3ce935c2d20ea97b9fa1ee197d|reed sheppard|pts|11.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Reed Sheppard",
+  "key": "reed sheppard",
+  "team": "HOU",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 11.5,
+  "side": "under",
+  "odds": 1.75,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.6672,
+  "p": 0.6231,
+  "ev": 0.0905,
+  "stake": 0.01,
+  "mean": 9.9,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 10.5,
+    "pSim": 0.5982,
+    "p": 0.5541,
+    "minOdds": 1.8
+   },
+   {
+    "line": 12.5,
+    "pSim": 0.7235,
+    "p": 0.6794,
+    "minOdds": 1.47
+   }
+  ],
+  "game": "TOR @ HOU",
+  "commence": "2026-12-02T01:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.75,
+   "pMkt": 0.5345,
+   "clv": -0.0646,
+   "book": "Betano",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "53f52d3ce935c2d20ea97b9fa1ee197d|scottie barnes|pts|25.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Scottie Barnes",
+  "key": "scottie barnes",
+  "team": "TOR",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 25.5,
+  "side": "under",
+  "odds": 1.93,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.608,
+  "p": 0.5646,
+  "ev": 0.0897,
+  "stake": 0.01,
+  "mean": 23.9,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 24.5,
+    "pSim": 0.5647,
+    "p": 0.5213,
+    "minOdds": 1.92
+   },
+   {
+    "line": 26.5,
+    "pSim": 0.6484,
+    "p": 0.605,
+    "minOdds": 1.65
+   }
+  ],
+  "game": "TOR @ HOU",
+  "commence": "2026-12-02T01:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.93,
+   "pMkt": 0.4773,
+   "clv": -0.0788,
+   "book": "Betano",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "53f52d3ce935c2d20ea97b9fa1ee197d|allen graves|pts|8.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Allen Graves",
+  "key": "allen graves",
+  "team": "TOR",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 8.5,
+  "side": "under",
+  "odds": 1.75,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.6393,
+  "p": 0.6045,
+  "ev": 0.0579,
+  "stake": 0.01,
+  "mean": 7.6,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 7.5,
+    "pSim": 0.5583,
+    "p": 0.5235,
+    "minOdds": 1.91
+   },
+   {
+    "line": 9.5,
+    "pSim": 0.7096,
+    "p": 0.6748,
+    "minOdds": 1.48
+   }
+  ],
+  "game": "TOR @ HOU",
+  "commence": "2026-12-02T01:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.75,
+   "pMkt": 0.5345,
+   "clv": -0.0646,
+   "book": "Betano",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "88fb69b40d4a7179985fb13ef4952d2e|donovan clingan|pts|14.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Donovan Clingan",
+  "key": "donovan clingan",
+  "team": "POR",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 2.9,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4146,
+  "p": 0.3852,
+  "ev": 0.1171,
+  "stake": 0.01,
+  "mean": 14.0,
+  "safe": false,
+  "risks": [
+   "Mitspieler Deni Avdija fraglich"
+  ],
+  "alt": [],
+  "game": "MIN @ POR",
+  "commence": "2026-12-02T04:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.9,
+   "pMkt": 0.3749,
+   "clv": 0.0872,
+   "book": "bet365",
+   "at": "2026-12-02T00:59+00:00"
+  }
+ },
+ "88fb69b40d4a7179985fb13ef4952d2e|terrence shannon|pts|14.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Terrence Shannon Jr.",
+  "key": "terrence shannon",
+  "team": "MIN",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "under",
+  "odds": 2.0,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.5929,
+  "p": 0.5498,
+  "ev": 0.0995,
+  "stake": 0.01,
+  "mean": 13.8,
+  "safe": false,
+  "risks": [
+   "Gegner Deni Avdija fraglich"
+  ],
+  "alt": [
+   {
+    "line": 13.5,
+    "pSim": 0.5275,
+    "p": 0.4844,
+    "minOdds": 2.06
+   },
+   {
+    "line": 15.5,
+    "pSim": 0.6489,
+    "p": 0.6058,
+    "minOdds": 1.65
+   }
+  ],
+  "game": "MIN @ POR",
+  "commence": "2026-12-02T04:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.0,
+   "pMkt": 0.463,
+   "clv": -0.074,
+   "book": "bwin",
+   "at": "2026-12-02T00:59+00:00"
+  }
  }
 }
