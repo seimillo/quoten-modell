@@ -31,8 +31,9 @@
      "est": true,
      "pid": "968478b41b6e76e76d67c222a52b2506|tyrese proctor|pts|9.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 1
+     "result": "loss",
+     "nr": 1,
+     "value": 2
     },
     {
      "type": "prop",
@@ -56,8 +57,9 @@
      "est": true,
      "pid": "88fb69b40d4a7179985fb13ef4952d2e|toumani camara|pts|14.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 2
+     "result": "win",
+     "nr": 2,
+     "value": 26
     },
     {
      "type": "prop",
@@ -81,8 +83,9 @@
      "est": false,
      "pid": "3247d10b995acdf0f33dcc9a9a41b199|kris murray|pts|7.5|under",
      "stake": 10.0,
-     "result": null,
-     "nr": 3
+     "result": "win",
+     "nr": 3,
+     "value": 7
     },
     {
      "type": "prop",
@@ -106,8 +109,9 @@
      "est": true,
      "pid": "91ed2dba95756398ec7febd3bf857aab|jaxson hayes|pts|9.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 4
+     "result": "loss",
+     "nr": 4,
+     "value": 6
     },
     {
      "type": "prop",
@@ -131,8 +135,9 @@
      "est": true,
      "pid": "0afc051c7af2551d2155356da71536b6|jalen smith|pts|14.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 5
+     "result": "win",
+     "nr": 5,
+     "value": 26
     },
     {
      "type": "game",
@@ -151,8 +156,9 @@
      "est": false,
      "safe": null,
      "stake": 10.0,
-     "result": null,
-     "nr": 6
+     "result": "loss",
+     "nr": 6,
+     "value": "119:114"
     },
     {
      "type": "prop",
@@ -176,8 +182,9 @@
      "est": false,
      "pid": "968478b41b6e76e76d67c222a52b2506|ivica zubac|pts|13.5|under",
      "stake": 10.0,
-     "result": null,
-     "nr": 7
+     "result": "win",
+     "nr": 7,
+     "value": 5
     },
     {
      "type": "prop",
@@ -201,8 +208,9 @@
      "est": false,
      "pid": "3247d10b995acdf0f33dcc9a9a41b199|jaylen wells|pts|9.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 8
+     "result": "loss",
+     "nr": 8,
+     "value": 5
     },
     {
      "type": "prop",
@@ -226,8 +234,9 @@
      "est": true,
      "pid": "91ed2dba95756398ec7febd3bf857aab|charles bassey|pts|14.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 9
+     "result": "loss",
+     "nr": 9,
+     "value": 7
     },
     {
      "type": "prop",
@@ -251,13 +260,16 @@
      "est": true,
      "pid": "0afc051c7af2551d2155356da71536b6|nic claxton|pts|9.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 10
+     "result": "loss",
+     "nr": 10,
+     "value": 4
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": -3.5,
+   "done": "2026-12-02T07:52+00:00"
   }
  },
- "kasse": 100.0,
- "frei": 100.0
+ "kasse": 96.5,
+ "frei": 96.5
 }
