@@ -5085,5 +5085,96 @@
    "book": "bwin",
    "at": "2026-12-02T00:59+00:00"
   }
+ },
+ "5facc89070f97fbf6de9a946d1560265|moussa diabate|pts|9.5|over": {
+  "src": "mittags",
+  "player": "Moussa Diabate",
+  "key": "moussa diabate",
+  "team": "CHA",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 3.25,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.3972,
+  "p": 0.3608,
+  "ev": 0.1726,
+  "stake": 0.01,
+  "mean": 8.9,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "CHA @ BOS",
+  "commence": "2026-12-03T00:40:00Z",
+  "result": null,
+  "value": null
+ },
+ "08eea00093454e2dd82966653810392e|mikel brown|pts|13.5|under": {
+  "src": "mittags",
+  "player": "Mikel Brown Jr.",
+  "key": "mikel brown",
+  "team": "BKN",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 13.5,
+  "side": "under",
+  "odds": 1.8,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6252,
+  "p": 0.591,
+  "ev": 0.0638,
+  "stake": 0.01,
+  "mean": 12.3,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 12.5,
+    "pSim": 0.5649,
+    "p": 0.5307,
+    "minOdds": 1.88
+   },
+   {
+    "line": 14.5,
+    "pSim": 0.6849,
+    "p": 0.6507,
+    "minOdds": 1.54
+   }
+  ],
+  "game": "BKN @ OKC",
+  "commence": "2026-12-03T01:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "f2b7cc0c36071ee24feaa580d5eb84d5|sandro mamukelashvili|pts|9.5|over": {
+  "src": "mittags",
+  "player": "Sandro Mamukelashvili",
+  "key": "sandro mamukelashvili",
+  "team": "LAL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 2.95,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4236,
+  "p": 0.3881,
+  "ev": 0.145,
+  "stake": 0.01,
+  "mean": 9.3,
+  "safe": false,
+  "risks": [
+   "Mitspieler Matisse Thybulle fraglich",
+   "Gegner Herbert Jones fraglich"
+  ],
+  "alt": [],
+  "game": "LAL @ NOP",
+  "commence": "2026-12-03T01:10:00Z",
+  "result": null,
+  "value": null
  }
 }
