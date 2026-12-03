@@ -297,8 +297,9 @@
      "est": true,
      "pid": "5facc89070f97fbf6de9a946d1560265|moussa diabate|pts|9.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 1
+     "result": "win",
+     "nr": 1,
+     "value": 10
     },
     {
      "type": "game",
@@ -317,8 +318,9 @@
      "est": false,
      "safe": null,
      "stake": 10.0,
-     "result": null,
-     "nr": 2
+     "result": "loss",
+     "nr": 2,
+     "value": "97:89"
     },
     {
      "type": "prop",
@@ -342,8 +344,9 @@
      "est": false,
      "pid": "08eea00093454e2dd82966653810392e|mikel brown|pts|13.5|under",
      "stake": 10.0,
-     "result": null,
-     "nr": 3
+     "result": "loss",
+     "nr": 3,
+     "value": 24
     },
     {
      "type": "prop",
@@ -367,13 +370,16 @@
      "est": true,
      "pid": "f2b7cc0c36071ee24feaa580d5eb84d5|sandro mamukelashvili|pts|9.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 4
+     "result": "loss",
+     "nr": 4,
+     "value": 7
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": -7.5,
+   "done": "2026-12-03T07:54+00:00"
   }
  },
- "kasse": 96.5,
- "frei": 96.5
+ "kasse": 89.0,
+ "frei": 89.0
 }
