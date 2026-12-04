@@ -5644,5 +5644,211 @@
    "book": "bwin",
    "at": "2026-12-04T01:29+00:00"
   }
+ },
+ "9a5909940102f54ed4492ad19236373b|anfernee simons|pts|9.5|over": {
+  "src": "mittags",
+  "player": "Anfernee Simons",
+  "key": "anfernee simons",
+  "team": "PHI",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 2.2,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6207,
+  "p": 0.5087,
+  "ev": 0.1191,
+  "stake": 0.01,
+  "mean": 12.0,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "PHI @ ATL",
+  "commence": "2026-12-05T00:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "9a5909940102f54ed4492ad19236373b|kentavious caldwell pope|pts|4.5|over": {
+  "src": "mittags",
+  "player": "Kentavious Caldwell-Pope",
+  "key": "kentavious caldwell pope",
+  "team": "PHI",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 4.5,
+  "side": "over",
+  "odds": 1.77,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.7585,
+  "p": 0.613,
+  "ev": 0.085,
+  "stake": 0.01,
+  "mean": 8.1,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "PHI @ ATL",
+  "commence": "2026-12-05T00:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "9a5909940102f54ed4492ad19236373b|jalen johnson|pts|23.5|under": {
+  "src": "mittags",
+  "player": "Jalen Johnson",
+  "key": "jalen johnson",
+  "team": "ATL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 23.5,
+  "side": "under",
+  "odds": 1.8,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.621,
+  "p": 0.5855,
+  "ev": 0.0539,
+  "stake": 0.01,
+  "mean": 21.8,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 22.5,
+    "pSim": 0.571,
+    "p": 0.5355,
+    "minOdds": 1.87
+   },
+   {
+    "line": 24.5,
+    "pSim": 0.6624,
+    "p": 0.6269,
+    "minOdds": 1.6
+   }
+  ],
+  "game": "PHI @ ATL",
+  "commence": "2026-12-05T00:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "efc7c7c4a8de1f77ebb8ecd5d7282038|cooper flagg|pts|24.5|under": {
+  "src": "mittags",
+  "player": "Cooper Flagg",
+  "key": "cooper flagg",
+  "team": "DAL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 24.5,
+  "side": "under",
+  "odds": 1.92,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6236,
+  "p": 0.5747,
+  "ev": 0.1035,
+  "stake": 0.01,
+  "mean": 22.6,
+  "safe": false,
+  "risks": [
+   "Mitspieler Caleb Martin fraglich"
+  ],
+  "alt": [
+   {
+    "line": 23.5,
+    "pSim": 0.5796,
+    "p": 0.5307,
+    "minOdds": 1.88
+   },
+   {
+    "line": 25.5,
+    "pSim": 0.6637,
+    "p": 0.6148,
+    "minOdds": 1.63
+   }
+  ],
+  "game": "SAS @ DAL",
+  "commence": "2026-12-05T02:40:00Z",
+  "result": null,
+  "value": null
+ },
+ "efc7c7c4a8de1f77ebb8ecd5d7282038|keldon johnson|pts|7.5|over": {
+  "src": "mittags",
+  "player": "Keldon Johnson",
+  "key": "keldon johnson",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 7.5,
+  "side": "over",
+  "odds": 1.9,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.5963,
+  "p": 0.5605,
+  "ev": 0.065,
+  "stake": 0.01,
+  "mean": 9.5,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 6.5,
+    "pSim": 0.6742,
+    "p": 0.6384,
+    "minOdds": 1.57
+   },
+   {
+    "line": 8.5,
+    "pSim": 0.5137,
+    "p": 0.4779,
+    "minOdds": 2.09
+   }
+  ],
+  "game": "SAS @ DAL",
+  "commence": "2026-12-05T02:40:00Z",
+  "result": null,
+  "value": null
+ },
+ "efc7c7c4a8de1f77ebb8ecd5d7282038|kyrie irving|pts|22.5|under": {
+  "src": "mittags",
+  "player": "Kyrie Irving",
+  "key": "kyrie irving",
+  "team": "DAL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 22.5,
+  "side": "under",
+  "odds": 1.83,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.7022,
+  "p": 0.5802,
+  "ev": 0.0618,
+  "stake": 0.01,
+  "mean": 19.2,
+  "safe": false,
+  "risks": [
+   "Mitspieler Caleb Martin fraglich"
+  ],
+  "alt": [
+   {
+    "line": 21.5,
+    "pSim": 0.6597,
+    "p": 0.5377,
+    "minOdds": 1.86
+   },
+   {
+    "line": 23.5,
+    "pSim": 0.7378,
+    "p": 0.6159,
+    "minOdds": 1.62
+   }
+  ],
+  "game": "SAS @ DAL",
+  "commence": "2026-12-05T02:40:00Z",
+  "result": null,
+  "value": null
  }
 }
