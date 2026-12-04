@@ -3595,10 +3595,10 @@
   "eid": "401910087",
   "home": "Chicago Bulls",
   "away": "Cleveland Cavaliers",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 104,
+  "as": 116
  },
  {
   "date": "2026-12-03",
@@ -3606,10 +3606,10 @@
   "eid": "401910086",
   "home": "Miami Heat",
   "away": "Washington Wizards",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 125,
+  "as": 121
  },
  {
   "date": "2026-12-03",
@@ -3617,6 +3617,28 @@
   "eid": "401910089",
   "home": "Portland Trail Blazers",
   "away": "Utah Jazz",
+  "done": true,
+  "neutral": false,
+  "hs": 118,
+  "as": 109
+ },
+ {
+  "date": "2026-12-04",
+  "start": "2026-12-05T00:00Z",
+  "eid": "401909450",
+  "home": "Atlanta Hawks",
+  "away": "Philadelphia 76ers",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-04",
+  "start": "2026-12-05T02:30Z",
+  "eid": "401909451",
+  "home": "Dallas Mavericks",
+  "away": "San Antonio Spurs",
   "done": false,
   "neutral": false,
   "hs": null,

@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 88,
-  "settled": 81,
-  "brierModel": 0.2469819262962963,
-  "brierMarket": 0.2498175687654321,
-  "brierRaw": 0.2376978750617284,
+  "settled": 84,
+  "brierModel": 0.24144282952380955,
+  "brierMarket": 0.24393811476190477,
+  "brierRaw": 0.23313813428571425,
   "clvN": 72,
   "clvAvg": -0.0093,
   "clvPos": 0.347,
@@ -24,9 +24,9 @@
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 15,
-    "pred": 0.396,
-    "real": 0.4
+    "n": 16,
+    "pred": 0.398,
+    "real": 0.375
    },
    {
     "from": 0.45,
@@ -45,9 +45,9 @@
    {
     "from": 0.7,
     "to": 1.0,
-    "n": 17,
+    "n": 19,
     "pred": 0.787,
-    "real": 0.765
+    "real": 0.789
    }
   ],
   "clvValueN": 1,
@@ -94,14 +94,14 @@
  "propStats": {
   "by": {
    "mittags": {
-    "n": 67,
-    "profit": -68.9,
-    "roi": -0.1028
+    "n": 72,
+    "profit": -89.4,
+    "roi": -0.1242
    },
    "vorSpiel": {
-    "n": 78,
-    "profit": 11.13,
-    "roi": 0.0143
+    "n": 81,
+    "profit": -0.17,
+    "roi": -0.0002
    },
    "bestaetigt": {
     "n": 18,
@@ -114,23 +114,23 @@
     "roi": 0.5564
    },
    "sicher": {
-    "n": 25,
-    "profit": -78.2,
-    "roi": -0.3128
+    "n": 28,
+    "profit": -78.7,
+    "roi": -0.2811
    },
    "unsicher": {
-    "n": 32,
-    "profit": 28.6,
-    "roi": 0.0894
+    "n": 34,
+    "profit": 8.6,
+    "roi": 0.0253
    }
   },
   "clvPos": 0.53,
   "bets": 153,
-  "settled": 145,
-  "profit": -57.77,
-  "roi": -0.0398,
-  "hit": 0.386,
-  "expHit": 0.478,
+  "settled": 153,
+  "profit": -89.57,
+  "roi": -0.0585,
+  "hit": 0.379,
+  "expHit": 0.479,
   "clv": 0.0319,
   "clvN": 115
  },
@@ -194,5 +194,15 @@
   "Push-Nachricht „Spielerwetten vor Spielbeginn“: gesendet",
   "Abend-Update NBA: 2 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 5 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-04T06:43:02.654371+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 339 Spiele in der Saison",
+  "Spielerwerte: 3 neue Spielberichte, 474 Spieler",
+  "Trefferliste: 3 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 8",
+  "Tagesschein 2026-12-03 abgerechnet: -10.50 € · Kasse jetzt 78.50 €",
+  "Push-Nachricht „Tagesschein 03,12,: -10,50 €“: gesendet",
+  "Push-Nachricht „Ergebnisse Spielerwetten“: gesendet"
  ]
 }
