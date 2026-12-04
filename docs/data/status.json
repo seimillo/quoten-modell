@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-03T10:47:54.198912+00:00",
  "credits": {
-  "remaining": 473.0,
+  "remaining": 470.0,
   "used_now": 3.0
  },
  "stats": {
@@ -11,7 +11,7 @@
   "brierMarket": 0.2498175687654321,
   "brierRaw": 0.2376978750617284,
   "clvN": 72,
-  "clvAvg": -0.0088,
+  "clvAvg": -0.0093,
   "clvPos": 0.347,
   "calibration": [
    {
@@ -124,15 +124,15 @@
     "roi": 0.0894
    }
   },
-  "clvPos": 0.545,
-  "bets": 150,
+  "clvPos": 0.53,
+  "bets": 153,
   "settled": 145,
   "profit": -57.77,
   "roi": -0.0398,
   "hit": 0.386,
   "expHit": 0.478,
-  "clv": 0.0344,
-  "clvN": 112
+  "clv": 0.0319,
+  "clvN": 115
  },
  "closeUpdated": "2026-12-04T00:21:54.573919+00:00",
  "closeLog": [
@@ -170,5 +170,29 @@
   "n": {
    "nba": 81
   }
- }
+ },
+ "pregameUpdated": "2026-12-04T01:29:16.210187+00:00",
+ "pregameLog": [
+  "Kalshi KXNBAGAME: 18 Events",
+  "Polymarket nba: 100 Events",
+  "Basketball-Reference Ratings 2027: 30 Teams",
+  "Basketball-Reference Ratings 2026: 30 Teams",
+  "Basketball-Reference Tempo 2027: 31 Teams",
+  "Basketball-Reference Spieler 2027: 491 Einträge",
+  "Basketball-Reference Spieler 2026: 661 Einträge",
+  "ESPN Verletzungen: 100 Einträge",
+  "NBA-Verletzungsbericht 03.12. 20:15 ET: 48 Spieler, 0 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 7 Events, 7 mit Buchmacher-Quoten",
+  "OddsPapi: 1453 Spielerwetten-Linien",
+  "OddsPapi: 20 Buchmacher-Einträge an 5 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 15, verworfen 0 · 22 von 250 Abfragen diesen Monat",
+  "Streuung: Markt None, Modell nutzt 14.0094",
+  "NBA: 5 Spiele bewertet, 1 mit Value-Wette",
+  "Basketball-Reference Saisonwerte 2027: 488 Spieler",
+  "Spielerwetten: 1626 Linien in 5 Spielen simuliert, 14 ✓",
+  "Spielerwetten vor Spielbeginn: 0 bestätigt, 0 schwächer, 0 zurückziehen, 3 geprüft",
+  "Spielerwetten Schlussquoten: 3",
+  "Push-Nachricht „Spielerwetten vor Spielbeginn“: gesendet",
+  "Abend-Update NBA: 2 Spiele mit geänderter Empfehlung",
+  "Schlussquoten: 5 Prognosen mit CLV"
+ ]
 }

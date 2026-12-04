@@ -5401,7 +5401,11 @@
   "game": "UTA @ POR",
   "commence": "2026-12-04T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-04T01:29+00:00"
+  }
  },
  "c2d0bca6e7481862bbe33b6af92850ed|ace bailey|pts|14.5|over": {
   "src": "mittags",
@@ -5426,7 +5430,11 @@
   "game": "UTA @ POR",
   "commence": "2026-12-04T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-04T01:29+00:00"
+  }
  },
  "c2d0bca6e7481862bbe33b6af92850ed|jrue holiday|pts|14.5|over": {
   "src": "mittags",
@@ -5451,7 +5459,15 @@
   "game": "UTA @ POR",
   "commence": "2026-12-04T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "Linie jetzt 13.5",
+   "line": 13.5,
+   "odds": 1.83,
+   "ev": 0.077,
+   "pSim": 0.6289,
+   "at": "2026-12-04T01:29+00:00"
+  }
  },
  "3501807d08043d51846c1b0560635af4|nic claxton|pts|9.5|over": {
   "src": "mittags",
@@ -5506,5 +5522,127 @@
   "commence": "2026-12-04T01:10:00Z",
   "result": null,
   "value": null
+ },
+ "c2d0bca6e7481862bbe33b6af92850ed|keyonte george|pts|24.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Keyonte George",
+  "key": "keyonte george",
+  "team": "UTA",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 24.5,
+  "side": "over",
+  "odds": 2.95,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4684,
+  "p": 0.418,
+  "ev": 0.2332,
+  "stake": 0.01,
+  "mean": 24.7,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "UTA @ POR",
+  "commence": "2026-12-04T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.95,
+   "pMkt": 0.3224,
+   "clv": -0.0489,
+   "book": "bet365",
+   "at": "2026-12-04T01:29+00:00"
+  }
+ },
+ "c2d0bca6e7481862bbe33b6af92850ed|toumani camara|pts|11.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Toumani Camara",
+  "key": "toumani camara",
+  "team": "POR",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 11.5,
+  "side": "over",
+  "odds": 1.87,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6181,
+  "p": 0.5774,
+  "ev": 0.0797,
+  "stake": 0.01,
+  "mean": 14.2,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 10.5,
+    "pSim": 0.6819,
+    "p": 0.6412,
+    "minOdds": 1.56
+   },
+   {
+    "line": 12.5,
+    "pSim": 0.5556,
+    "p": 0.5149,
+    "minOdds": 1.94
+   }
+  ],
+  "game": "UTA @ POR",
+  "commence": "2026-12-04T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.87,
+   "pMkt": 0.5,
+   "clv": -0.065,
+   "book": "bwin",
+   "at": "2026-12-04T01:29+00:00"
+  }
+ },
+ "c2d0bca6e7481862bbe33b6af92850ed|jrue holiday|pts|13.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Jrue Holiday",
+  "key": "jrue holiday",
+  "team": "POR",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 13.5,
+  "side": "over",
+  "odds": 1.83,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6289,
+  "p": 0.5885,
+  "ev": 0.077,
+  "stake": 0.01,
+  "mean": 16.4,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 12.5,
+    "pSim": 0.6905,
+    "p": 0.6501,
+    "minOdds": 1.54
+   },
+   {
+    "line": 14.5,
+    "pSim": 0.5673,
+    "p": 0.5269,
+    "minOdds": 1.9
+   }
+  ],
+  "game": "UTA @ POR",
+  "commence": "2026-12-04T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.83,
+   "pMkt": 0.5119,
+   "clv": -0.0632,
+   "book": "bwin",
+   "at": "2026-12-04T01:29+00:00"
+  }
  }
 }
