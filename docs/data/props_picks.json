@@ -5990,5 +5990,213 @@
    "book": "bwin",
    "at": "2026-12-05T00:15+00:00"
   }
+ },
+ "c831f17ecf92e2899770e70dd077daad|kris murray|pts|7.5|under": {
+  "src": "mittags",
+  "player": "Kris Murray",
+  "key": "kris murray",
+  "team": "MEM",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 7.5,
+  "side": "under",
+  "odds": 1.8,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.7728,
+  "p": 0.6134,
+  "ev": 0.1041,
+  "stake": 0.01,
+  "mean": 5.2,
+  "safe": false,
+  "risks": [
+   "Gegner Jrue Holiday fraglich"
+  ],
+  "alt": [
+   {
+    "line": 6.5,
+    "pSim": 0.6955,
+    "p": 0.5361,
+    "minOdds": 1.87
+   },
+   {
+    "line": 8.5,
+    "pSim": 0.8286,
+    "p": 0.6692,
+    "minOdds": 1.49
+   }
+  ],
+  "game": "MEM @ POR",
+  "commence": "2026-12-06T03:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "c831f17ecf92e2899770e70dd077daad|cedric coward|pts|17.5|under": {
+  "src": "mittags",
+  "player": "Cedric Coward",
+  "key": "cedric coward",
+  "team": "MEM",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 17.5,
+  "side": "under",
+  "odds": 1.87,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6158,
+  "p": 0.5758,
+  "ev": 0.0768,
+  "stake": 0.01,
+  "mean": 16.2,
+  "safe": false,
+  "risks": [
+   "Gegner Jrue Holiday fraglich"
+  ],
+  "alt": [
+   {
+    "line": 16.5,
+    "pSim": 0.5609,
+    "p": 0.5209,
+    "minOdds": 1.92
+   },
+   {
+    "line": 18.5,
+    "pSim": 0.6652,
+    "p": 0.6252,
+    "minOdds": 1.6
+   }
+  ],
+  "game": "MEM @ POR",
+  "commence": "2026-12-06T03:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "c831f17ecf92e2899770e70dd077daad|donovan clingan|pts|14.5|over": {
+  "src": "mittags",
+  "player": "Donovan Clingan",
+  "key": "donovan clingan",
+  "team": "POR",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 3.25,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.3728,
+  "p": 0.3279,
+  "ev": 0.0658,
+  "stake": 0.0073,
+  "mean": 13.3,
+  "safe": false,
+  "risks": [
+   "Mitspieler Jrue Holiday fraglich"
+  ],
+  "alt": [],
+  "game": "MEM @ POR",
+  "commence": "2026-12-06T03:10:00Z",
+  "result": null,
+  "value": null
+ },
+ "660e53501179ad96e6e960f9b259529e|isaiah joe|pts|15.5|under": {
+  "src": "mittags",
+  "player": "Isaiah Joe",
+  "key": "isaiah joe",
+  "team": "DET",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 15.5,
+  "side": "under",
+  "odds": 1.95,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6099,
+  "p": 0.5644,
+  "ev": 0.1005,
+  "stake": 0.01,
+  "mean": 14.5,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 14.5,
+    "pSim": 0.5509,
+    "p": 0.5054,
+    "minOdds": 1.98
+   },
+   {
+    "line": 16.5,
+    "pSim": 0.6639,
+    "p": 0.6184,
+    "minOdds": 1.62
+   }
+  ],
+  "game": "BOS @ DET",
+  "commence": "2026-12-06T00:40:00Z",
+  "result": null,
+  "value": null
+ },
+ "660e53501179ad96e6e960f9b259529e|kevin huerter|pts|8.5|over": {
+  "src": "mittags",
+  "player": "Kevin Huerter",
+  "key": "kevin huerter",
+  "team": "DET",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 8.5,
+  "side": "over",
+  "odds": 1.8,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6495,
+  "p": 0.6042,
+  "ev": 0.0875,
+  "stake": 0.01,
+  "mean": 11.3,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "BOS @ DET",
+  "commence": "2026-12-06T00:40:00Z",
+  "result": null,
+  "value": null
+ },
+ "660e53501179ad96e6e960f9b259529e|paul george|pts|17.5|under": {
+  "src": "mittags",
+  "player": "Paul George",
+  "key": "paul george",
+  "team": "BOS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 17.5,
+  "side": "under",
+  "odds": 1.92,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6054,
+  "p": 0.5628,
+  "ev": 0.0806,
+  "stake": 0.01,
+  "mean": 16.4,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 16.5,
+    "pSim": 0.5475,
+    "p": 0.5049,
+    "minOdds": 1.98
+   },
+   {
+    "line": 18.5,
+    "pSim": 0.6554,
+    "p": 0.6129,
+    "minOdds": 1.63
+   }
+  ],
+  "game": "BOS @ DET",
+  "commence": "2026-12-06T00:40:00Z",
+  "result": null,
+  "value": null
  }
 }
