@@ -522,8 +522,9 @@
      "est": false,
      "pid": "9a5909940102f54ed4492ad19236373b|anfernee simons|pts|9.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 1
+     "result": "loss",
+     "nr": 1,
+     "value": 0
     },
     {
      "type": "prop",
@@ -547,8 +548,9 @@
      "est": false,
      "pid": "efc7c7c4a8de1f77ebb8ecd5d7282038|keldon johnson|pts|7.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 2
+     "result": "win",
+     "nr": 2,
+     "value": 8
     },
     {
      "type": "prop",
@@ -572,8 +574,9 @@
      "est": false,
      "pid": "9a5909940102f54ed4492ad19236373b|kentavious caldwell pope|pts|4.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 3
+     "result": "loss",
+     "nr": 3,
+     "value": 4
     },
     {
      "type": "prop",
@@ -597,13 +600,16 @@
      "est": false,
      "pid": "efc7c7c4a8de1f77ebb8ecd5d7282038|cooper flagg|pts|24.5|under",
      "stake": 10.0,
-     "result": null,
-     "nr": 4
+     "result": "loss",
+     "nr": 4,
+     "value": 38
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": -21.0,
+   "done": "2026-12-05T06:39+00:00"
   }
  },
- "kasse": 78.5,
- "frei": 78.5
+ "kasse": 57.5,
+ "frei": 57.5
 }
