@@ -5771,7 +5771,11 @@
   "game": "SAS @ DAL",
   "commence": "2026-12-05T02:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-05T00:15+00:00"
+  }
  },
  "efc7c7c4a8de1f77ebb8ecd5d7282038|keldon johnson|pts|7.5|over": {
   "src": "mittags",
@@ -5809,7 +5813,15 @@
   "game": "SAS @ DAL",
   "commence": "2026-12-05T02:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "Linie jetzt 9.5",
+   "line": 9.5,
+   "odds": 2.9,
+   "ev": 0.1502,
+   "pSim": 0.4379,
+   "at": "2026-12-05T00:15+00:00"
+  }
  },
  "efc7c7c4a8de1f77ebb8ecd5d7282038|kyrie irving|pts|22.5|under": {
   "src": "mittags",
@@ -5849,6 +5861,134 @@
   "game": "SAS @ DAL",
   "commence": "2026-12-05T02:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-05T00:15+00:00"
+  }
+ },
+ "efc7c7c4a8de1f77ebb8ecd5d7282038|keldon johnson|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Keldon Johnson",
+  "key": "keldon johnson",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 2.9,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4379,
+  "p": 0.3966,
+  "ev": 0.1502,
+  "stake": 0.01,
+  "mean": 9.5,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "SAS @ DAL",
+  "commence": "2026-12-05T02:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.9,
+   "pMkt": 0.3183,
+   "clv": -0.0769,
+   "book": "bet365",
+   "at": "2026-12-05T00:15+00:00"
+  }
+ },
+ "efc7c7c4a8de1f77ebb8ecd5d7282038|pj washington|pts|13.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "P.J. Washington",
+  "key": "pj washington",
+  "team": "DAL",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 13.5,
+  "side": "under",
+  "odds": 1.8,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.6571,
+  "p": 0.6091,
+  "ev": 0.0964,
+  "stake": 0.01,
+  "mean": 11.8,
+  "safe": false,
+  "risks": [
+   "Mitspieler Caleb Martin fraglich"
+  ],
+  "alt": [
+   {
+    "line": 12.5,
+    "pSim": 0.5931,
+    "p": 0.5451,
+    "minOdds": 1.83
+   },
+   {
+    "line": 14.5,
+    "pSim": 0.7182,
+    "p": 0.6702,
+    "minOdds": 1.49
+   }
+  ],
+  "game": "SAS @ DAL",
+  "commence": "2026-12-05T02:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.8,
+   "pMkt": 0.518,
+   "clv": -0.0676,
+   "book": "bet365",
+   "at": "2026-12-05T00:15+00:00"
+  }
+ },
+ "efc7c7c4a8de1f77ebb8ecd5d7282038|victor wembanyama|pts|29.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Victor Wembanyama",
+  "key": "victor wembanyama",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 29.5,
+  "side": "under",
+  "odds": 1.87,
+  "book": "op_bwin",
+  "bookName": "bwin",
+  "pSim": 0.6238,
+  "p": 0.5811,
+  "ev": 0.0867,
+  "stake": 0.01,
+  "mean": 27.6,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 28.5,
+    "pSim": 0.5808,
+    "p": 0.5381,
+    "minOdds": 1.86
+   },
+   {
+    "line": 30.5,
+    "pSim": 0.6587,
+    "p": 0.616,
+    "minOdds": 1.62
+   }
+  ],
+  "game": "SAS @ DAL",
+  "commence": "2026-12-05T02:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.87,
+   "pMkt": 0.5,
+   "clv": -0.065,
+   "book": "bwin",
+   "at": "2026-12-05T00:15+00:00"
+  }
  }
 }
