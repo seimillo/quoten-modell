@@ -6029,7 +6029,15 @@
   "game": "MEM @ POR",
   "commence": "2026-12-06T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "Linie jetzt 6.5",
+   "line": 6.5,
+   "odds": 1.99,
+   "ev": 0.0836,
+   "pSim": 0.7024,
+   "at": "2026-12-06T00:01+00:00"
+  }
  },
  "c831f17ecf92e2899770e70dd077daad|cedric coward|pts|17.5|under": {
   "src": "mittags",
@@ -6069,7 +6077,22 @@
   "game": "MEM @ POR",
   "commence": "2026-12-06T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 1.87,
+   "ev": 0.0927,
+   "pSim": 0.6238,
+   "pOut": 0.0,
+   "at": "2026-12-06T00:01+00:00"
+  },
+  "close": {
+   "odds": 1.87,
+   "pMkt": 0.5,
+   "clv": -0.065,
+   "book": "bwin",
+   "at": "2026-12-06T00:01+00:00"
+  }
  },
  "c831f17ecf92e2899770e70dd077daad|donovan clingan|pts|14.5|over": {
   "src": "mittags",
@@ -6096,7 +6119,11 @@
   "game": "MEM @ POR",
   "commence": "2026-12-06T03:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-06T00:01+00:00"
+  }
  },
  "660e53501179ad96e6e960f9b259529e|isaiah joe|pts|15.5|under": {
   "src": "mittags",
@@ -6134,7 +6161,11 @@
   "game": "BOS @ DET",
   "commence": "2026-12-06T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-06T00:01+00:00"
+  }
  },
  "660e53501179ad96e6e960f9b259529e|kevin huerter|pts|8.5|over": {
   "src": "mittags",
@@ -6159,7 +6190,15 @@
   "game": "BOS @ DET",
   "commence": "2026-12-06T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "Linie jetzt 9.5",
+   "line": 9.5,
+   "odds": 2.3,
+   "ev": 0.2328,
+   "pSim": 0.5698,
+   "at": "2026-12-06T00:01+00:00"
+  }
  },
  "660e53501179ad96e6e960f9b259529e|paul george|pts|17.5|under": {
   "src": "mittags",
@@ -6197,6 +6236,175 @@
   "game": "BOS @ DET",
   "commence": "2026-12-06T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 2.02,
+   "ev": 0.1165,
+   "pSim": 0.5993,
+   "pOut": 0.1,
+   "at": "2026-12-06T00:01+00:00"
+  },
+  "close": {
+   "odds": 2.02,
+   "pMkt": 0.4533,
+   "clv": -0.1297,
+   "book": "bet365",
+   "at": "2026-12-06T00:01+00:00"
+  }
+ },
+ "c831f17ecf92e2899770e70dd077daad|jaylen wells|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Jaylen Wells",
+  "key": "jaylen wells",
+  "team": "MEM",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 1.99,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5917,
+  "p": 0.5499,
+  "ev": 0.0943,
+  "stake": 0.01,
+  "mean": 11.5,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "MEM @ POR",
+  "commence": "2026-12-06T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.99,
+   "pMkt": 0.4607,
+   "clv": -0.0832,
+   "book": "bet365",
+   "at": "2026-12-06T00:01+00:00"
+  }
+ },
+ "c831f17ecf92e2899770e70dd077daad|kris murray|pts|6.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Kris Murray",
+  "key": "kris murray",
+  "team": "MEM",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 6.5,
+  "side": "under",
+  "odds": 1.99,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.7024,
+  "p": 0.5445,
+  "ev": 0.0836,
+  "stake": 0.01,
+  "mean": 5.2,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 5.5,
+    "pSim": 0.6095,
+    "p": 0.4517,
+    "minOdds": 2.21
+   },
+   {
+    "line": 7.5,
+    "pSim": 0.7748,
+    "p": 0.617,
+    "minOdds": 1.62
+   }
+  ],
+  "game": "MEM @ POR",
+  "commence": "2026-12-06T03:10:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.99,
+   "pMkt": 0.4607,
+   "clv": -0.0832,
+   "book": "bet365",
+   "at": "2026-12-06T00:01+00:00"
+  }
+ },
+ "660e53501179ad96e6e960f9b259529e|kevin huerter|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Kevin Huerter",
+  "key": "kevin huerter",
+  "team": "DET",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 2.3,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5698,
+  "p": 0.536,
+  "ev": 0.2328,
+  "stake": 0.01,
+  "mean": 11.2,
+  "safe": true,
+  "risks": [],
+  "alt": [],
+  "game": "BOS @ DET",
+  "commence": "2026-12-06T00:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 2.3,
+   "pMkt": 0.4638,
+   "clv": 0.0667,
+   "book": "bet365",
+   "at": "2026-12-06T00:01+00:00"
+  }
+ },
+ "660e53501179ad96e6e960f9b259529e|duncan robinson|pts|13.5|under": {
+  "src": "vor Spielbeginn",
+  "player": "Duncan Robinson",
+  "key": "duncan robinson",
+  "team": "DET",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 13.5,
+  "side": "under",
+  "odds": 1.75,
+  "book": "op_betano",
+  "bookName": "Betano",
+  "pSim": 0.6664,
+  "p": 0.6231,
+  "ev": 0.0904,
+  "stake": 0.01,
+  "mean": 11.7,
+  "safe": true,
+  "risks": [],
+  "alt": [
+   {
+    "line": 12.5,
+    "pSim": 0.6049,
+    "p": 0.5616,
+    "minOdds": 1.78
+   },
+   {
+    "line": 14.5,
+    "pSim": 0.7212,
+    "p": 0.6779,
+    "minOdds": 1.48
+   }
+  ],
+  "game": "BOS @ DET",
+  "commence": "2026-12-06T00:40:00Z",
+  "result": null,
+  "value": null,
+  "close": {
+   "odds": 1.75,
+   "pMkt": 0.5306,
+   "clv": -0.0715,
+   "book": "Betano",
+   "at": "2026-12-06T00:01+00:00"
+  }
  }
 }
