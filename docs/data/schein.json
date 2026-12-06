@@ -637,8 +637,9 @@
      "est": false,
      "pid": "660e53501179ad96e6e960f9b259529e|isaiah joe|pts|15.5|under",
      "stake": 10.0,
-     "result": null,
-     "nr": 1
+     "result": "loss",
+     "nr": 1,
+     "value": 21
     },
     {
      "type": "prop",
@@ -662,8 +663,9 @@
      "est": false,
      "pid": "c831f17ecf92e2899770e70dd077daad|kris murray|pts|7.5|under",
      "stake": 10.0,
-     "result": null,
-     "nr": 2
+     "result": "loss",
+     "nr": 2,
+     "value": 9
     },
     {
      "type": "prop",
@@ -687,8 +689,9 @@
      "est": false,
      "pid": "660e53501179ad96e6e960f9b259529e|kevin huerter|pts|8.5|over",
      "stake": 10.0,
-     "result": null,
-     "nr": 3
+     "result": "win",
+     "nr": 3,
+     "value": 9
     },
     {
      "type": "prop",
@@ -712,13 +715,16 @@
      "est": false,
      "pid": "c831f17ecf92e2899770e70dd077daad|cedric coward|pts|17.5|under",
      "stake": 10.0,
-     "result": null,
-     "nr": 4
+     "result": "win",
+     "nr": 4,
+     "value": 9
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": -3.3,
+   "done": "2026-12-06T06:39+00:00"
   }
  },
- "kasse": 57.5,
- "frei": 57.5
+ "kasse": 54.2,
+ "frei": 54.2
 }

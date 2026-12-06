@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 95,
-  "settled": 86,
-  "brierModel": 0.23945642244186044,
-  "brierMarket": 0.24209361593023257,
-  "brierRaw": 0.2309522253488372,
+  "settled": 88,
+  "brierModel": 0.23963821340909092,
+  "brierMarket": 0.24239692931818183,
+  "brierRaw": 0.231009525,
   "clvN": 79,
   "clvAvg": -0.0153,
   "clvPos": 0.316,
@@ -24,9 +24,9 @@
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 16,
-    "pred": 0.398,
-    "real": 0.375
+    "n": 17,
+    "pred": 0.397,
+    "real": 0.353
    },
    {
     "from": 0.45,
@@ -38,9 +38,9 @@
    {
     "from": 0.55,
     "to": 0.7,
-    "n": 25,
-    "pred": 0.628,
-    "real": 0.52
+    "n": 26,
+    "pred": 0.627,
+    "real": 0.5
    },
    {
     "from": 0.7,
@@ -94,19 +94,19 @@
  "propStats": {
   "by": {
    "mittags": {
-    "n": 78,
-    "profit": -94.1,
-    "roi": -0.1206
+    "n": 84,
+    "profit": -98.2,
+    "roi": -0.1169
    },
    "vorSpiel": {
-    "n": 84,
-    "profit": -30.17,
-    "roi": -0.0359
+    "n": 88,
+    "profit": -52.67,
+    "roi": -0.0599
    },
    "bestaetigt": {
-    "n": 18,
-    "profit": -116.5,
-    "roi": -0.6472
+    "n": 20,
+    "profit": -98.6,
+    "roi": -0.493
    },
    "zurueck": {
     "n": 14,
@@ -114,23 +114,23 @@
     "roi": 0.5564
    },
    "sicher": {
-    "n": 32,
-    "profit": -81.7,
-    "roi": -0.2553
+    "n": 35,
+    "profit": -74.5,
+    "roi": -0.2129
    },
    "unsicher": {
-    "n": 36,
-    "profit": 6.9,
-    "roi": 0.0192
+    "n": 39,
+    "profit": -4.4,
+    "roi": -0.0113
    }
   },
   "clvPos": 0.5,
   "bets": 172,
-  "settled": 162,
-  "profit": -124.27,
-  "roi": -0.0767,
-  "hit": 0.377,
-  "expHit": 0.483,
+  "settled": 172,
+  "profit": -150.87,
+  "roi": -0.0877,
+  "hit": 0.378,
+  "expHit": 0.487,
   "clv": 0.025,
   "clvN": 124
  },
@@ -194,5 +194,15 @@
   "Push-Nachricht „Spielerwetten vor Spielbeginn“: gesendet",
   "Abend-Update NBA: 6 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 9 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-06T06:39:50.547368+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 343 Spiele in der Saison",
+  "Spielerwerte: 2 neue Spielberichte, 474 Spieler",
+  "Trefferliste: 2 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 10",
+  "Tagesschein 2026-12-05 abgerechnet: -3.30 € · Kasse jetzt 54.20 €",
+  "Push-Nachricht „Tagesschein 05,12,: -3,30 €“: gesendet",
+  "Push-Nachricht „Ergebnisse Spielerwetten“: gesendet"
  ]
 }
