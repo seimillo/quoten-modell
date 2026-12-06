@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-06T08:58:14.882136+00:00",
  "credits": {
-  "remaining": 449.0,
+  "remaining": 446.0,
   "used_now": 3.0
  },
  "stats": {
@@ -10,9 +10,9 @@
   "brierModel": 0.23963821340909092,
   "brierMarket": 0.24239692931818183,
   "brierRaw": 0.231009525,
-  "clvN": 72,
-  "clvAvg": -0.0156,
-  "clvPos": 0.306,
+  "clvN": 77,
+  "clvAvg": -0.0167,
+  "clvPos": 0.299,
   "calibration": [
    {
     "from": 0.0,
@@ -134,23 +134,22 @@
   "clv": 0.025,
   "clvN": 124
  },
- "closeUpdated": "2026-12-05T23:21:21.372117+00:00",
+ "closeUpdated": "2026-12-06T23:23:42.261643+00:00",
  "closeLog": [
-  "Kalshi KXNBAGAME: 13 Events",
+  "Kalshi KXNBAGAME: 27 Events",
   "Polymarket nba: 100 Events",
   "Basketball-Reference Ratings 2027: 30 Teams",
   "Basketball-Reference Ratings 2026: 30 Teams",
   "Basketball-Reference Tempo 2027: 31 Teams",
   "Basketball-Reference Spieler 2027: 493 Einträge",
   "Basketball-Reference Spieler 2026: 661 Einträge",
-  "ESPN Verletzungen: 93 Einträge",
-  "NBA-Verletzungsbericht 05.12. 18:15 ET: 67 Spieler, 0 Teams noch nicht gemeldet",
-  "Quoten basketball_nba: 9 Events, 9 mit Buchmacher-Quoten",
-  "Streuung: Markt None, Modell nutzt 13.7812",
-  "NBA: 9 Spiele bewertet, 1 mit Value-Wette",
-  "Abend-Update NBA: 6 Spiele mit geänderter Empfehlung",
-  "Push-Nachricht „Abend-Update: neue ✓-Wetten“: gesendet",
-  "Schlussquoten: 9 Prognosen mit CLV"
+  "ESPN Verletzungen: 91 Einträge",
+  "NBA-Verletzungsbericht 06.12. 18:15 ET: 109 Spieler, 0 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 8 Events, 8 mit Buchmacher-Quoten",
+  "Streuung: Markt None, Modell nutzt 13.6713",
+  "NBA: 5 Spiele bewertet, 0 mit Value-Wette",
+  "Abend-Update NBA: 3 Spiele mit geänderter Empfehlung",
+  "Schlussquoten: 5 Prognosen mit CLV"
  ],
  "params": {
   "nba": {
