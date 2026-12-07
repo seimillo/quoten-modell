@@ -328,6 +328,7 @@ def main():
             log(f"Tagesschein fehlgeschlagen: {e}")
     PR.learn(pstats, now)
     PR.learn_conf(pstats, now)
+    PR.learn_shrink()
     save_json("player_results.json", player_results(pstats, now))
     from .notify import notify_props, notify_props_results
     notify_props_results([T[k] for k in T_before if k in T and T[k].get("result")])

@@ -34,7 +34,12 @@ CONF_P = 0.3                        # Start-Gewicht der Simulation gegenüber de
 GAP_BUCKETS = ((0.0, 0.05), (0.05, 0.10), (0.10, 0.15), (0.15, 1.01))
 W_GRID = [round(i * 0.05, 2) for i in range(21)]
 CONF_PRIOR_N, CONF_MIN_N, CONF_MAX = 400, 200, 0.7
-CONF_MIN_DAYS = 3          # Linien eines Abends hängen zusammen (mehrere Stufen je Spieler) – erst ab 3 Spieltagen lernen
+CONF_MIN_DAYS = 3
+# Selbstkorrektur aus den eigenen Tipps (Fluch des Gewinners): Vorsprung gegenüber der Quote wird mit k geschrumpft,
+# k aus allen abgerechneten Tipps gelernt (Start 1 = volles Vertrauen, vorsichtig dorthin gezogen)
+SHRINK_PRIOR_N = 100
+NO_UNDER = True            # Unter-Wetten vorerst aus: Simulation schätzt Punkte im Schnitt zu niedrig (60 Tipps, −16 %)
+MODEL_V = 2                # Tipps ab 7.12.2026 (mit Selbstkorrektur) – für die Freigabe-Zählung          # Linien eines Abends hängen zusammen (mehrere Stufen je Spieler) – erst ab 3 Spieltagen lernen
 ONE_SIDED_MARGIN = 0.07             # angenommene Marge, wenn nur „über“ angeboten wird
 MIN_EV, MIN_ODDS, MAX_ODDS = 0.05, 1.5, 3.5
 # In der deutschen App nicht spielbar (vom Nutzer geprüft): bet365 hat für Spieler nur Punkte (keine Rebounds, Assists, Dreier)
@@ -282,6 +287,7 @@ def evaluate(games, events, pstats, injuries_by_team, sd_margin, seed=7, tot_cur
     lg = league_rates(pstats)
     corr = corrections()
     ctab = conf_table()
+    k_shr = float((load_json("props_params.json", {}).get("pickShrink") or {}).get("k", 1.0))
     ev_by_id = {e["id"]: e for e in events}
     out = []
     for g in games:
@@ -348,7 +354,9 @@ def evaluate(games, events, pstats, injuries_by_team, sd_margin, seed=7, tot_cur
                 else:
                     c["pMkt"] = min(0.97, (1 / c["odds"]) / (1 + ONE_SIDED_MARGIN))
             w = conf_for(abs(p_sim - c["pMkt"]), ctab)
-            p = w * p_sim + (1 - w) * c["pMkt"]
+            p_raw = w * p_sim + (1 - w) * c["pMkt"]
+            q = 1 / c["odds"]
+            p = min(0.98, max(0.02, q + k_shr * (p_raw - q)))   # Selbstkorrektur: nur ein Teil des Vorsprungs zählt
             ev = p * c["odds"] - 1
             props.append({"player": r["name"], "key": k, "team": team, "stat": stat, "statName": STAT_NAME[stat],
                           "line": line, "side": side, "odds": c["odds"], "book": c["book"],
@@ -357,11 +365,13 @@ def evaluate(games, events, pstats, injuries_by_team, sd_margin, seed=7, tot_cur
                           "expMin": round(float(sims[k]["min"][played].mean()) if played.any() else 0.0, 1),
                           "pOut": round(r["pOut"], 2), "gp": r["gp"],
                           "pSim": round(p_sim, 4), "pMkt": round(c["pMkt"], 4), "p": round(p, 4), "ev": round(ev, 4), "w": w,
+                          "pRaw": round(p_raw, 4), "k": k_shr,
                           "evRaw": round(p_sim * c["odds"] - 1, 4)})
         # ✓: klare Fälle, eine pro Spieler, höchstens 3 pro Spiel
         cands = sorted([p for p in props if p["ev"] >= (MIN_EV if (p["twoSided"] or p["anchored"]) else MIN_EV_ONE_SIDED) and MIN_ODDS <= p["odds"] <= MAX_ODDS and p["gp"] >= 5
                         and p["expMin"] >= 18 and p["pOut"] <= 0.15 and (p["book"], p["stat"]) not in NOT_IN_APP
-                        and p["pSim"] * p["odds"] >= 1.0], key=lambda x: -x["ev"])   # Simulation muss selbst Vorteil sehen
+                        and p["pSim"] * p["odds"] >= 1.0                          # Simulation muss selbst Vorteil sehen
+                        and not (NO_UNDER and p["side"] == "under")], key=lambda x: -x["ev"])
         # „mittags sicher“: Bericht beider Teams da, Spieler selbst gesund, kein wichtiger Mitspieler/Gegner fraglich
         rm = g.get("reportMissing") or {}
         rows_by_team = {g["abbrH"]: hr, g["abbrA"]: ar}
@@ -449,6 +459,7 @@ def track(prop_games, now=None, src="mittags"):
                 new.append((g, p))
                 T[_pid(g["id"], p)] = {"src": src, **{k: p[k] for k in ("player", "key", "team", "stat", "statName", "line", "side",
                                                                "odds", "book", "bookName", "pSim", "p", "ev", "stake", "mean")},
+                                       "pRaw": p.get("pRaw", p["p"]), "pMkt": p.get("pMkt"), "two": bool(p.get("twoSided")), "v": MODEL_V,
                                        "safe": p.get("safe"), "risks": p.get("risks", []), "alt": p.get("alt", []),
                                        "game": g["label"], "commence": g["commence"], "result": None, "value": None}
     save_json("props_picks.json", T)
@@ -538,9 +549,9 @@ def record_close(prop_games, now=None):
         if t.get("result") or parse_time(t["commence"]) <= now:
             continue
         p = by.get(pid)
-        if p:
+        if p and p.get("twoSided"):          # nur echter Über/Unter-Markt – bei Meilensteinen wäre der Marktpreis geschätzt
             t["close"] = {"odds": p["odds"], "pMkt": p["pMkt"], "clv": round(t["odds"] * p["pMkt"] - 1, 4),
-                          "book": p["bookName"], "at": now.isoformat(timespec="minutes")}
+                          "book": p["bookName"], "at": now.isoformat(timespec="minutes"), "two": True}
             n += 1
     save_json("props_picks.json", T)
     log(f"Spielerwetten Schlussquoten: {n}")
@@ -550,7 +561,7 @@ def stats(T=None):
     T = T if T is not None else load_json("props_picks.json", {})
     done = [t for t in T.values() if t.get("result") in ("win", "loss", "push")]
     pr = lambda t: 10 * (t["odds"] - 1) if t["result"] == "win" else -10 if t["result"] == "loss" else 0
-    clv = [t["close"]["clv"] for t in T.values() if t.get("close")]
+    clv = [t["close"]["clv"] for t in T.values() if t.get("close") and t["close"].get("two")]
     profit = sum(pr(t) for t in done)
     hit = [t for t in done if t["result"] != "push"]
     by = {}
@@ -563,11 +574,41 @@ def stats(T=None):
         h = [t for t in rows if t["result"] != "push"]
         by[key] = {"n": len(h), "profit": round(sum(pr(t) for t in rows), 2),
                    "roi": round(sum(pr(t) for t in rows) / (10 * len(h)), 4) if h else None}
+    v2 = [t for t in done if t.get("v") == MODEL_V and t["result"] != "push"]
+    by["v2"] = {"n": len(v2), "profit": round(sum(pr(t) for t in v2), 2),
+                "roi": round(sum(pr(t) for t in v2) / (10 * len(v2)), 4) if v2 else None,
+                "hit": round(sum(t["result"] == "win" for t in v2) / len(v2), 3) if v2 else None}
     return {"by": by, "clvPos": round(sum(1 for c in clv if c > 0) / len(clv), 3) if clv else None,"bets": len(T), "settled": len(done), "profit": round(profit, 2),
             "roi": round(profit / (10 * len(hit)), 4) if hit else None,
             "hit": round(sum(1 for t in hit if t["result"] == "win") / len(hit), 3) if hit else None,
             "expHit": round(sum(t["p"] for t in hit) / len(hit), 3) if hit else None,
             "clv": round(sum(clv) / len(clv), 4) if clv else None, "clvN": len(clv)}
+
+
+def learn_shrink():
+    """Wie viel vom berechneten Vorsprung ist echt? k aus allen abgerechneten Tipps (Log-Score), zum Startwert 1 gezogen."""
+    T = [t for t in load_json("props_picks.json", {}).values() if t.get("result") in ("win", "loss")]
+    Pp = load_json("props_params.json", {})
+    if len(T) < 30:
+        return 1.0
+    grid = [i / 20 for i in range(0, 25)]
+
+    def ll(k):
+        s_ = 0.0
+        for t in T:
+            q = 1 / t["odds"]
+            pr_ = min(0.98, max(0.02, q + k * (t.get("pRaw", t["p"]) - q)))
+            s_ += math.log(pr_ if t["result"] == "win" else 1 - pr_)
+        return s_
+    k_fit = max(grid, key=ll)
+    k = (len(T) * k_fit + SHRINK_PRIOR_N * 1.0) / (len(T) + SHRINK_PRIOR_N)
+    hit = sum(t["result"] == "win" for t in T) / len(T)
+    Pp["pickShrink"] = {"k": round(k, 3), "kFit": k_fit, "n": len(T), "hit": round(hit, 3),
+                        "exp": round(sum(t.get("pRaw", t["p"]) for t in T) / len(T), 3),
+                        "implied": round(sum(1 / t["odds"] for t in T) / len(T), 3)}
+    save_json("props_params.json", Pp)
+    log(f"Selbstkorrektur: Tipps trafen {hit:.0%} (vorhergesagt {Pp['pickShrink']['exp']:.0%}) → k = {k:.2f} (bestes {k_fit:.2f}, n={len(T)})")
+    return k
 
 
 # ---------------- Vertrauen je Abweichung aus allen simulierten Linien ----------------

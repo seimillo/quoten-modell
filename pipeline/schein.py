@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 from .common import load_json, log, parse_time, save_json
 
 BERLIN, ET = ZoneInfo("Europe/Berlin"), ZoneInfo("America/New_York")
-START, EUR, MAX_BETS = 100.0, 10.0, 10
+START, EUR, MAX_BETS = 100.0, 10.0, 5            # höchstens 5 Wetten: nur die stärksten
 START_DAY = "2026-12-01"                 # erster Spieltag der virtuellen Kasse (US-Datum)
 KOMBI_MIN, KOMBI_LEGS = 4.0, 4
 FREEZE = (12, 30)                       # ab dieser Uhrzeit (deutsche Zeit) ist der Schein des Tages fest

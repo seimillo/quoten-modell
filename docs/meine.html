@@ -286,7 +286,7 @@ renderSchein();
 // ---------- Tagesschein des Modells (von der Pipeline geführt) ----------
 function renderSchein(){
   const el = $("schein");
-  if(!SCH || !SCH.days || !Object.keys(SCH.days).length){ el.innerHTML = `<h2>Tagesschein des Modells</h2><p class="hint">Der erste Schein kommt mit dem nächsten Mittagslauf. Ab dann führt das Modell den Schein selbst: virtuelle Kasse ${f((SCH&&SCH.start)||100,0)} €, ${f((SCH&&SCH.eur)||10,0)} € fest, höchstens 10 Wetten, Rest als Kombi – und wertet ihn jeden Morgen automatisch aus.</p>`; return; }
+  if(!SCH || !SCH.days || !Object.keys(SCH.days).length){ el.innerHTML = `<h2>Tagesschein des Modells</h2><p class="hint">Der erste Schein kommt mit dem nächsten Mittagslauf. Ab dann führt das Modell den Schein selbst: virtuelle Kasse ${f((SCH&&SCH.start)||100,0)} €, ${f((SCH&&SCH.eur)||10,0)} € fest, höchstens 5 Wetten, Rest als Kombi – und wertet ihn jeden Morgen automatisch aus.</p>`; return; }
   const days = Object.entries(SCH.days).sort((a,b)=>a[0].localeCompare(b[0]));
   const G = e => e.result==="win" ? e.stake*((e.effOdds||e.odds)-1) : e.result==="loss" ? -e.stake : 0;
   let k = SCH.start; const curve = [{d:"Start", k}];
@@ -317,7 +317,7 @@ function renderSchein(){
     <div class="row"><div><div class="small">Virtuelle Kasse</div><div class="big ${cls(kasse-SCH.start)}">${f(kasse,2)} €</div>
       <div class="small">Start ${f(SCH.start,0)} € am ${dd(SCH.since)} · ${sg(kasse-SCH.start,2)} € (${sg((kasse-SCH.start)/SCH.start*100,1)} %)</div></div>
       <div style="text-align:right"><div class="small">Treffer</div><div class="t">${wins} von ${dec.length}</div><div class="small">Rendite ${staked?sg((kasse-SCH.start)/staked*100,1)+" %":"–"}</div></div></div>
-    <p class="hint">Die Pipeline baut den Schein jeden Mittag selbst (${f(SCH.eur,0)} € fest, höchstens 10 Wetten, Rest als Kombi ab Quote 4,0), hält ihn ab 12:30 Uhr fest und wertet ihn morgens um ca. 6:47 Uhr aus – ganz ohne Eintragen.</p>
+    <p class="hint">Die Pipeline baut den Schein jeden Mittag selbst (${f(SCH.eur,0)} € fest, höchstens 5 Wetten, Rest als Kombi ab Quote 4,0), hält ihn ab 12:30 Uhr fest und wertet ihn morgens um ca. 6:47 Uhr aus – ganz ohne Eintragen.</p>
     ${chart}
     <h3>Je Spieltag</h3><table><thead><tr><th>Spieltag</th><th>Wetten</th><th>Gewinn</th><th>Kasse</th></tr></thead><tbody>${rows.slice().reverse().map(r=>`<tr>
       <td>${dd(r.d)}</td><td>${r.D.bets.length ? `${r.D.bets.filter(e=>e.result==="win").length}/${r.D.bets.filter(e=>e.result==="win"||e.result==="loss").length}${r.fin?"":" · offen"}` : "keine"}</td>
