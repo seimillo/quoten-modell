@@ -40,7 +40,7 @@ def _time(iso):
 
 def _line(g, b):
     return (f"✓ {g['abbrA']} @ {g['abbrH']} {_time(g['commence'])} Uhr: {b['pick']} @ {b['odds']:.2f} {b.get('bookName', '')}"
-            f" · EV {b['ev'] * 100:+.1f} % · Einsatz {b['stake'] * 100:.1f} %")
+            f" · EV {b['ev'] * 100:+.1f} %")
 
 
 def _key(g, b):
@@ -64,7 +64,7 @@ def notify_value_bets(nba, title="Neue Wetten (✓ Modell, ⚡ besser als Pinnac
             continue
         if fl and "⚡" + _key(g, fl) not in sent:
             lines.append(f"⚡ {g['abbrA']} @ {g['abbrH']} {_time(g['commence'])} Uhr: {fl['pick']} @ {fl['odds']:.2f} "
-                         f"{fl.get('bookName', '')} · {fl['evPin'] * 100:+.1f} % über Pinnacle · Einsatz {fl['stake'] * 100:.1f} %")
+                         f"{fl.get('bookName', '')} · {fl['evPin'] * 100:+.1f} % über Pinnacle")
             keys.append(("⚡" + _key(g, fl), g["commence"]))
     if lines and send(title, lines, tags=("basketball", "white_check_mark"), priority=4):
         for k, c in keys:

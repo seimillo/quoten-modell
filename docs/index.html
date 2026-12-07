@@ -58,7 +58,7 @@ footer{max-width:900px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:
     <a href="#spieler" data-nav="spieler">Spieler</a>
     <a href="#geld" data-nav="geld">Großes Geld</a>
     <a href="#treffer" data-nav="treffer">Treffer</a>
-    <a href="meine.html">Meine Wetten</a>
+    <a href="meine.html">Tagesschein</a>
     <a href="#methode" data-nav="methode">Methode</a>
   </nav>
 </div></header>
@@ -68,7 +68,7 @@ footer{max-width:900px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:
   <p class="muted" id="stand">Lade Daten …</p>
   <div class="kpis" id="kpis"></div>
   <div class="card" id="slipCard"><h2>Wettzettel heute</h2><div id="slip"></div>
-  <p class="hint">Alle Empfehlungen auf einen Blick: ✓ = Modell sieht Vorteil (Spiele), ⚡ = Quote besser als die faire Pinnacle-Quote (✓⚡ = beides bei derselben Wette), 🏀 = Spielerwette aus der Simulation. „Chance“: fett die eigene Einschätzung (Simulation, Modell bzw. faire Pinnacle-Quote), darunter die faire Chance der Buchmacher (ohne Marge) und die Chance, die in der angebotenen Quote steckt (1 ÷ Quote). Liegt die eigene Einschätzung über der Quoten-Chance, ist der EV positiv. Einsatz in Prozent deiner Kasse (¼-Kelly). <b>„mind.“</b> = Mindestquote: Steht die Quote in der App darunter, ist der Vorteil weg – dann nicht setzen. Quoten vom Mittagslauf (geplant 10:17 Uhr, GitHub startet oft bis zu 1 Stunde später). Mit <b>＋</b> trägst du eine Wette direkt in <a href="meine.html">„Meine Wetten“</a> ein. Bei 🏀 steht nach dem Lauf kurz vor Spielbeginn (ca. 0:22 Uhr), ob der Tipp noch gilt. <b>🟢 mittags sicher</b>: beide Teams haben ihren Verletzungsbericht abgegeben, der Spieler ist gesund und kein wichtiger Mitspieler oder Gegner ist fraglich – solche Tipps ändern sich bis abends selten. 🟠 = kann sich noch ändern (Grund steht dabei); wer nur mittags setzen kann, nimmt am besten nur 🟢.</p></div>
+  <p class="hint">Alle Empfehlungen auf einen Blick: ✓ = Modell sieht Vorteil (Spiele), ⚡ = Quote besser als die faire Pinnacle-Quote (✓⚡ = beides bei derselben Wette), 🏀 = Spielerwette aus der Simulation. „Chance“: fett die eigene Einschätzung (Simulation, Modell bzw. faire Pinnacle-Quote), darunter die faire Chance der Buchmacher (ohne Marge) und die Chance, die in der angebotenen Quote steckt (1 ÷ Quote). Liegt die eigene Einschätzung über der Quoten-Chance, ist der EV positiv. <b>„mind.“</b> = Mindestquote: darunter ist der Vorteil weg. Quoten vom Mittagslauf (geplant 10:17 Uhr, GitHub startet oft bis zu 1 Stunde später). Der <a href="meine.html">Tagesschein</a> des Modells (virtuelle Kasse, 10 € je Wette, höchstens 5) wird daraus gebaut und automatisch ausgewertet. Bei 🏀 steht nach dem Lauf kurz vor Spielbeginn (ca. 0:22 Uhr), ob der Tipp noch gilt. <b>🟢 mittags sicher</b>: beide Teams haben ihren Verletzungsbericht abgegeben, der Spieler ist gesund und kein wichtiger Mitspieler oder Gegner ist fraglich – solche Tipps ändern sich bis abends selten. 🟠 = kann sich noch ändern (Grund steht dabei).</p></div>
   <div class="card"><h2>Alle Spiele</h2><div id="top"></div>
   <p class="hint">Erwartungswert (EV) = Chance × Quote − 1 zur besten Quote aller Buchmacher mit deutscher Lizenz (Tipico, Winamax, Betano, Betway, LeoVegas, 888sport). ✓ = strenge Auswahl: EV ≥ 3 % (Gesamtpunkte 5 %) und auch gegenüber Pinnacle nicht schlechter, höchstens eine Wette pro Spiel. Die Chance ist eine Mischung aus Modell und Markt (Markt-Anker), darum sind die Werte bewusst vorsichtig.</p></div>
 </section>
@@ -79,13 +79,6 @@ footer{max-width:900px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:
 <section data-view="geld"><div class="card"><h2>Großes Geld auf Polymarket</h2>
   <p class="hint">Einzelne Einsätze ab 1.000 $ in den letzten 48 Stunden auf Polymarket, plus die Kalshi-Preise. Prognosemärkte haben kleine Margen – dort handeln oft gut informierte Leute. Sie zählen im Markt-Anker zur Hälfte.</p>
   <div id="whales"></div></div></section>
-<section data-view="meine"><div class="card"><h2>Meine Wetten</h2>
-  <p><a class="btn" href="meine.html">Zur Seite „Meine Wetten“ (Kasse, Verlauf, Auswertung)</a></p>
-  <p class="hint">Trag hier ein, was du wirklich gesetzt hast – am schnellsten mit <b>＋</b> im Wettzettel, sonst in der Übersicht bei jedem Spiel unter „Wetten“. Spielerwetten werden mit den echten Spielerwerten ausgewertet. Ausgewertet wird automatisch nach dem Spiel. Gespeichert wird nur auf diesem Gerät im Browser; mit „Sichern“ und „Laden“ kannst du die Liste aufs andere Gerät mitnehmen.</p>
-  <div class="form"><label class="small" for="kasse">Deine Kasse (€)</label><input id="kasse" type="number" min="0" step="10" inputmode="decimal" placeholder="z. B. 200"><label class="small" for="fest">Fester Einsatz (€)</label><input id="fest" type="number" min="0" step="1" inputmode="decimal" placeholder="z. B. 10"><span class="small">– ist er gesetzt, gilt er für jede Wette (statt Prozent der Kasse).</span></div>
-  <div id="mine"></div>
-  <div class="form"><button class="btn ghost" id="exp">Sichern (Datei)</button><label class="btn ghost">Laden<input type="file" id="imp" accept=".json,application/json" hidden></label></div>
-</div></section>
 <section data-view="treffer"><div class="card"><h2>Trefferliste</h2>
   <p class="hint">Jede Prognose wird bis zum Spielbeginn aktualisiert, dann eingefroren und nach dem Spiel ausgewertet.</p>
   <div id="learn"></div>
@@ -144,17 +137,17 @@ $("kpis").innerHTML = st ? `
   <div class="kpi"><div class="k">✓-Wetten à 10 €</div><div class="v ${cls(st.profit)}">${sg(st.profit,2)} €</div><div class="hint">${st.valueBets} Wetten</div></div>` : "";
 
 function tag(b){
-  if(b.value) return `<span class="tag good">✓ ${esc(b.pick)} ${sg(b.ev*100)} %<br><span class="small">${f(b.odds,2)} ${esc(b.bookName||"")} · Einsatz ${f(b.stake*100,1)} %</span></span>`;
+  if(b.value) return `<span class="tag good">✓ ${esc(b.pick)} ${sg(b.ev*100)} %<br><span class="small">${f(b.odds,2)} ${esc(b.bookName||"")}</span></span>`;
   return b.ev>0 ? `<span class="tag none">knapp: ${esc(b.pick)} ${sg(b.ev*100)} %</span>` : `<span class="tag none">kein Value</span>`; }
 function flashTag(g){
   const x=g.flash; if(!x) return "";
-  return `<div class="small" style="color:var(--accent)">⚡ ${esc(x.pick)} @ ${f(x.odds,2)} ${esc(x.bookName||"")} · ${sg(x.evPin*100,1)} % über Pinnacle · Einsatz ${f(x.stake*100,1)} %</div>`; }
+  return `<div class="small" style="color:var(--accent)">⚡ ${esc(x.pick)} @ ${f(x.odds,2)} ${esc(x.bookName||"")} · ${sg(x.evPin*100,1)} % über Pinnacle</div>`; }
 function changeTag(g){
   if(!g.eveningUpdate || !g.middayBest) return "";
   return g.changed ? `<div class="small" style="color:var(--warn)">⚠ Abend-Update ${new Date(g.eveningUpdate).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})}: Empfehlung geändert (mittags: ${esc(g.middayBest.pick)}${g.middayBest.value?" ✓":""})</div>`
                    : `<div class="small">Abend-Update ${new Date(g.eveningUpdate).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})}: Empfehlung unverändert</div>`; }
 function betsTable(bets){
-  const why = b => b.value ? `<b class="pos">✓ Einsatz ${f(b.stake*100,1)} % der Kasse</b>` : esc(b.why || (b.ev<0.03?"EV unter 3 %":b.evPin!=null&&b.evPin<0?"Pinnacle sieht es anders":"ohne Pinnacle EV unter 5 %"));
+  const why = b => b.value ? `<b class="pos">✓ Tipp</b>` : esc(b.why || (b.ev<0.03?"EV unter 3 %":b.evPin!=null&&b.evPin<0?"Pinnacle sieht es anders":"ohne Pinnacle EV unter 5 %"));
   return `<table><thead><tr><th>Wette</th><th>Quote</th><th>Chance</th><th>EV</th></tr></thead><tbody>${bets.map(b=>`<tr><td>${esc(b.market)}<div class="small">${esc(b.pick)}</div><div class="small">${why(b)}</div></td>
     <td>${f(b.odds,2)}<div class="small">${esc(b.bookName||"")}</div>${b.mainOdds&&b.mainBook!==b.bookName?`<div class="small">${esc(b.mainBook)} ${f(b.mainOdds,2)}</div>`:""}</td>
     <td>${pct(b.p)}<div class="small">Modell ${pct(b.pModel)}</div></td>
@@ -175,10 +168,6 @@ function nbaCard(g){
     <div class="body"><h3>Punktdifferenz ${esc(g.abbrH)}</h3><table><tbody>${parts}
       <tr><td><b>Ergebnis</b><div class="small">${esc(g.abbrA)} ${f(g.ptsA)} : ${f(g.ptsH)} ${esc(g.abbrH)} · ${f(g.poss)} Ballbesitze</div></td><td><b>${sg(g.margin)}</b></td></tr></tbody></table>
       <h3>Wetten</h3>${betsTable(g.bets)}
-      <div class="form" data-game="${esc(g.id)}"><select class="bsel">${g.bets.map((b,i)=>`<option value="${i}">${b.value?"✓ ":""}${esc(b.market)}: ${esc(b.pick)}</option>`).join("")}</select>
-        <input type="number" class="bodds" step="0.01" min="1.01" value="${f(g.bets[0].odds,2).replace(",",".")}" aria-label="Quote">
-        <input type="number" class="bstake" step="1" min="0" value="10" aria-label="Einsatz in Euro"><span class="small">€</span>
-        <button class="btn addbet">Gesetzt</button></div>
       ${g.schedule?`<h3>Spielplan</h3><p class="small">${["away","home"].map(sd=>{const x=g.schedule[sd];return `${esc(sd==="away"?g.abbrA:g.abbrH)}: ${x.rest} Ruhetag(e)${x.dens?` · ${x.dens>1?"4 in 6 & 3 in 4":"3 in 4 / 4 in 6"}`:""}${x.km?` · ${f(x.km,0)} km Reise (gewichtet)`:""}`}).join("<br>")}</p>`:""}
       <h3>Verletzungen <span class="small">(${g.injuryReport?`offizieller NBA-Bericht ${esc(g.injuryReport)}, sonst ESPN`:"ESPN"})</span></h3><p class="small">${esc(g.abbrA)}: ${inj("away")}<br>${esc(g.abbrH)}: ${inj("home")}</p></div></details>`;
 }
@@ -274,134 +263,6 @@ $("trk").innerHTML = rows.length ? `<table><thead><tr><th>Spiel</th><th>Wette</t
   hit.addEventListener("pointerleave",()=>{tip.style.display="none"; vline.setAttribute("visibility","hidden");});
 })();
 
-// ---------- Meine Wetten (nur auf diesem Gerät) ----------
-const KEY="meineWetten"; let memMine=[];
-const kasse = () => { try{ return parseFloat(localStorage.getItem("kasse")||"")||0; }catch(e){ return 0; } };
-const fest = () => { try{ return parseFloat(localStorage.getItem("fest")||"")||0; }catch(e){ return 0; } };
-const einsatzEur = x => fest() || (kasse()&&x.stake ? Math.max(1,Math.round(kasse()*x.stake*2)/2) : 10);
-const getMine=()=>{ try{ return JSON.parse(localStorage.getItem(KEY)||"[]"); }catch(e){ return memMine; } };
-const setMine=a=>{ memMine=a; try{ localStorage.setItem(KEY, JSON.stringify(a)); }catch(e){} renderMine(); };
-const gameById = Object.fromEntries(nba.map(g=>[g.id,g]));
-const SIDX = {pts:2, reb:3, ast:4, fg3m:5};
-function settleProp(w){
-  const t = PT[w.pid]; if(t && t.result) return {res:t.result, val:t.value};
-  const rows = (PRES.players||{})[`${w.team}|${w.key}`] || [];
-  if (Date.now() < new Date(w.commence).getTime() + 2.5*3600e3) return null;      // Spiel läuft noch oder hat nicht begonnen
-  const d0 = new Date(w.commence).toLocaleDateString("sv-SE",{timeZone:"America/New_York"}); // Spieltag wie in den Spielberichten
-  const g = rows.find(r=>r[0]===d0);
-  if(!g) return (Date.now() - new Date(w.commence).getTime() > 2*864e5) ? {res:"push", val:"–"} : null;
-  const v = g[SIDX[w.stat]];
-  return {res: v===w.line ? "push" : ((v > w.line) === (w.side==="over") ? "win" : "loss"), val:v};
-}
-function clvMine(w){
-  if(w.type==="prop"){ const t = PT[w.pid]; return t && t.close ? w.odds*t.close.pMkt-1 : null; }
-  const r = picksAll[w.gameId]; if(!r) return null;
-  if(r.bet && r.close && r.bet.pick===w.pick) return w.odds*r.close.pFair-1;
-  if(r.flash && r.flashClose && r.flash.pick===w.pick) return w.odds*r.flashClose.pFair-1;
-  return null;
-}
-function settleMine(w){
-  if(w.manual) return w.manual;
-  if(w.type==="kombi"){                                   // alle Beine müssen gewinnen; „zurück“-Beine fallen raus
-    const rs = (w.legs||[]).map(settleMine);
-    if(rs.includes("loss")) return "loss";
-    if(rs.some(r=>!r)) return null;
-    const live = w.legs.filter((l,i)=>rs[i]==="win");
-    w._eff = live.length ? w.odds * live.reduce((q,l)=>q*l.odds,1) / w.legs.reduce((q,l)=>q*l.odds,1) : 1;
-    return live.length ? "win" : "push";
-  }
-  if(w.type==="prop"){ const s = settleProp(w); return s && s.res; }
-  const r = picksAll[w.gameId]; if(!r || !r.score) return null;
-  const [h,a] = r.score.split(":").map(Number); let d;
-  if(w.market==="Sieg") d = w.side==="home" ? h-a : a-h;
-  else if(w.market==="Handicap") d = (w.side==="home" ? h-a : a-h) + Number(w.line);
-  else d = (w.side==="over" ? 1 : -1) * (h+a-Number(w.line));
-  return d>0?"win":d<0?"loss":"push";
-}
-const gainOf = w => w.res==="win"?w.stake*((w._eff||w.odds)-1):w.res==="loss"?-w.stake:0;
-const kindOf = w => w.kind || (w.value ? "✓" : "eigene");
-function mineExtra(list, done){
-  if(!done.length) return "";
-  // je Art
-  const kinds = {}; for(const w of done){ const k=kindOf(w); (kinds[k]=kinds[k]||[]).push(w); }
-  const byKind = Object.entries(kinds).map(([k,ws])=>{ const st=ws.reduce((s,w)=>s+w.stake,0), g=ws.reduce((s,w)=>s+gainOf(w),0);
-    return `<tr><td>${esc(k==="eigene"?"eigene Wahl":k==="🏀"?"🏀 Spieler":k==="⚡"?"⚡ besser als Pinnacle":"✓ Modell")}</td><td>${ws.length}</td><td>${f(st,0)} €</td><td class="${cls(g)}">${sg(g,2)} €</td><td class="${cls(g)}">${st?sg(g/st*100,1)+" %":"–"}</td></tr>`; }).join("");
-  // CLV
-  const cl = list.map(clvMine).filter(x=>x!=null);
-  // Modell im gleichen Zeitraum (je 10 €)
-  const from = done.reduce((m,w)=>w.commence<m?w.commence:m, done[0].commence), to = done.reduce((m,w)=>w.commence>m?w.commence:m, done[0].commence);
-  const inR = c => c>=from && c<=to;
-  const mg = Object.values(picks).filter(r=>r.bet&&r.bet.value&&r.betResult&&r.betResult!=="push"&&inR(r.commence));
-  const mp = Object.values(PT).filter(t=>t.result&&t.result!=="push"&&inR(t.commence));
-  const mGain = mg.reduce((s,r)=>s+(r.betResult==="win"?10*(r.bet.odds-1):-10),0) + mp.reduce((s,t)=>s+(t.result==="win"?10*(t.odds-1):-10),0);
-  const mN = mg.length + mp.length;
-  const st = done.reduce((s,w)=>s+w.stake,0), g = done.reduce((s,w)=>s+gainOf(w),0);
-  // Verlauf
-  const days = {}; for(const w of done){ const d = new Date(w.commence).toLocaleDateString("sv-SE",{timeZone:"Europe/Berlin"}); days[d]=(days[d]||0)+gainOf(w); }
-  let cum = 0; const pts = Object.keys(days).sort().map(d=>({d, v:(cum+=days[d])}));
-  let chart = "";
-  if(pts.length>=2){
-    const W=600,H=160,P=28, lo=Math.min(0,...pts.map(p=>p.v)), hi=Math.max(0,...pts.map(p=>p.v)), sp=(hi-lo)||1;
-    const X=i=>P+i*(W-2*P)/(pts.length-1), Y=v=>H-P-(v-lo)*(H-2*P)/sp;
-    chart = `<h3>Dein Gewinn über die Zeit</h3><div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gewinn kumuliert, zuletzt ${f(cum,2)} Euro">
-      <line x1="${P}" x2="${W-P}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/>
-      <polyline fill="none" stroke="var(--chart)" stroke-width="2.5" points="${pts.map((p,i)=>X(i)+","+Y(p.v)).join(" ")}"/>
-      <text x="${W-P}" y="${Y(cum)-6}" text-anchor="end" font-size="13" fill="var(--ink)">${sg(cum,2)} €</text>
-      <text x="${P}" y="${H-6}" font-size="11" fill="var(--muted)">${pts[0].d.slice(5).split("-").reverse().join(".")}</text>
-      <text x="${W-P}" y="${H-6}" text-anchor="end" font-size="11" fill="var(--muted)">${pts[pts.length-1].d.slice(5).split("-").reverse().join(".")}</text></svg></div>`;
-  }
-  return `<h3>Auswertung</h3><table><thead><tr><th>Art</th><th>Wetten</th><th>Einsatz</th><th>Gewinn</th><th>Rendite</th></tr></thead><tbody>${byKind}</tbody></table>
-    <p class="small">${cl.length?`<b>Dein CLV:</b> <span class="${cls(cl.reduce((a,b)=>a+b,0)/cl.length)}">${sg(cl.reduce((a,b)=>a+b,0)/cl.length*100,1)} %</span> im Schnitt (${cl.length} Wetten mit Schlussquote, ${pct(cl.filter(x=>x>0).length/cl.length)} positiv) – der beste frühe Hinweis, ob du gute Quoten erwischst. `:""}
-    <b>Vergleich:</b> Du ${st?sg(g/st*100,1)+" %":"–"} Rendite · alle ✓-Tipps des Modells im selben Zeitraum (je 10 €) ${mN?sg(mGain/(10*mN)*100,1)+" % aus "+mN+" Wetten":"– noch keine ausgewertet"}.</p>${chart}`;
-}
-function renderMine(){
-  const list = getMine().map(w=>({...w, res:settleMine(w), pv:w.type==="prop"?(settleProp(w)||{}).val:null}));
-  const done = list.filter(w=>w.res), stake = done.reduce((s,w)=>s+w.stake,0);
-  const gain = done.reduce((s,w)=>s+gainOf(w),0);
-  const offen = list.filter(w=>!w.res).reduce((s,w)=>s+w.stake,0);
-  const kas = kasse() ? `<div class="kpi"><div class="k">Kasse jetzt</div><div class="v ${cls(gain)}">${f(kasse()+gain,2)} €</div><div class="hint">Start ${f(kasse(),0)} € · ${f(offen,0)} € offen gesetzt</div></div>` : "";
-  $("mine").innerHTML = list.length ? `<div class="kpis">${kas}
-    <div class="kpi"><div class="k">Wetten</div><div class="v">${list.length}</div><div class="hint">${list.length-done.length} offen</div></div>
-    <div class="kpi"><div class="k">Gewinn</div><div class="v ${cls(gain)}">${sg(gain,2)} €</div><div class="hint">aus ${f(stake,0)} € Einsatz</div></div>
-    <div class="kpi"><div class="k">Rendite</div><div class="v ${cls(gain)}">${stake?sg(gain/stake*100,1)+" %":"–"}</div></div>
-    <div class="kpi"><div class="k">Trefferquote</div><div class="v">${done.length?pct(done.filter(w=>w.res==="win").length/done.length):"–"}</div></div></div>
-    <table><thead><tr><th>Spiel</th><th>Wette</th><th>Quote</th><th>Ergebnis</th><th></th></tr></thead><tbody>${list.sort((a,b)=>String(b.commence).localeCompare(String(a.commence))).map(w=>`<tr>
-    <td>${esc(w.label)}<div class="small">${new Date(w.commence).toLocaleDateString("de-DE",{day:"2-digit",month:"2-digit"})}</div></td>
-    <td>${kindOf(w)==="eigene"?"":esc(kindOf(w))+" "}${esc(w.pick)}<div class="small">${esc(w.market)} · ${f(w.stake,2)} €</div>${w.type==="prop"?preTxt((PT[w.pid]||{}).pre):""}</td>
-    <td><b>${f(w.odds,2)}</b><div class="small">${esc(w.book||"")}</div>${clvMine(w)!=null?`<div class="small ${cls(clvMine(w))}">CLV ${sg(clvMine(w)*100,1)} %</div>`:""}</td>
-    <td>${!w.res?'<span class="small">offen</span>':w.res==="win"?`<b class="pos">+${f(w.stake*(w.odds-1),2)} €</b>`:w.res==="loss"?`<b class="neg">−${f(w.stake,2)} €</b>`:"zurück"}${w.pv!=null&&w.pv!=="–"?`<div class="small">echt ${w.pv}</div>`:""}</td>
-    <td><button class="btn x del" data-ts="${w.ts}" title="Löschen">✕</button></td></tr>`).join("")}</tbody></table>${mineExtra(list, done)}` : `<p class="hint">Noch keine eigenen Wetten eingetragen.</p>`;
-}
-document.addEventListener("change", e=>{
-  if(!e.target.classList.contains("bsel")) return;
-  const box=e.target.closest(".form"), g=gameById[box.dataset.game], b=g.bets[+e.target.value];
-  box.querySelector(".bodds").value = b.odds.toFixed(2);
-});
-document.addEventListener("click", e=>{
-  if(e.target.classList.contains("addbet")){
-    const box=e.target.closest(".form"), g=gameById[box.dataset.game], b=g.bets[+box.querySelector(".bsel").value];
-    const odds=parseFloat(box.querySelector(".bodds").value), stake=parseFloat(box.querySelector(".bstake").value);
-    if(!(odds>1) || !(stake>0)){ e.target.textContent="Quote/Einsatz prüfen"; return; }
-    setMine([...getMine(), {ts:Date.now(), gameId:g.id, label:`${g.abbrA} @ ${g.abbrH}`, commence:g.commence, market:b.market, side:b.side,
-      line:b.line, pick:b.pick, odds, stake, book:b.bookName, value:!!b.value, kind:b.value?"✓":"eigene", type:"game", ev:b.ev}]);
-    e.target.textContent="✓ gespeichert"; setTimeout(()=>e.target.textContent="Gesetzt",1500);
-  }
-  if(e.target.classList.contains("del")){ setMine(getMine().filter(w=>String(w.ts)!==e.target.dataset.ts)); }
-  if(e.target.id==="exp"){
-    const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([JSON.stringify(getMine(),null,1)],{type:"application/json"}));
-    a.download="meine-wetten.json"; a.click();
-  }
-});
-$("kasse").value = kasse() || "";
-$("fest").value = fest() || "";
-$("fest").addEventListener("change", e=>{ try{ localStorage.setItem("fest", String(parseFloat(e.target.value)||"")); }catch(err){} location.reload(); });
-$("kasse").addEventListener("change", e=>{ try{ localStorage.setItem("kasse", String(parseFloat(e.target.value)||"")); }catch(err){} renderMine(); });
-$("imp").addEventListener("change", async e=>{
-  const file=e.target.files[0]; if(!file) return;
-  try{ const add=JSON.parse(await file.text()); const have=new Set(getMine().map(w=>w.ts));
-       setMine([...getMine(), ...add.filter(w=>w && w.gameId && !have.has(w.ts))]); }catch(err){ $("mine").insertAdjacentHTML("afterbegin",'<p class="neg">Datei nicht lesbar.</p>'); }
-});
-
 // ---------- Spielerwetten ----------
 const PROPS = await load("props.json", {games:[]});
 const PT = await load("props_picks.json", {});
@@ -453,116 +314,42 @@ for (const g of PROPS.games) {
     own:p.pSim, ownLbl:"Simulation", mkt:p.pMkt, mktLbl:p.anchored?"bwin fair":p.twoSided?"Buchmacher fair":"Buchm. geschätzt"});
 }
 slip.sort((a,b)=>String(a.t).localeCompare(String(b.t)) || b.ev-a.ev);
-// ---------- Tagesschein: passend zur Kasse, höchstens 10 Wetten ----------
+// ---------- Tagesschein des Modells (von der Pipeline gebaut) ----------
 const MAX_SCHEIN = 5;
 const SCH = await load("schein.json", null);
 const schDay = new Date().toLocaleDateString("sv-SE",{timeZone:"America/New_York"});   // US-Spieltag = kommende Nacht
 const serverDay = SCH && SCH.days && SCH.days[schDay];
 const keyOf = x => x.log ? (x.log.pid || x.log.gameId+"|"+x.log.pick) : (x.pid || x.gameId+"|"+x.pick);
 const scheinInfo = (()=>{
-  if (serverDay) {                       // Schein der Pipeline: wird automatisch ausgewertet
-    const nr = {}; for (const e of serverDay.bets) if (e.type!=="kombi") nr[keyOf(e)] = e.nr;
-    slip.forEach(x=>{ if (nr[keyOf(x)]) x.schein = nr[keyOf(x)]; });
-    const kb = serverDay.bets.find(e=>e.type==="kombi");
-    const kombi = kb ? {...kb, legs: kb.legs.map(l=>({...l, t:l.commence, pMin:l.p, hint:"", log:l}))} : null;
-    const singles = serverDay.bets.filter(e=>e.type!=="kombi");
-    return {server:true, eur:SCH.eur, frei:serverDay.frei, kasse:serverDay.kasse, pick:singles.length, rest:kb?kb.stake:0, kombi,
-            frozen:serverDay.frozen, missing: singles.filter(e=>!slip.some(x=>keyOf(x)===keyOf(e)))};
-  }
-  const eur = fest() || 10, mine = getMine().map(w=>({...w, res:settleMine(w)}));
-  const frei = kasse() + mine.filter(w=>w.res).reduce((s,w)=>s+gainOf(w),0) - mine.filter(w=>!w.res).reduce((s,w)=>s+w.stake,0);
-  const ids = new Set(slip.map(x=>x.log.gameId));
-  const schon = mine.filter(w=>!w.res && (ids.has(w.gameId) || (w.legs||[]).some(l=>ids.has(l.gameId)))).length;
-  if (!slip.length) return null;
-  if (schon) return {schon, eur, frei};
-  const n = kasse() ? Math.max(0, Math.min(MAX_SCHEIN, Math.floor((frei + 1e-9) / eur))) : Math.min(MAX_SCHEIN, slip.length);
-  // Rangfolge: Vorteil, abgewertet bei 🟠 und bei nur geschätztem Marktpreis; je Spiel erst eine, dann höchstens zwei
-  const score = x => x.ev * (x.safe===false ? 0.6 : 1) * (x.mktLbl==="Buchm. geschätzt" ? 0.7 : 1);
-  const order = slip.map((x,i)=>i).sort((a,b)=>score(slip[b])-score(slip[a]));
-  const per = {}, pick = [];
-  for (const cap of [1,2]) for (const i of order) {
-    if (pick.length >= n || pick.includes(i) || (per[slip[i].game]||0) >= cap) continue;
-    pick.push(i); per[slip[i].game] = (per[slip[i].game]||0) + 1;
-  }
-  pick.forEach((i,k)=>slip[i].schein = k+1);
-  // Rest der Kasse (weniger als ein Einzel-Einsatz): Kombi mit Gesamtquote ab 4,0 – alles bei einem Anbieter, je Spiel ein Bein
-  const rest = Math.floor((frei - pick.length*eur) * 10) / 10;
-  let kombi = null;
-  if (kasse() && rest >= 1 && rest < eur) {
-    const KMIN = 4.0, KMAX_LEGS = 4;
-    const build = (pool, book) => {
-      const legs = [], games = new Set();
-      for (const i of pool) { const x = slip[i];
-        if (x.book !== book || games.has(x.game) || x.ev <= 0) continue;
-        legs.push(i); games.add(x.game);
-        if (legs.length >= 2 && legs.reduce((q,j)=>q*slip[j].odds,1) >= KMIN) break;
-        if (legs.length >= KMAX_LEGS) break; }
-      const q = legs.reduce((q,j)=>q*slip[j].odds,1);
-      if (legs.length < 2 || q < KMIN) return null;
-      const pr = legs.reduce((q,j)=>q*(slip[j].pMin||1/slip[j].odds*(1+slip[j].ev)),1);
-      return {legs: legs.map(j=>slip[j]), odds:q, p:pr, ev: pr*q-1, book};   // Objekte, nicht Positionen (Liste wird danach umsortiert)
-    };
-    const notIn = order.filter(i=>!pick.includes(i)), all = order;
-    const books = [...new Set(slip.map(x=>x.book))];
-    for (const pool of [notIn, all]) {
-      const opts = books.map(b=>build(pool,b)).filter(Boolean).sort((a,b)=>b.ev-a.ev);
-      if (opts.length) { kombi = {...opts[0], stake: rest}; break; }
-    }
-  }
-  return {n, eur, frei, pick: pick.length, rest, kombi};
+  if (!serverDay) return null;          // Tagesschein der Pipeline (virtuelle Kasse, wird automatisch ausgewertet)
+  const nr = {}; for (const e of serverDay.bets) if (e.type!=="kombi") nr[keyOf(e)] = e.nr;
+  slip.forEach(x=>{ if (nr[keyOf(x)]) x.schein = nr[keyOf(x)]; });
+  const kb = serverDay.bets.find(e=>e.type==="kombi");
+  const kombi = kb ? {...kb, legs: kb.legs.map(l=>({...l, t:l.commence, pMin:l.p, hint:""}))} : null;
+  const singles = serverDay.bets.filter(e=>e.type!=="kombi");
+  return {eur:SCH.eur, kasse:serverDay.kasse, pick:singles.length, kombi, frozen:serverDay.frozen,
+          missing: singles.filter(e=>!slip.some(x=>keyOf(x)===keyOf(e)))};
 })();
 // Schein zuerst (in Rangfolge), dann die übrigen Tipps nach Uhrzeit
 slip.sort((a,b)=>(a.schein||99)-(b.schein||99) || String(a.t).localeCompare(String(b.t)));
 const sumStake = slip.reduce((s,x)=>s+(x.stake||0),0);
-const scheinHead = !scheinInfo ? "" : scheinInfo.server
-  ? `<div class="card" style="background:var(--soft);margin-bottom:10px;padding:12px"><b>Tagesschein des Modells: ${scheinInfo.pick} Wette${scheinInfo.pick===1?"":"n"} à ${f(scheinInfo.eur,0)} €${scheinInfo.kombi?` + Rest-Kombi ${f(scheinInfo.kombi.stake,2)} €`:""}</b>
-     <div class="small">Virtuelle Kasse ${f(scheinInfo.kasse,2)} € · heute eingesetzt ${f(scheinInfo.pick*scheinInfo.eur+(scheinInfo.kombi?scheinInfo.kombi.stake:0),2)} € · ${scheinInfo.frozen||new Date().toLocaleTimeString("de-DE",{timeZone:"Europe/Berlin",hour:"2-digit",minute:"2-digit"})>="12:30"||new Date().toLocaleTimeString("de-DE",{timeZone:"Europe/Berlin",hour:"2-digit",minute:"2-digit"})<"09:00"?"fest (ab 12:30 Uhr)":"bis 12:30 Uhr kann ein neuer Lauf ihn mit frischen Quoten neu bauen"} · wird automatisch ausgewertet (<a href="meine.html">Ergebnisse</a>)</div>
-     ${scheinInfo.missing.length?`<div class="small">Schon begonnen oder nicht mehr im Wettzettel: ${scheinInfo.missing.map(e=>esc(e.pick)).join(", ")}</div>`:""}</div>` + kombiHtml(scheinInfo)
-  : scheinInfo.schon
-  ? `<div class="card" style="background:var(--soft);margin-bottom:10px;padding:12px"><b>Für diesen Spieltag hast du schon ${scheinInfo.schon} Wette${scheinInfo.schon>1?"n":""} gesetzt.</b><div class="small">Der nächste Tagesschein kommt mit dem Mittagslauf. Darunter alle Tipps zum Nachschauen.</div></div>`
-  : `<div class="card" style="background:var(--soft);margin-bottom:10px;padding:12px"><b>Dein Tagesschein: ${scheinInfo.pick} Wette${scheinInfo.pick===1?"":"n"} à ${f(scheinInfo.eur,0)} € = ${f(scheinInfo.pick*scheinInfo.eur,0)} €</b>
-     <div class="small">${kasse()?`Frei verfügbar ${f(scheinInfo.frei,2)} € · `:"Trag unter <a href=\"meine.html\">Meine Wetten</a> deine Kasse ein, dann passt sich der Schein an. · "}höchstens ${MAX_SCHEIN} Wetten · je Spiel möglichst nur eine · 🟢 und Wetten mit echtem Marktpreis zuerst</div>
-     ${scheinInfo.pick===0?`<div class="small neg">Die Kasse reicht heute für keine Wette à ${f(scheinInfo.eur,0)} €.</div>`:""}</div>` + kombiHtml(scheinInfo);
+const scheinHead = !scheinInfo ? "" :
+  `<div class="card" style="background:var(--soft);margin-bottom:10px;padding:12px"><b>Tagesschein des Modells: ${scheinInfo.pick} Wette${scheinInfo.pick===1?"":"n"} à ${f(scheinInfo.eur,0)} €${scheinInfo.kombi?` + Rest-Kombi ${f(scheinInfo.kombi.stake,2)} €`:""}</b>
+     <div class="small">Virtuelle Kasse ${f(scheinInfo.kasse,2)} € · ${scheinInfo.frozen||new Date().toLocaleTimeString("de-DE",{timeZone:"Europe/Berlin",hour:"2-digit",minute:"2-digit"})>="12:30"||new Date().toLocaleTimeString("de-DE",{timeZone:"Europe/Berlin",hour:"2-digit",minute:"2-digit"})<"09:00"?"fest (ab 12:30 Uhr)":"bis 12:30 Uhr kann ein neuer Lauf ihn mit frischen Quoten neu bauen"} · wird automatisch ausgewertet (<a href="meine.html">Verlauf</a>)</div>
+     ${scheinInfo.missing.length?`<div class="small">Schon begonnen oder nicht mehr im Wettzettel: ${scheinInfo.missing.map(e=>esc(e.pick)).join(", ")}</div>`:""}</div>` + kombiHtml(scheinInfo);
 function kombiHtml(si){
-  const k = si && si.kombi; if(!k){ return si && si.rest>=1 && si.rest<si.eur ? `<p class="small">Rest ${f(si.rest,2)} €: heute kein sinnvoller Kombi ab Quote 4,0 bei einem Anbieter.</p>` : ""; }
+  const k = si && si.kombi; if(!k) return "";
   return `<div class="card" style="margin-bottom:10px;padding:12px;border-color:var(--chart)"><b>🧩 Rest-Kombi: ${f(k.stake,2)} € bei ${esc(k.book)} · Gesamtquote ${f(k.odds,2)}</b>
     <table style="margin-top:6px"><tbody>${k.legs.map(x=>{ return `<tr><td>${esc(x.kind)} ${esc(x.pick)}<div class="small">${esc(x.game)} · ${new Date(x.t).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})} Uhr${x.hint?" · "+esc(x.hint):""}</div></td><td><b>${f(x.odds,2)}</b>${x.pMin?`<div class="small">mind. ${f(1/x.pMin,2)}</div>`:""}</td></tr>`; }).join("")}</tbody></table>
-    <div class="small">Möglicher Gewinn +${f(k.stake*(k.odds-1),2)} € · Chance etwa ${pct(k.p)} · EV ${sg(k.ev*100,1)} % · Mindest-Gesamtquote ${f(1/k.p,2)}. Alle Beine müssen gewinnen; ein Bein mit „zurück“ fällt raus.</div>
-    <div class="form" style="margin-top:6px"><label class="small">Gesamtquote <input id="kOdds" type="number" step="0.01" inputmode="decimal" value="${k.odds.toFixed(2)}"></label><label class="small">Einsatz € <input id="kStake" type="number" step="0.1" inputmode="decimal" value="${k.stake.toFixed(2)}"></label><button class="btn" id="kSave">Kombi gesetzt</button></div></div>`;
+    <div class="small">Möglicher Gewinn +${f(k.stake*(k.odds-1),2)} € · Chance etwa ${pct(k.p)} · EV ${sg(k.ev*100,1)} % · Mindest-Gesamtquote ${f(1/k.p,2)}. Alle Beine müssen gewinnen; ein Bein mit „zurück“ fällt raus.</div></div>`;
 }
-const v2 = (((status||{}).propStats||{}).by||{}).v2 || {n:0, profit:0};
-const pauseHtml = (v2.n >= 100 && v2.profit > 0)
-  ? `<div class="card" style="border-color:var(--chart);margin-bottom:10px;padding:12px"><b>✅ Freigabe:</b> Das Modell liegt nach ${v2.n} Tipps mit Selbstkorrektur im Plus (${sg(v2.profit,2)} € bei 10 € je Tipp).</div>`
-  : `<div class="card" style="border-color:var(--warn);margin-bottom:10px;padding:12px"><b>⏸ Echtgeld pausiert – nur beobachten.</b>
-     <div class="small">Der Tagesschein läuft virtuell weiter. Freigabe, wenn das Modell mit Selbstkorrektur nach mindestens 100 Spielertipps im Plus liegt: jetzt ${v2.n}/100 Tipps, ${sg(v2.profit||0,2)} €${v2.hit!=null?`, ${pct(v2.hit)} Treffer`:""}.</div></div>`;
-$("slip").innerHTML = slip.length ? pauseHtml + scheinHead + `<table><thead><tr><th>Wette</th><th>Quote</th><th>Chance</th><th>EV</th></tr></thead><tbody>${slip.map((x,i)=>`${i>0&&!x.schein&&slip[i-1].schein?`<tr><td colspan="4" class="small" style="padding-top:14px"><b>Weitere Tipps – nicht im Schein</b></td></tr>`:""}<tr${scheinInfo&&!scheinInfo.schon&&!x.schein?' style="opacity:.6"':""}>
-  <td>${x.schein&&!scheinInfo.schon?`<span class="tag good">Schein ${x.schein}</span> `:""}<button class="btn x slipadd" data-i="${i}" title="In Meine Wetten eintragen" aria-label="In Meine Wetten eintragen">＋</button>${x.kind} ${esc(x.pick)}<div class="small">${esc(x.game)} · ${new Date(x.t).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})} Uhr · ${esc(x.market)}</div>${x.hint?`<div class="small">${esc(x.hint)}</div>`:""}${x.both?`<div class="small">Modell-Tipp und zugleich besser als die faire Pinnacle-Quote – zählt als eine Wette</div>`:""}${x.safe===true?`<div class="small pos">🟢 mittags sicher</div>`:x.safe===false?`<div class="small" style="color:var(--warn)">🟠 ${esc(x.risks.slice(0,2).join(" · "))}${x.risks.length>2?" …":""}</div>`:""}${preTxt(x.pre)}</td>
+$("slip").innerHTML = slip.length ? scheinHead + `<table><thead><tr><th>Wette</th><th>Quote</th><th>Chance</th><th>EV</th></tr></thead><tbody>${slip.map((x,i)=>`${i>0&&!x.schein&&slip[i-1].schein?`<tr><td colspan="4" class="small" style="padding-top:14px"><b>Weitere Tipps – nicht im Schein</b></td></tr>`:""}<tr${scheinInfo&&!scheinInfo.schon&&!x.schein?' style="opacity:.6"':""}>
+  <td>${x.schein&&!scheinInfo.schon?`<span class="tag good">Schein ${x.schein}</span> `:""}${x.kind} ${esc(x.pick)}<div class="small">${esc(x.game)} · ${new Date(x.t).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})} Uhr · ${esc(x.market)}</div>${x.hint?`<div class="small">${esc(x.hint)}</div>`:""}${x.both?`<div class="small">Modell-Tipp und zugleich besser als die faire Pinnacle-Quote – zählt als eine Wette</div>`:""}${x.safe===true?`<div class="small pos">🟢 mittags sicher</div>`:x.safe===false?`<div class="small" style="color:var(--warn)">🟠 ${esc(x.risks.slice(0,2).join(" · "))}${x.risks.length>2?" …":""}</div>`:""}${preTxt(x.pre)}</td>
   <td><b>${f(x.odds,2)}</b><div class="small">${esc(x.book||"")}${x.link}</div>${x.pMin?`<div class="small">mind. <b>${f(1/x.pMin,2)}</b></div>`:""}</td>
   <td>${x.own!=null?`<b>${pct(x.own)}</b><div class="small">${esc(x.ownLbl)}</div>`:""}${x.mkt!=null?`<div class="small">${pct(x.mkt)} ${esc(x.mktLbl)}</div>`:""}<div class="small">${pct(1/x.odds)} laut Quote</div></td>
-  <td class="${cls(x.ev)}">${sg(x.ev*100,1)} %<div class="small">${fest()?`Einsatz ${f(fest(),0)} € fest`:`Einsatz ${f((x.stake||0)*100,1)} %${kasse()?` = ${f(kasse()*(x.stake||0),2)} €`:""}`}</div></td></tr>
-  <tr class="slipform" data-i="${i}" hidden><td colspan="4"><div class="form" style="margin-top:0">
-    <label class="small">Quote <input class="sodds" type="number" step="0.01" inputmode="decimal" value="${x.odds.toFixed(2)}"></label>
-    <label class="small">Einsatz € <input class="sstake" type="number" step="0.5" inputmode="decimal" value="${einsatzEur(x)}"></label>
-    <button class="btn slipsave" data-i="${i}">Gesetzt</button></div></td></tr>`).join("")}</tbody></table>
-  <p class="small">${slip.length} Wetten · zusammen ${f(sumStake*100,1)} % der Kasse</p>` : pauseHtml + `<p class="hint">Heute keine Empfehlung – lieber keine Wette als eine schlechte.</p>`;
+  <td class="${cls(x.ev)}">${sg(x.ev*100,1)} %</td></tr>`).join("")}</tbody></table>` : `<p class="hint">Heute keine Empfehlung – lieber keine Wette als eine schlechte.</p>`;
 
-document.addEventListener("click", e=>{
-  if(e.target.id==="kSave" && scheinInfo && scheinInfo.kombi){
-    const k = scheinInfo.kombi, odds = parseFloat($("kOdds").value), stake = parseFloat($("kStake").value);
-    if(!(odds>1) || !(stake>0)){ e.target.textContent="Quote/Einsatz prüfen"; return; }
-    const legs = k.legs.map(x=>({...x.log, odds:x.odds, book:x.book}));
-    setMine([...getMine(), {ts:Date.now(), type:"kombi", kind:"🧩", market:"Kombi", pick:`Kombi (${legs.length}): `+legs.map(l=>l.pick).join(" + "),
-      label:[...new Set(k.legs.map(x=>x.game))].join(", "), commence:k.legs.map(x=>x.t).sort().slice(-1)[0], legs, odds, stake, book:k.book}]);
-    e.target.textContent="✓ gespeichert"; return;
-  }
-  const b = e.target.closest(".slipadd, .slipsave"); if(!b) return;
-  const i = b.dataset.i, row = document.querySelector(`.slipform[data-i="${i}"]`);
-  if(b.classList.contains("slipadd")){ row.hidden = !row.hidden; return; }
-  const odds = parseFloat(row.querySelector(".sodds").value), stake = parseFloat(row.querySelector(".sstake").value), x = slip[+i];
-  if(!(odds>1) || !(stake>0)){ b.textContent="Quote/Einsatz prüfen"; return; }
-  setMine([...getMine(), {ts:Date.now(), ...x.log, odds, stake, book:x.book, ev:x.ev}]);
-  b.textContent="✓ gespeichert"; setTimeout(()=>{ row.hidden=true; b.textContent="Gesetzt"; },1200);
-});
+
 const PB = await load("props_backtest.json", null);
 const PP = await load("props_params.json", null);
 if(PB){ const r = PB.results[String(PB.bestK)] || Object.values(PB.results)[0];
@@ -581,7 +368,7 @@ function propRow(p){
   <td>${esc(sideTxt(p))}<div class="small">Sim Ø ${f(p.mean,1)}${p.checkApp?" · in App prüfen":""}</div></td>
   <td>${f(p.odds,2)}<div class="small">${esc(p.bookName)}${p.twoSided?"":p.anchored?" · Maßstab bwin":" · nur eine Seite"}</div></td>
   <td>${pct(p.p)}<div class="small">Sim ${pct(p.pSim)} · Markt ${pct(p.pMkt)}</div></td>
-  <td class="${cls(p.ev)}">${sg(p.ev*100,1)} %${p.value?`<div class="small">Einsatz ${f(p.stake*100,1)} %</div>`:""}</td></tr>`;
+  <td class="${cls(p.ev)}">${sg(p.ev*100,1)} %</td></tr>`;
 }
 $("propList").innerHTML = PROPS.games.length ? PROPS.games.map(g=>{
   const top = g.props.filter(p=>p.value).concat(g.props.filter(p=>!p.value && p.odds>=1.4 && p.odds<=4).slice(0,8));
@@ -597,8 +384,7 @@ $("propTrk").innerHTML = prow.length ? `<table><thead><tr><th>Spieler</th><th>We
   <td><b>${f(t.odds,2)}</b><div class="small">${esc(t.bookName)}</div>${t.close?`<div class="small">Schluss ${f(t.close.odds,2)} · fair ${f(1/t.close.pMkt,2)}</div><div class="small ${cls(t.close.clv)}">CLV ${sg(t.close.clv*100,1)} %</div>`:`<div class="small">${t.result?"–":"Schluss folgt"}</div>`}</td>
   <td>${!t.result?'<span class="small">offen</span>':t.result==="win"?`<b class="pos">gewonnen</b><div class="small">${t.value} · +${f((t.odds-1)*10,2)} €</div>`:t.result==="loss"?`<b class="neg">verloren</b><div class="small">${t.value} · −10,00 €</div>`:`zurück<div class="small">nicht gespielt</div>`}</td></tr>`).join("")}</tbody></table>` : `<p class="hint">Noch keine ✓-Spielerwetten.</p>`;
 
-renderMine();
-const VIEWS=["start","spieler","geld","treffer","meine","methode"];
+const VIEWS=["start","spieler","geld","treffer","methode"];
 function show(){ const h=location.hash.slice(1), v=VIEWS.includes(h)?h:"start";
   document.querySelectorAll("[data-view]").forEach(e=>e.hidden=e.dataset.view!==v);
   document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("on",a.dataset.nav===v)); }
