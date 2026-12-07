@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-06T08:58:14.882136+00:00",
  "credits": {
-  "remaining": 446.0,
+  "remaining": 443.0,
   "used_now": 3.0
  },
  "stats": {
@@ -11,7 +11,7 @@
   "brierMarket": 0.24239692931818183,
   "brierRaw": 0.231009525,
   "clvN": 77,
-  "clvAvg": -0.0167,
+  "clvAvg": -0.0149,
   "clvPos": 0.299,
   "calibration": [
    {
@@ -124,15 +124,15 @@
     "roi": -0.0113
    }
   },
-  "clvPos": 0.5,
-  "bets": 189,
+  "clvPos": 0.496,
+  "bets": 192,
   "settled": 172,
   "profit": -150.87,
   "roi": -0.0877,
   "hit": 0.378,
   "expHit": 0.487,
-  "clv": 0.025,
-  "clvN": 124
+  "clv": 0.0245,
+  "clvN": 127
  },
  "closeUpdated": "2026-12-06T23:23:42.261643+00:00",
  "closeLog": [
@@ -169,5 +169,29 @@
   "n": {
    "nba": 88
   }
- }
+ },
+ "pregameUpdated": "2026-12-07T00:03:40.931463+00:00",
+ "pregameLog": [
+  "Kalshi KXNBAGAME: 27 Events",
+  "Polymarket nba: 100 Events",
+  "Basketball-Reference Ratings 2027: 30 Teams",
+  "Basketball-Reference Ratings 2026: 30 Teams",
+  "Basketball-Reference Tempo 2027: 31 Teams",
+  "Basketball-Reference Spieler 2027: 493 Einträge",
+  "Basketball-Reference Spieler 2026: 661 Einträge",
+  "ESPN Verletzungen: 91 Einträge",
+  "NBA-Verletzungsbericht 06.12. 19:00 ET: 109 Spieler, 0 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 8 Events, 8 mit Buchmacher-Quoten",
+  "OddsPapi: 329 Spielerwetten-Linien",
+  "OddsPapi: 12 Buchmacher-Einträge an 5 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 9, verworfen 0 · 40 von 250 Abfragen diesen Monat",
+  "Streuung: Markt None, Modell nutzt 13.6713",
+  "NBA: 5 Spiele bewertet, 0 mit Value-Wette",
+  "Basketball-Reference Saisonwerte 2027: 490 Spieler",
+  "Spielerwetten: 353 Linien in 1 Spielen simuliert, 3 ✓",
+  "Spielerwetten vor Spielbeginn: 0 bestätigt, 0 schwächer, 0 zurückziehen, 8 geprüft",
+  "Spielerwetten Schlussquoten: 3",
+  "Push-Nachricht „Spielerwetten vor Spielbeginn“: gesendet",
+  "Abend-Update NBA: 2 Spiele mit geänderter Empfehlung",
+  "Schlussquoten: 5 Prognosen mit CLV"
+ ]
 }
