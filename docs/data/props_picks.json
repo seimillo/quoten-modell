@@ -7252,5 +7252,37 @@
   "commence": "2026-12-08T00:10:00Z",
   "result": null,
   "value": null
+ },
+ "59ebce97464775b69a51777d9647b2e8|grayson allen|pts|14.5|over": {
+  "src": "mittags",
+  "player": "Grayson Allen",
+  "key": "grayson allen",
+  "team": "CHA",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 2.9,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4412,
+  "p": 0.3637,
+  "ev": 0.0549,
+  "stake": 0.0072,
+  "mean": 14.3,
+  "pRaw": 0.4001,
+  "pMkt": 0.319,
+  "two": false,
+  "v": 2,
+  "safe": false,
+  "risks": [
+   "Mitspieler Coby White fraglich",
+   "Gegner RJ Barrett fraglich"
+  ],
+  "alt": [],
+  "game": "CHA @ TOR",
+  "commence": "2026-12-08T00:40:00Z",
+  "result": null,
+  "value": null
  }
 }
