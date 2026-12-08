@@ -7159,7 +7159,15 @@
   "game": "GSW @ NOP",
   "commence": "2026-12-08T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "schwächer",
+   "odds": 3.7,
+   "ev": 0.0931,
+   "pSim": 0.3818,
+   "pOut": 0.0,
+   "at": "2026-12-08T00:13+00:00"
+  }
  },
  "a7a7abf6dcc5b365e26e34e4205f08db|brandin podziemski|pts|19.5|over": {
   "src": "mittags",
@@ -7188,7 +7196,15 @@
   "game": "GSW @ NOP",
   "commence": "2026-12-08T01:10:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 3.35,
+   "ev": 0.1048,
+   "pSim": 0.4443,
+   "pOut": 0.0,
+   "at": "2026-12-08T00:13+00:00"
+  }
  },
  "59ebce97464775b69a51777d9647b2e8|moussa diabate|pts|9.5|over": {
   "src": "mittags",
@@ -7220,7 +7236,11 @@
   "game": "CHA @ TOR",
   "commence": "2026-12-08T00:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-08T00:13+00:00"
+  }
  },
  "940d19d7badf9ce2d7ed05d9a8554024|kelly oubre|pts|14.5|over": {
   "src": "mittags",
@@ -7282,6 +7302,41 @@
   "alt": [],
   "game": "CHA @ TOR",
   "commence": "2026-12-08T00:40:00Z",
+  "result": null,
+  "value": null,
+  "pre": {
+   "status": "nicht mehr angeboten",
+   "at": "2026-12-08T00:13+00:00"
+  }
+ },
+ "47d21aa0e127c074ea66dd811163731b|nic claxton|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Nic Claxton",
+  "key": "nic claxton",
+  "team": "CHI",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 3.1,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.4286,
+  "p": 0.3419,
+  "ev": 0.0598,
+  "stake": 0.0071,
+  "mean": 9.3,
+  "pRaw": 0.379,
+  "pMkt": 0.2938,
+  "two": false,
+  "v": 2,
+  "safe": false,
+  "risks": [
+   "Mitspieler Josh Giddey fraglich"
+  ],
+  "alt": [],
+  "game": "BKN @ CHI",
+  "commence": "2026-12-08T01:10:00Z",
   "result": null,
   "value": null
  }

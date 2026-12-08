@@ -1,5 +1,899 @@
 [
  {
+  "id": "d227a4aed470de9d15141e0e5fd3191e",
+  "sportKey": "basketball_nba",
+  "sport": "NBA",
+  "commence": "2026-12-09T00:10:00Z",
+  "away": "Boston Celtics",
+  "home": "Atlanta Hawks",
+  "abbrA": "BOS",
+  "abbrH": "ATL",
+  "margin": -2.0,
+  "total": 216.6,
+  "poss": 97.9,
+  "ptsA": 109.3,
+  "ptsH": 107.3,
+  "pModelHome": 0.4399,
+  "pMarketHome": 0.3727,
+  "pFinalHome": 0.4021,
+  "parts": [
+   {
+    "n": "Team-Stärke & Tempo",
+    "m": -2.0,
+    "info": "Gewicht 0.48"
+   },
+   {
+    "n": "Heutige Aufstellung (Spieler)",
+    "m": -1.9,
+    "info": "Netto BOS +5.2, ATL +1.4 pro 100 · Gewicht 0.50"
+   },
+   {
+    "n": "Verletzungen (gegen Team-Ratings)",
+    "m": -0.3,
+    "info": "BOS −0.0, ATL −0.5 Punkte · Gewicht 0.60"
+   },
+   {
+    "n": "Heimvorteil",
+    "m": 1.3
+   },
+   {
+    "n": "Ruhe & Zeitzone",
+    "m": 0.2,
+    "info": "Ruhetage BOS 2, ATL 3"
+   },
+   {
+    "n": "Form (letzte 10)",
+    "m": 0.8,
+    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
+   }
+  ],
+  "ratings": {
+   "away": {
+    "off": 2.2,
+    "def": 4.03,
+    "pace": 95.3,
+    "w": 0.53,
+    "netCur": 6.9,
+    "netPrior": 7.8
+   },
+   "home": {
+    "off": -0.91,
+    "def": 2.81,
+    "pace": 100.8,
+    "w": 0.52,
+    "netCur": 2.15,
+    "netPrior": 2.33
+   }
+  },
+  "lineup": {
+   "away": {
+    "net": 5.2,
+    "min": 295
+   },
+   "home": {
+    "net": 1.4,
+    "min": 237
+   }
+  },
+  "schedule": {
+   "away": {
+    "rest": 2,
+    "dens": 0,
+    "km": 0.0,
+    "n": 24
+   },
+   "home": {
+    "rest": 3,
+    "dens": 0,
+    "km": 0.0,
+    "n": 23
+   }
+  },
+  "kalshi": {
+   "a": 62.0,
+   "b": 37.5,
+   "vol": 137100
+  },
+  "polymarket": null,
+  "bookKey": "tipico_de",
+  "bookName": "Tipico",
+  "whales": {
+   "trades": [],
+   "usdA": 0,
+   "usdB": 0
+  },
+  "injuries": {
+   "away": [],
+   "home": [
+    {
+     "player": "Luguentz Dort",
+     "status": "Out",
+     "info": "Injury/Illness - Left Shoulder AC Joint Sprain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.0,
+     "bpm": -2.1,
+     "mpg": 24.5,
+     "loss": 0.0
+    },
+    {
+     "player": "Mouhamed Gueye",
+     "status": "Out",
+     "info": "Injury/Illness - Left Foot Fracture",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.3,
+     "bpm": -1.2,
+     "mpg": 15.3,
+     "loss": 0.09
+    },
+    {
+     "player": "CJ McCollum",
+     "status": "Out",
+     "info": "Injury/Illness - Left Calf Strain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.5,
+     "bpm": -1.0,
+     "mpg": 26.4,
+     "loss": 0.36
+    },
+    {
+     "player": "Asa Newell",
+     "status": "Out",
+     "info": "Injury/Illness - Left Great Toe Surgery",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.1,
+     "bpm": -1.4,
+     "mpg": 11.0,
+     "loss": 0.06
+    },
+    {
+     "player": "Henri Veesaar",
+     "status": "Out",
+     "info": "Injury/Illness - Right ACL Repair / Surgery",
+     "src": "NBA",
+     "pOut": 1.0
+    }
+   ]
+  },
+  "bets": [
+   {
+    "market": "Sieg",
+    "pick": "Boston Celtics",
+    "odds": 1.55,
+    "line": null,
+    "side": "away",
+    "book": "leovegas_se",
+    "bookName": "LeoVegas",
+    "pModel": 0.5601,
+    "pMarket": 0.6273,
+    "p": 0.5979,
+    "ev": -0.0733,
+    "evRaw": -0.1318,
+    "evPin": -0.0212,
+    "pPin": 0.6315,
+    "mainOdds": 1.5,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Sieg",
+    "pick": "Atlanta Hawks",
+    "odds": 2.75,
+    "line": null,
+    "side": "home",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.4399,
+    "pMarket": 0.3727,
+    "p": 0.4021,
+    "ev": 0.1058,
+    "evRaw": 0.2097,
+    "evPin": 0.0135,
+    "pPin": 0.3685,
+    "mainOdds": 2.55,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": "Spiel erst in einer späteren Nacht – Tipp kommt dann",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "Boston Celtics -4.5",
+    "odds": 1.93,
+    "line": -4.5,
+    "side": "away",
+    "book": "leovegas_se",
+    "bookName": "LeoVegas",
+    "pModel": 0.4274,
+    "pMarket": 0.4906,
+    "p": 0.4629,
+    "ev": -0.1065,
+    "evRaw": -0.1752,
+    "evPin": -0.0531,
+    "pPin": 0.4906,
+    "mainOdds": 1.83,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "Atlanta Hawks +5.5",
+    "odds": 1.9,
+    "line": 5.5,
+    "side": "home",
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.6016,
+    "pMarket": 0.539,
+    "p": 0.5664,
+    "ev": 0.0761,
+    "evRaw": 0.143,
+    "evPin": 0.024,
+    "pPin": 0.539,
+    "mainOdds": 1.87,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "nur eine Wette pro Spiel: Atlanta Hawks ist besser",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Über 216.5",
+    "odds": 1.95,
+    "line": 216.5,
+    "side": "over",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.5024,
+    "pMarket": 0.4882,
+    "p": 0.4944,
+    "ev": -0.0359,
+    "evRaw": -0.0204,
+    "evPin": -0.048,
+    "pPin": 0.4882,
+    "mainOdds": 1.83,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Unter 216.5",
+    "odds": 1.87,
+    "line": 216.5,
+    "side": "under",
+    "book": "op_bet365",
+    "bookName": "bet365",
+    "pModel": 0.4976,
+    "pMarket": 0.5118,
+    "p": 0.5056,
+    "ev": -0.0545,
+    "evRaw": -0.0694,
+    "evPin": -0.0429,
+    "pPin": 0.5118,
+    "mainOdds": 1.87,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   }
+  ],
+  "best": {
+   "market": "Sieg",
+   "pick": "Atlanta Hawks",
+   "odds": 2.75,
+   "line": null,
+   "side": "home",
+   "book": "sport888",
+   "bookName": "888sport",
+   "pModel": 0.4399,
+   "pMarket": 0.3727,
+   "p": 0.4021,
+   "ev": 0.1058,
+   "evRaw": 0.2097,
+   "evPin": 0.0135,
+   "pPin": 0.3685,
+   "mainOdds": 2.55,
+   "mainBook": "Tipico",
+   "nBooks": 10,
+   "why": "Spiel erst in einer späteren Nacht – Tipp kommt dann",
+   "value": false,
+   "stake": 0.0
+  },
+  "hasValue": false,
+  "flash": null,
+  "sideA": "Atlanta Hawks",
+  "pickLabel": "Boston Celtics @ Atlanta Hawks",
+  "conf": 0.4377,
+  "feat": {
+   "team": -4.238,
+   "player": -3.797,
+   "alt": 0.0,
+   "rest": 0.3,
+   "inj": -0.506,
+   "sched": 0,
+   "travel": 0.0,
+   "form": 3.542,
+   "TOTraw": 218.36,
+   "pModelRaw": 0.4399,
+   "pMarket": 0.3727
+  },
+  "links": {
+   "op_bet365": "https://www.bet365.de/",
+   "op_bwin": "https://sports.bwin.de/en/sports/events/6:52135",
+   "op_betano": "https://ro.betano.com/cote/e-e/96791647",
+   "op_888sport": "https://www.888sport.de/basketball/united-states/nba/boston-celtics-atlanta-hawks-e-8709192/"
+  },
+  "injuryReport": "2026-12-07 19:00 ET",
+  "reportMissing": {
+   "home": false,
+   "away": false
+  },
+  "sdUsed": 13.4573,
+  "sdMarket": 13.402816955185752,
+  "laterNight": true,
+  "middayBest": {
+   "market": "Sieg",
+   "pick": "Atlanta Hawks",
+   "odds": 2.45,
+   "line": null,
+   "side": "home",
+   "book": "leovegas_se",
+   "bookName": "LeoVegas",
+   "pModel": 0.4315,
+   "pMarket": 0.3983,
+   "p": 0.4121,
+   "ev": 0.0096,
+   "evRaw": 0.0572,
+   "evPin": -0.0234,
+   "pPin": 0.3986,
+   "mainOdds": 2.35,
+   "mainBook": "Tipico",
+   "nBooks": 8,
+   "why": "EV unter 3 %",
+   "value": false,
+   "stake": 0.0
+  },
+  "eveningUpdate": "2026-12-08T00:13:58.640159+00:00",
+  "updateKind": "vor Spielbeginn",
+  "changed": false
+ },
+ {
+  "id": "59ebce97464775b69a51777d9647b2e8",
+  "sportKey": "basketball_nba",
+  "sport": "NBA",
+  "commence": "2026-12-08T00:40:00Z",
+  "away": "Charlotte Hornets",
+  "home": "Toronto Raptors",
+  "abbrA": "CHA",
+  "abbrH": "TOR",
+  "margin": 4.5,
+  "total": 209.1,
+  "poss": 92.7,
+  "ptsA": 102.3,
+  "ptsH": 106.8,
+  "pModelHome": 0.6313,
+  "pMarketHome": 0.6731,
+  "pFinalHome": 0.6548,
+  "parts": [
+   {
+    "n": "Team-Stärke & Tempo",
+    "m": 1.9,
+    "info": "Gewicht 0.48"
+   },
+   {
+    "n": "Heutige Aufstellung (Spieler)",
+    "m": 1.7,
+    "info": "Netto CHA -3.2, TOR +0.5 pro 100 · Gewicht 0.50"
+   },
+   {
+    "n": "Verletzungen (gegen Team-Ratings)",
+    "m": -0.3,
+    "info": "CHA −1.0, TOR −1.5 Punkte · Gewicht 0.60"
+   },
+   {
+    "n": "Heimvorteil",
+    "m": 1.3
+   },
+   {
+    "n": "Form (letzte 10)",
+    "m": -0.2,
+    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
+   }
+  ],
+  "ratings": {
+   "away": {
+    "off": -2.24,
+    "def": -0.9,
+    "pace": 94.2,
+    "w": 0.5,
+    "netCur": -9.54,
+    "netPrior": 4.67
+   },
+   "home": {
+    "off": 0.8,
+    "def": 0.44,
+    "pace": 96.5,
+    "w": 0.51,
+    "netCur": 0.74,
+    "netPrior": 2.52
+   }
+  },
+  "lineup": {
+   "away": {
+    "net": -3.2,
+    "min": 296
+   },
+   "home": {
+    "net": 0.5,
+    "min": 265
+   }
+  },
+  "schedule": {
+   "away": {
+    "rest": 4,
+    "dens": 0,
+    "km": 0.0,
+    "n": 21
+   },
+   "home": {
+    "rest": 4,
+    "dens": 0,
+    "km": 0.0,
+    "n": 23
+   }
+  },
+  "kalshi": {
+   "a": 32.5,
+   "b": 67.5,
+   "vol": 382382
+  },
+  "polymarket": {
+   "pA": 0.325,
+   "pB": 0.675,
+   "volume": 146205
+  },
+  "bookKey": "tipico_de",
+  "bookName": "Tipico",
+  "whales": {
+   "trades": [
+    {
+     "side": "A",
+     "team": "Charlotte Hornets",
+     "usd": 11959,
+     "price": 0.67,
+     "buy": false,
+     "ts": 1796687427,
+     "wallet": "Digital-Bottling-Igloo (0x16c1…2cb5)"
+    },
+    {
+     "side": "A",
+     "team": "Charlotte Hornets",
+     "usd": 6792,
+     "price": 0.31,
+     "buy": true,
+     "ts": 1796682605,
+     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
+    },
+    {
+     "side": "A",
+     "team": "Charlotte Hornets",
+     "usd": 5375,
+     "price": 0.32,
+     "buy": true,
+     "ts": 1796683232,
+     "wallet": "Miniature-Ad (0x52ed…8db7)"
+    },
+    {
+     "side": "B",
+     "team": "Toronto Raptors",
+     "usd": 3889,
+     "price": 0.69,
+     "buy": true,
+     "ts": 1796646974,
+     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
+    },
+    {
+     "side": "B",
+     "team": "Toronto Raptors",
+     "usd": 3001,
+     "price": 0.69,
+     "buy": true,
+     "ts": 1796657491,
+     "wallet": "Digital-Bottling-Igloo (0x16c1…2cb5)"
+    },
+    {
+     "side": "B",
+     "team": "Toronto Raptors",
+     "usd": 2857,
+     "price": 0.7,
+     "buy": true,
+     "ts": 1796679050,
+     "wallet": "All-Peasant-Drug (0xe907…cff6)"
+    },
+    {
+     "side": "A",
+     "team": "Charlotte Hornets",
+     "usd": 2541,
+     "price": 0.33,
+     "buy": true,
+     "ts": 1796687718,
+     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
+    },
+    {
+     "side": "B",
+     "team": "Toronto Raptors",
+     "usd": 2348,
+     "price": 0.69,
+     "buy": true,
+     "ts": 1796621696,
+     "wallet": "Spiffy-Opportunity-Engagement (0x1610…ae49)"
+    },
+    {
+     "side": "B",
+     "team": "Toronto Raptors",
+     "usd": 2127,
+     "price": 0.69,
+     "buy": true,
+     "ts": 1796657509,
+     "wallet": "Digital-Bottling-Igloo (0x16c1…2cb5)"
+    },
+    {
+     "side": "B",
+     "team": "Toronto Raptors",
+     "usd": 1963,
+     "price": 0.69,
+     "buy": true,
+     "ts": 1796646974,
+     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
+    }
+   ],
+   "usdA": 29346,
+   "usdB": 17686
+  },
+  "injuries": {
+   "away": [
+    {
+     "player": "Michael Ajayi",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0
+    },
+    {
+     "player": "Kylan Boswell",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0
+    },
+    {
+     "player": "PJ Hall",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.1,
+     "bpm": -1.0,
+     "mpg": 3.9,
+     "loss": 0.03
+    },
+    {
+     "player": "Kon Knueppel",
+     "status": "Out",
+     "info": "Injury/Illness - Left Hamstring Strain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 2.6,
+     "bpm": 2.0,
+     "mpg": 31.5,
+     "loss": 0.98
+    },
+    {
+     "player": "Liam McNeeley",
+     "status": "Out",
+     "info": "G League - On Assignment",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.0,
+     "bpm": -2.3,
+     "mpg": 8.0,
+     "loss": 0.0
+    },
+    {
+     "player": "Hannes Steinbach",
+     "status": "Out",
+     "info": "G League - On Assignment",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.1,
+     "bpm": -1.4,
+     "mpg": 11.6,
+     "loss": 0.03
+    },
+    {
+     "player": "Coby White",
+     "status": "Available",
+     "info": "Injury/Illness - Low Back Soreness",
+     "src": "NBA",
+     "pOut": 0.0
+    }
+   ],
+   "home": [
+    {
+     "player": "RJ Barrett",
+     "status": "Out",
+     "info": "Return to Competition Reconditioning",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 1.4,
+     "bpm": -0.1,
+     "mpg": 34.1,
+     "loss": 0.93
+    },
+    {
+     "player": "Trayce Jackson-Davis",
+     "status": "Out",
+     "info": "Injury/Illness - Left Ankle Sprain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.4,
+     "bpm": 0.4,
+     "mpg": 8.7,
+     "loss": 0.32
+    },
+    {
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "info": "Injury/Illness - Left Knee Injury Management",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 5.2,
+     "bpm": 5.8,
+     "mpg": 32.1,
+     "loss": 0.26
+    },
+    {
+     "player": "Kevin McCullar Jr.",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.1,
+     "bpm": -1.4,
+     "mpg": 7.4,
+     "loss": 0.0
+    }
+   ]
+  },
+  "bets": [
+   {
+    "market": "Sieg",
+    "pick": "Charlotte Hornets",
+    "odds": 3.05,
+    "line": null,
+    "side": "away",
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.3687,
+    "pMarket": 0.3269,
+    "p": 0.3452,
+    "ev": 0.0528,
+    "evRaw": 0.1244,
+    "evPin": 0.0028,
+    "pPin": 0.3288,
+    "mainOdds": 2.8,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": null,
+    "value": true,
+    "stake": 0.0064
+   },
+   {
+    "market": "Sieg",
+    "pick": "Toronto Raptors",
+    "odds": 1.48,
+    "line": null,
+    "side": "home",
+    "book": "betano_uk",
+    "bookName": "Betano",
+    "pModel": 0.6313,
+    "pMarket": 0.6731,
+    "p": 0.6548,
+    "ev": -0.0309,
+    "evRaw": -0.0656,
+    "evPin": -0.0066,
+    "pPin": 0.6712,
+    "mainOdds": 1.42,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "Charlotte Hornets +6.5",
+    "odds": 1.85,
+    "line": 6.5,
+    "side": "away",
+    "book": "leovegas_se",
+    "bookName": "LeoVegas",
+    "pModel": 0.5587,
+    "pMarket": 0.527,
+    "p": 0.5408,
+    "ev": 0.0006,
+    "evRaw": 0.0336,
+    "evPin": -0.0251,
+    "pPin": 0.527,
+    "mainOdds": 1.9,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "Toronto Raptors -5.5",
+    "odds": 1.91,
+    "line": -5.5,
+    "side": "home",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.4708,
+    "pMarket": 0.5027,
+    "p": 0.4887,
+    "ev": -0.0666,
+    "evRaw": -0.1008,
+    "evPin": -0.0399,
+    "pPin": 0.5027,
+    "mainOdds": 1.8,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Über 207.5",
+    "odds": 1.91,
+    "line": 207.5,
+    "side": "over",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.5339,
+    "pMarket": 0.4813,
+    "p": 0.5043,
+    "ev": -0.0367,
+    "evRaw": 0.0197,
+    "evPin": -0.0807,
+    "pPin": 0.4813,
+    "mainOdds": 1.83,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Unter 207.5",
+    "odds": 1.95,
+    "line": 207.5,
+    "side": "under",
+    "book": "betano_uk",
+    "bookName": "Betano",
+    "pModel": 0.4661,
+    "pMarket": 0.5187,
+    "p": 0.4957,
+    "ev": -0.0334,
+    "evRaw": -0.091,
+    "evPin": 0.0114,
+    "pPin": 0.5187,
+    "mainOdds": 1.87,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   }
+  ],
+  "best": {
+   "market": "Sieg",
+   "pick": "Charlotte Hornets",
+   "odds": 3.05,
+   "line": null,
+   "side": "away",
+   "book": "op_betano",
+   "bookName": "Betano",
+   "pModel": 0.3687,
+   "pMarket": 0.3269,
+   "p": 0.3452,
+   "ev": 0.0528,
+   "evRaw": 0.1244,
+   "evPin": 0.0028,
+   "pPin": 0.3288,
+   "mainOdds": 2.8,
+   "mainBook": "Tipico",
+   "nBooks": 10,
+   "why": null,
+   "value": true,
+   "stake": 0.0064
+  },
+  "hasValue": true,
+  "flash": null,
+  "sideA": "Toronto Raptors",
+  "pickLabel": "Charlotte Hornets @ Toronto Raptors",
+  "conf": 0.4377,
+  "feat": {
+   "team": 4.054,
+   "player": 3.444,
+   "alt": 0.0,
+   "rest": 0.0,
+   "inj": -0.459,
+   "sched": 0,
+   "travel": 0.0,
+   "form": -0.781,
+   "TOTraw": 210.87,
+   "pModelRaw": 0.6313,
+   "pMarket": 0.6731
+  },
+  "links": {
+   "op_bet365": "https://www.bet365.de/",
+   "op_bwin": "https://sports.bwin.de/en/sports/events/6:52085",
+   "op_betano": "https://ro.betano.com/cote/e-e/96530395",
+   "op_888sport": "https://www.888sport.de/basketball/united-states/nba/charlotte-hornets-toronto-raptors-e-8679161/"
+  },
+  "injuryReport": "2026-12-07 19:00 ET",
+  "reportMissing": {
+   "home": false,
+   "away": false
+  },
+  "sdUsed": 13.4573,
+  "sdMarket": 13.402816955185752,
+  "middayBest": {
+   "market": "Handicap",
+   "pick": "Charlotte Hornets +6.5",
+   "odds": 1.91,
+   "line": 6.5,
+   "side": "away",
+   "book": "sport888",
+   "bookName": "888sport",
+   "pModel": 0.5459,
+   "pMarket": 0.5173,
+   "p": 0.5292,
+   "ev": 0.0107,
+   "evRaw": 0.0426,
+   "evPin": -0.0119,
+   "pPin": 0.5173,
+   "mainOdds": 1.95,
+   "mainBook": "Tipico",
+   "nBooks": 4,
+   "why": "EV unter 3 %",
+   "value": false,
+   "stake": 0.0
+  },
+  "eveningUpdate": "2026-12-08T00:13:58.640159+00:00",
+  "updateKind": "vor Spielbeginn",
+  "changed": true
+ },
+ {
   "id": "47d21aa0e127c074ea66dd811163731b",
   "sportKey": "basketball_nba",
   "sport": "NBA",
@@ -8,14 +902,14 @@
   "home": "Chicago Bulls",
   "abbrA": "BKN",
   "abbrH": "CHI",
-  "margin": 3.2,
+  "margin": 3.0,
   "total": 231.9,
   "poss": 100.5,
-  "ptsA": 114.3,
-  "ptsH": 117.6,
-  "pModelHome": 0.5952,
-  "pMarketHome": 0.6582,
-  "pFinalHome": 0.6307,
+  "ptsA": 114.5,
+  "ptsH": 117.4,
+  "pModelHome": 0.5868,
+  "pMarketHome": 0.6552,
+  "pFinalHome": 0.6253,
   "parts": [
    {
     "n": "Team-Stärke & Tempo",
@@ -24,13 +918,13 @@
    },
    {
     "n": "Heutige Aufstellung (Spieler)",
-    "m": 0.3,
-    "info": "Netto BKN -6.5, CHI -5.9 pro 100 · Gewicht 0.50"
+    "m": 0.2,
+    "info": "Netto BKN -6.5, CHI -6.1 pro 100 · Gewicht 0.50"
    },
    {
     "n": "Verletzungen (gegen Team-Ratings)",
-    "m": -0.7,
-    "info": "BKN −0.2, CHI −1.3 Punkte · Gewicht 0.60"
+    "m": -0.9,
+    "info": "BKN −0.2, CHI −1.7 Punkte · Gewicht 0.60"
    },
    {
     "n": "Heimvorteil",
@@ -71,8 +965,8 @@
     "min": 261
    },
    "home": {
-    "net": -5.9,
-    "min": 246
+    "net": -6.1,
+    "min": 247
    }
   },
   "schedule": {
@@ -92,7 +986,7 @@
   "kalshi": {
    "a": 46.5,
    "b": 53.5,
-   "vol": 225559
+   "vol": 262897
   },
   "polymarket": {
    "pA": 0.0,
@@ -192,14 +1086,14 @@
     },
     {
      "player": "Josh Giddey",
-     "status": "Questionable",
+     "status": "Doubtful",
      "info": "Injury/Illness - Right Hamstring Tightness / Soreness",
      "src": "NBA",
-     "pOut": 0.45,
+     "pOut": 0.75,
      "value": 1.8,
      "bpm": 0.9,
      "mpg": 28.6,
-     "loss": 0.65
+     "loss": 1.09
     },
     {
      "player": "Norman Powell",
@@ -214,17 +1108,13 @@
     },
     {
      "player": "Jaylin Sellers",
-     "status": "Out",
-     "info": "G League - Two-Way",
+     "status": "Available",
+     "info": "",
      "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.4,
-     "bpm": -0.1,
-     "mpg": 10.0,
-     "loss": 0.07
+     "pOut": 0.0
     },
     {
-     "player": "Caleb Wilson",
+     "player": "Caleb - Wilson",
      "status": "Out",
      "info": "Injury/Illness - Right Metacarpal Fracture GSW@NOP",
      "src": "NBA",
@@ -245,16 +1135,16 @@
     "side": "away",
     "book": "winamax_de",
     "bookName": "Winamax",
-    "pModel": 0.4048,
-    "pMarket": 0.3418,
-    "p": 0.3693,
-    "ev": -0.2244,
-    "evRaw": -0.15,
-    "evPin": -0.0528,
-    "pPin": 0.451,
-    "mainOdds": 2.1,
+    "pModel": 0.4132,
+    "pMarket": 0.3448,
+    "p": 0.3747,
+    "ev": -0.2131,
+    "evRaw": -0.1323,
+    "evPin": -0.0403,
+    "pPin": 0.457,
+    "mainOdds": 2.05,
     "mainBook": "Tipico",
-    "nBooks": 6,
+    "nBooks": 9,
     "why": "EV unter 3 %",
     "value": false,
     "stake": 0.0
@@ -265,18 +1155,18 @@
     "odds": 1.8,
     "line": null,
     "side": "home",
-    "book": "sport888",
+    "book": "op_888sport",
     "bookName": "888sport",
-    "pModel": 0.5952,
-    "pMarket": 0.6582,
-    "p": 0.6307,
-    "ev": 0.1352,
-    "evRaw": 0.0714,
-    "evPin": -0.0119,
-    "pPin": 0.549,
-    "mainOdds": 1.7,
+    "pModel": 0.5868,
+    "pMarket": 0.6552,
+    "p": 0.6253,
+    "ev": 0.1255,
+    "evRaw": 0.0563,
+    "evPin": -0.0226,
+    "pPin": 0.543,
+    "mainOdds": 1.75,
     "mainBook": "Tipico",
-    "nBooks": 6,
+    "nBooks": 9,
     "why": "Pinnacle sieht es anders",
     "value": false,
     "stake": 0.0
@@ -289,38 +1179,38 @@
     "side": "away",
     "book": "sport888",
     "bookName": "888sport",
-    "pModel": 0.4485,
-    "pMarket": 0.4758,
-    "p": 0.4638,
-    "ev": -0.0723,
-    "evRaw": -0.1031,
-    "evPin": -0.0484,
-    "pPin": 0.4758,
-    "mainOdds": 1.85,
+    "pModel": 0.457,
+    "pMarket": 0.4799,
+    "p": 0.4699,
+    "ev": -0.0603,
+    "evRaw": -0.0859,
+    "evPin": -0.0403,
+    "pPin": 0.4799,
+    "mainOdds": 1.83,
     "mainBook": "Tipico",
-    "nBooks": 3,
+    "nBooks": 5,
     "why": "EV unter 3 %",
     "value": false,
     "stake": 0.0
    },
    {
     "market": "Handicap",
-    "pick": "Chicago Bulls -1.5",
-    "odds": 1.89,
-    "line": -1.5,
+    "pick": "Chicago Bulls -2.5",
+    "odds": 2.0,
+    "line": -2.5,
     "side": "home",
-    "book": "leovegas_se",
-    "bookName": "LeoVegas",
-    "pModel": 0.5515,
-    "pMarket": 0.5242,
-    "p": 0.5362,
-    "ev": 0.0133,
-    "evRaw": 0.0424,
-    "evPin": -0.0093,
-    "pPin": 0.5242,
-    "mainOdds": 1.85,
+    "book": "op_888sport",
+    "bookName": "888sport",
+    "pModel": 0.5134,
+    "pMarket": 0.4905,
+    "p": 0.5005,
+    "ev": 0.0011,
+    "evRaw": 0.0268,
+    "evPin": -0.019,
+    "pPin": 0.4905,
+    "mainOdds": 1.87,
     "mainBook": "Tipico",
-    "nBooks": 3,
+    "nBooks": 5,
     "why": "EV unter 3 %",
     "value": false,
     "stake": 0.0
@@ -334,16 +1224,16 @@
     "book": "betano_uk",
     "bookName": "Betano",
     "pModel": 0.6121,
-    "pMarket": 0.5064,
-    "p": 0.5527,
-    "ev": 0.0501,
+    "pMarket": 0.493,
+    "p": 0.5451,
+    "ev": 0.0358,
     "evRaw": 0.163,
-    "evPin": -0.0379,
-    "pPin": 0.5064,
-    "mainOdds": 1.85,
+    "evPin": -0.0633,
+    "pPin": 0.493,
+    "mainOdds": 1.87,
     "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "Pinnacle sieht es anders",
+    "nBooks": 5,
+    "why": "EV unter 5 %",
     "value": false,
     "stake": 0.0
    },
@@ -356,15 +1246,15 @@
     "book": "sport888",
     "bookName": "888sport",
     "pModel": 0.4081,
-    "pMarket": 0.5145,
-    "p": 0.4679,
-    "ev": -0.1062,
+    "pMarket": 0.5279,
+    "p": 0.4755,
+    "ev": -0.0919,
     "evRaw": -0.2205,
-    "evPin": -0.0173,
-    "pPin": 0.5145,
-    "mainOdds": 1.85,
+    "evPin": 0.0083,
+    "pPin": 0.5279,
+    "mainOdds": 1.83,
     "mainBook": "Tipico",
-    "nBooks": 3,
+    "nBooks": 5,
     "why": "EV unter 5 %",
     "value": false,
     "stake": 0.0
@@ -376,18 +1266,18 @@
    "odds": 1.8,
    "line": null,
    "side": "home",
-   "book": "sport888",
+   "book": "op_888sport",
    "bookName": "888sport",
-   "pModel": 0.5952,
-   "pMarket": 0.6582,
-   "p": 0.6307,
-   "ev": 0.1352,
-   "evRaw": 0.0714,
-   "evPin": -0.0119,
-   "pPin": 0.549,
-   "mainOdds": 1.7,
+   "pModel": 0.5868,
+   "pMarket": 0.6552,
+   "p": 0.6253,
+   "ev": 0.1255,
+   "evRaw": 0.0563,
+   "evPin": -0.0226,
+   "pPin": 0.543,
+   "mainOdds": 1.75,
    "mainBook": "Tipico",
-   "nBooks": 6,
+   "nBooks": 9,
    "why": "Pinnacle sieht es anders",
    "value": false,
    "stake": 0.0
@@ -399,25 +1289,29 @@
   "conf": 0.4377,
   "feat": {
    "team": 3.433,
-   "player": 0.532,
+   "player": 0.391,
    "alt": 0.0,
    "rest": -0.3,
-   "inj": -1.097,
+   "inj": -1.463,
    "sched": 0,
    "travel": 0.0,
    "form": 4.175,
    "TOTraw": 233.68,
-   "pModelRaw": 0.5952,
-   "pMarket": 0.6582
+   "pModelRaw": 0.5868,
+   "pMarket": 0.6552
   },
-  "links": {},
-  "injuryReport": "2026-12-07 18:30 ET",
+  "links": {
+   "op_bet365": "https://www.bet365.de/",
+   "op_bwin": "https://sports.bwin.de/en/sports/events/6:52065",
+   "op_888sport": "https://www.888sport.de/basketball/united-states/nba/brooklyn-nets-chicago-bulls-e-8679159/"
+  },
+  "injuryReport": "2026-12-07 19:00 ET",
   "reportMissing": {
    "home": false,
    "away": false
   },
   "sdUsed": 13.4573,
-  "sdMarket": 15.90681144179625,
+  "sdMarket": 13.402816955185752,
   "middayBest": {
    "market": "Sieg",
    "pick": "Chicago Bulls",
@@ -440,8 +1334,8 @@
    "value": false,
    "stake": 0.0
   },
-  "eveningUpdate": "2026-12-07T23:33:50.952521+00:00",
-  "updateKind": "abends",
+  "eveningUpdate": "2026-12-08T00:13:58.640159+00:00",
+  "updateKind": "vor Spielbeginn",
   "changed": false
  },
  {
@@ -453,14 +1347,14 @@
   "home": "New Orleans Pelicans",
   "abbrA": "GSW",
   "abbrH": "NOP",
-  "margin": 1.2,
+  "margin": -0.1,
   "total": 226.5,
   "poss": 99.4,
-  "ptsA": 112.6,
-  "ptsH": 113.8,
-  "pModelHome": 0.5365,
-  "pMarketHome": 0.4276,
-  "pFinalHome": 0.4753,
+  "ptsA": 113.3,
+  "ptsH": 113.2,
+  "pModelHome": 0.4982,
+  "pMarketHome": 0.4365,
+  "pFinalHome": 0.4635,
   "parts": [
    {
     "n": "Team-Stärke & Tempo",
@@ -469,13 +1363,13 @@
    },
    {
     "n": "Heutige Aufstellung (Spieler)",
-    "m": -0.8,
-    "info": "Netto GSW -2.2, NOP -3.7 pro 100 · Gewicht 0.50"
+    "m": -1.4,
+    "info": "Netto GSW -0.9, NOP -3.7 pro 100 · Gewicht 0.50"
    },
    {
     "n": "Verletzungen (gegen Team-Ratings)",
-    "m": 1.8,
-    "info": "GSW −3.0, NOP −0.0 Punkte · Gewicht 0.60"
+    "m": 1.1,
+    "info": "GSW −1.9, NOP −0.0 Punkte · Gewicht 0.60"
    },
    {
     "n": "Heimvorteil",
@@ -512,8 +1406,8 @@
   },
   "lineup": {
    "away": {
-    "net": -2.2,
-    "min": 263
+    "net": -0.9,
+    "min": 274
    },
    "home": {
     "net": -3.7,
@@ -537,17 +1431,26 @@
   "kalshi": {
    "a": 56.5,
    "b": 43.5,
-   "vol": 292620
+   "vol": 786304
   },
   "polymarket": {
-   "pA": 0.575,
-   "pB": 0.425,
-   "volume": 155037
+   "pA": 0.565,
+   "pB": 0.435,
+   "volume": 298818
   },
   "bookKey": "tipico_de",
   "bookName": "Tipico",
   "whales": {
    "trades": [
+    {
+     "side": "A",
+     "team": "Golden State Warriors",
+     "usd": 30252,
+     "price": 0.56,
+     "buy": true,
+     "ts": 1796688005,
+     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
+    },
     {
      "side": "A",
      "team": "Golden State Warriors",
@@ -565,6 +1468,24 @@
      "buy": true,
      "ts": 1796662559,
      "wallet": "Lost-Hurdler (0x2c86…d939)"
+    },
+    {
+     "side": "B",
+     "team": "New Orleans Pelicans",
+     "usd": 10694,
+     "price": 0.437,
+     "buy": true,
+     "ts": 1796686442,
+     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
+    },
+    {
+     "side": "B",
+     "team": "New Orleans Pelicans",
+     "usd": 8182,
+     "price": 0.43,
+     "buy": true,
+     "ts": 1796686440,
+     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
     },
     {
      "side": "A",
@@ -610,37 +1531,10 @@
      "buy": true,
      "ts": 1796686028,
      "wallet": "Lost-Hurdler (0x2c86…d939)"
-    },
-    {
-     "side": "B",
-     "team": "New Orleans Pelicans",
-     "usd": 3557,
-     "price": 0.42,
-     "buy": true,
-     "ts": 1796674124,
-     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
-    },
-    {
-     "side": "B",
-     "team": "New Orleans Pelicans",
-     "usd": 2214,
-     "price": 0.42,
-     "buy": true,
-     "ts": 1796609179,
-     "wallet": "Tasty-Rutabaga (0x84ec…72c1)"
-    },
-    {
-     "side": "B",
-     "team": "New Orleans Pelicans",
-     "usd": 2163,
-     "price": 0.42,
-     "buy": true,
-     "ts": 1796681160,
-     "wallet": "Normal-High-Soy (0xeecc…8392)"
     }
    ],
-   "usdA": 73036,
-   "usdB": 16725
+   "usdA": 108888,
+   "usdB": 43407
   },
   "injuries": {
    "away": [
@@ -657,14 +1551,10 @@
     },
     {
      "player": "Stephen Curry",
-     "status": "Questionable",
+     "status": "Available",
      "info": "Injury/Illness - Right Oblique Tear",
      "src": "NBA",
-     "pOut": 0.45,
-     "value": 4.2,
-     "bpm": 5.6,
-     "mpg": 26.3,
-     "loss": 1.1
+     "pOut": 0.0
     },
     {
      "player": "Moses Moody",
@@ -765,21 +1655,21 @@
    {
     "market": "Sieg",
     "pick": "Golden State Warriors",
-    "odds": 1.69,
+    "odds": 1.73,
     "line": null,
     "side": "away",
-    "book": "betway",
-    "bookName": "Betway",
-    "pModel": 0.4635,
-    "pMarket": 0.5724,
-    "p": 0.5247,
-    "ev": -0.1132,
-    "evRaw": -0.2167,
-    "evPin": -0.0286,
-    "pPin": 0.5748,
+    "book": "betano_uk",
+    "bookName": "Betano",
+    "pModel": 0.5018,
+    "pMarket": 0.5635,
+    "p": 0.5365,
+    "ev": -0.0718,
+    "evRaw": -0.1319,
+    "evPin": -0.0276,
+    "pPin": 0.5621,
     "mainOdds": 1.62,
     "mainBook": "Tipico",
-    "nBooks": 6,
+    "nBooks": 10,
     "why": "EV unter 3 %",
     "value": false,
     "stake": 0.0
@@ -787,43 +1677,43 @@
    {
     "market": "Sieg",
     "pick": "New Orleans Pelicans",
-    "odds": 2.35,
+    "odds": 2.27,
     "line": null,
     "side": "home",
-    "book": "winamax_de",
-    "bookName": "Winamax",
-    "pModel": 0.5365,
-    "pMarket": 0.4276,
-    "p": 0.4753,
-    "ev": 0.1169,
-    "evRaw": 0.2608,
-    "evPin": -0.0008,
-    "pPin": 0.4252,
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.4982,
+    "pMarket": 0.4365,
+    "p": 0.4635,
+    "ev": 0.0521,
+    "evRaw": 0.1309,
+    "evPin": -0.0059,
+    "pPin": 0.4379,
     "mainOdds": 2.25,
     "mainBook": "Tipico",
-    "nBooks": 6,
+    "nBooks": 10,
     "why": "Pinnacle sieht es anders",
     "value": false,
     "stake": 0.0
    },
    {
     "market": "Handicap",
-    "pick": "Golden State Warriors -3.5",
-    "odds": 2.0,
-    "line": -3.5,
+    "pick": "Golden State Warriors -2.5",
+    "odds": 1.91,
+    "line": -2.5,
     "side": "away",
     "book": "sport888",
     "bookName": "888sport",
-    "pModel": 0.3625,
-    "pMarket": 0.4799,
-    "p": 0.4285,
-    "ev": -0.143,
-    "evRaw": -0.2749,
-    "evPin": -0.0403,
-    "pPin": 0.4799,
-    "mainOdds": 1.87,
+    "pModel": 0.4281,
+    "pMarket": 0.4988,
+    "p": 0.4679,
+    "ev": -0.1064,
+    "evRaw": -0.1823,
+    "evPin": -0.0472,
+    "pPin": 0.4988,
+    "mainOdds": 1.85,
     "mainBook": "Tipico",
-    "nBooks": 3,
+    "nBooks": 6,
     "why": "EV unter 3 %",
     "value": false,
     "stake": 0.0
@@ -834,18 +1724,18 @@
     "odds": 1.87,
     "line": 3.5,
     "side": "home",
-    "book": "leovegas_se",
-    "bookName": "LeoVegas",
-    "pModel": 0.6375,
-    "pMarket": 0.5201,
-    "p": 0.5715,
-    "ev": 0.0687,
-    "evRaw": 0.1921,
-    "evPin": -0.0273,
-    "pPin": 0.5201,
-    "mainOdds": 1.83,
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.6008,
+    "pMarket": 0.5308,
+    "p": 0.5615,
+    "ev": 0.0499,
+    "evRaw": 0.1236,
+    "evPin": -0.0074,
+    "pPin": 0.5308,
+    "mainOdds": 1.85,
     "mainBook": "Tipico",
-    "nBooks": 3,
+    "nBooks": 6,
     "why": "Pinnacle sieht es anders",
     "value": false,
     "stake": 0.0
@@ -853,21 +1743,21 @@
    {
     "market": "Gesamtpunkte",
     "pick": "Über 233.5",
-    "odds": 1.83,
+    "odds": 1.87,
     "line": 233.5,
     "side": "over",
-    "book": "tipico_de",
-    "bookName": "Tipico",
+    "book": "op_betano",
+    "bookName": "Betano",
     "pModel": 0.356,
-    "pMarket": 0.522,
-    "p": 0.4493,
-    "ev": -0.1777,
-    "evRaw": -0.3485,
-    "evPin": -0.0448,
-    "pPin": 0.522,
+    "pMarket": 0.5085,
+    "p": 0.4418,
+    "ev": -0.1739,
+    "evRaw": -0.3342,
+    "evPin": -0.049,
+    "pPin": 0.5085,
     "mainOdds": 1.83,
     "mainBook": "Tipico",
-    "nBooks": 3,
+    "nBooks": 6,
     "why": "EV unter 5 %",
     "value": false,
     "stake": 0.0
@@ -875,42 +1765,42 @@
    {
     "market": "Gesamtpunkte",
     "pick": "Unter 234.5",
-    "odds": 1.95,
+    "odds": 1.91,
     "line": 234.5,
     "side": "under",
-    "book": "betano_uk",
-    "bookName": "Betano",
+    "book": "sport888",
+    "bookName": "888sport",
     "pModel": 0.6633,
-    "pMarket": 0.4989,
-    "p": 0.5709,
-    "ev": 0.1132,
-    "evRaw": 0.2935,
-    "evPin": -0.0271,
-    "pPin": 0.4989,
+    "pMarket": 0.5124,
+    "p": 0.5784,
+    "ev": 0.1048,
+    "evRaw": 0.2669,
+    "evPin": -0.0213,
+    "pPin": 0.5124,
     "mainOdds": 1.87,
     "mainBook": "Tipico",
-    "nBooks": 3,
+    "nBooks": 6,
     "why": "Pinnacle sieht es anders",
     "value": false,
     "stake": 0.0
    }
   ],
   "best": {
-   "market": "Sieg",
-   "pick": "New Orleans Pelicans",
-   "odds": 2.35,
-   "line": null,
-   "side": "home",
-   "book": "winamax_de",
-   "bookName": "Winamax",
-   "pModel": 0.5365,
-   "pMarket": 0.4276,
-   "p": 0.4753,
-   "ev": 0.1169,
-   "evRaw": 0.2608,
-   "evPin": -0.0008,
-   "pPin": 0.4252,
-   "mainOdds": 2.25,
+   "market": "Gesamtpunkte",
+   "pick": "Unter 234.5",
+   "odds": 1.91,
+   "line": 234.5,
+   "side": "under",
+   "book": "sport888",
+   "bookName": "888sport",
+   "pModel": 0.6633,
+   "pMarket": 0.5124,
+   "p": 0.5784,
+   "ev": 0.1048,
+   "evRaw": 0.2669,
+   "evPin": -0.0213,
+   "pPin": 0.5124,
+   "mainOdds": 1.87,
    "mainBook": "Tipico",
    "nBooks": 6,
    "why": "Pinnacle sieht es anders",
@@ -924,25 +1814,30 @@
   "conf": 0.4377,
   "feat": {
    "team": -5.081,
-   "player": -1.526,
+   "player": -2.784,
    "alt": 0.0,
    "rest": -0.3,
-   "inj": 2.996,
+   "inj": 1.894,
    "sched": 0,
    "travel": 0.0,
    "form": 7.249,
    "TOTraw": 228.21,
-   "pModelRaw": 0.5365,
-   "pMarket": 0.4276
+   "pModelRaw": 0.4982,
+   "pMarket": 0.4365
   },
-  "links": {},
-  "injuryReport": "2026-12-07 18:30 ET",
+  "links": {
+   "op_bet365": "https://www.bet365.de/",
+   "op_bwin": "https://sports.bwin.de/en/sports/events/6:52061",
+   "op_betano": "https://ro.betano.com/cote/e-e/96530147",
+   "op_888sport": "https://www.888sport.de/basketball/united-states/nba/golden-state-warriors-new-orleans-pelicans-e-8679163/"
+  },
+  "injuryReport": "2026-12-07 19:00 ET",
   "reportMissing": {
    "home": false,
    "away": false
   },
   "sdUsed": 13.4573,
-  "sdMarket": 15.90681144179625,
+  "sdMarket": 13.402816955185752,
   "middayBest": {
    "market": "Sieg",
    "pick": "New Orleans Pelicans",
@@ -965,9 +1860,430 @@
    "value": true,
    "stake": 0.0169
   },
-  "eveningUpdate": "2026-12-07T23:33:50.952521+00:00",
-  "updateKind": "abends",
+  "eveningUpdate": "2026-12-08T00:13:58.640159+00:00",
+  "updateKind": "vor Spielbeginn",
   "changed": true
+ },
+ {
+  "id": "c3b57d1696c9a70238a581ec77f73205",
+  "sportKey": "basketball_nba",
+  "sport": "NBA",
+  "commence": "2026-12-09T02:40:00Z",
+  "away": "San Antonio Spurs",
+  "home": "Memphis Grizzlies",
+  "abbrA": "SAS",
+  "abbrH": "MEM",
+  "margin": -7.3,
+  "total": 222.0,
+  "poss": 97.4,
+  "ptsA": 114.7,
+  "ptsH": 107.4,
+  "pModelHome": 0.2937,
+  "pMarketHome": 0.2393,
+  "pFinalHome": 0.2631,
+  "parts": [
+   {
+    "n": "Team-Stärke & Tempo",
+    "m": -3.1,
+    "info": "Gewicht 0.48"
+   },
+   {
+    "n": "Heutige Aufstellung (Spieler)",
+    "m": -4.5,
+    "info": "Netto SAS +8.1, MEM -1.0 pro 100 · Gewicht 0.50"
+   },
+   {
+    "n": "Verletzungen (gegen Team-Ratings)",
+    "m": -1.6,
+    "info": "SAS −0.0, MEM −2.6 Punkte · Gewicht 0.60"
+   },
+   {
+    "n": "Heimvorteil",
+    "m": 1.3
+   },
+   {
+    "n": "Ruhe & Zeitzone",
+    "m": -0.2,
+    "info": "Ruhetage SAS 3, MEM 2"
+   },
+   {
+    "n": "Form (letzte 10)",
+    "m": 0.7,
+    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
+   }
+  ],
+  "ratings": {
+   "away": {
+    "off": 4.16,
+    "def": 4.0,
+    "pace": 98.2,
+    "w": 0.55,
+    "netCur": 10.15,
+    "netPrior": 8.25
+   },
+   "home": {
+    "off": 1.3,
+    "def": 0.24,
+    "pace": 97.3,
+    "w": 0.55,
+    "netCur": 6.16,
+    "netPrior": -5.72
+   }
+  },
+  "lineup": {
+   "away": {
+    "net": 8.1,
+    "min": 287
+   },
+   "home": {
+    "net": -1.0,
+    "min": 255
+   }
+  },
+  "schedule": {
+   "away": {
+    "rest": 3,
+    "dens": 0,
+    "km": 0.0,
+    "n": 25
+   },
+   "home": {
+    "rest": 2,
+    "dens": 0,
+    "km": 0.0,
+    "n": 25
+   }
+  },
+  "kalshi": {
+   "a": 76.0,
+   "b": 24.0,
+   "vol": 96403
+  },
+  "polymarket": null,
+  "bookKey": "tipico_de",
+  "bookName": "Tipico",
+  "whales": {
+   "trades": [],
+   "usdA": 0,
+   "usdB": 0
+  },
+  "injuries": {
+   "away": [
+    {
+     "player": "Tobias Harris",
+     "status": "Out",
+     "info": "Injury/Illness - Left Calf Strain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 1.6,
+     "bpm": 0.8,
+     "mpg": 27.7,
+     "loss": 0.0
+    },
+    {
+     "player": "Jayden Quaintance",
+     "status": "Out",
+     "info": "Injury/Illness - Right Knee Surgery",
+     "src": "NBA",
+     "pOut": 1.0
+    }
+   ],
+   "home": [
+    {
+     "player": "Cameron Boozer",
+     "status": "Out",
+     "info": "Injury/Illness - Right Medial Ankle Sprain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 1.9,
+     "bpm": 1.0,
+     "mpg": 30.9,
+     "loss": 0.7
+    },
+    {
+     "player": "Cedric Coward",
+     "status": "Questionable",
+     "info": "Injury/Illness - Right Calf Soreness",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 1.9,
+     "bpm": 1.1,
+     "mpg": 28.9,
+     "loss": 0.71
+    },
+    {
+     "player": "Jerami Grant",
+     "status": "Questionable",
+     "info": "Injury/Illness - Left Calf Strain",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 0.9,
+     "bpm": -0.1,
+     "mpg": 22.3,
+     "loss": 0.14
+    },
+    {
+     "player": "GG Jackson",
+     "status": "Out",
+     "info": "Injury/Illness - Left 5th Metatarsal Fracture",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.1,
+     "bpm": -1.7,
+     "mpg": 15.0,
+     "loss": 0.06
+    },
+    {
+     "player": "Ty Jerome",
+     "status": "Questionable",
+     "info": "Injury/Illness - Right Hamstring Soreness",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 3.0,
+     "bpm": 2.9,
+     "mpg": 29.2,
+     "loss": 1.0
+    },
+    {
+     "player": "Karim Lopez",
+     "status": "Out",
+     "info": "G League - On Assignment",
+     "src": "NBA",
+     "pOut": 1.0
+    },
+    {
+     "player": "Scotty Pippen Jr.",
+     "status": "Questionable",
+     "info": "Injury/Illness - Lumbar Disc Herniation",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 0.2,
+     "bpm": -1.5,
+     "mpg": 16.0,
+     "loss": 0.03
+    },
+    {
+     "player": "Richie Saunders",
+     "status": "Out",
+     "info": "Injury/Illness - Right Knee Surgery",
+     "src": "NBA",
+     "pOut": 1.0
+    }
+   ]
+  },
+  "bets": [
+   {
+    "market": "Sieg",
+    "pick": "San Antonio Spurs",
+    "odds": 1.29,
+    "line": null,
+    "side": "away",
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.7063,
+    "pMarket": 0.7607,
+    "p": 0.7369,
+    "ev": -0.0494,
+    "evRaw": -0.0888,
+    "evPin": -0.0179,
+    "pPin": 0.7613,
+    "mainOdds": 1.25,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Sieg",
+    "pick": "Memphis Grizzlies",
+    "odds": 4.0,
+    "line": null,
+    "side": "home",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.2937,
+    "pMarket": 0.2393,
+    "p": 0.2631,
+    "ev": 0.0525,
+    "evRaw": 0.1747,
+    "evPin": -0.0452,
+    "pPin": 0.2387,
+    "mainOdds": 3.8,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": "Pinnacle sieht es anders",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "San Antonio Spurs -8.5",
+    "odds": 1.91,
+    "line": -8.5,
+    "side": "away",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.4646,
+    "pMarket": 0.5,
+    "p": 0.4845,
+    "ev": -0.0746,
+    "evRaw": -0.1127,
+    "evPin": -0.045,
+    "pPin": 0.5,
+    "mainOdds": 1.8,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "Memphis Grizzlies +8.5",
+    "odds": 1.91,
+    "line": 8.5,
+    "side": "home",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.5354,
+    "pMarket": 0.5,
+    "p": 0.5155,
+    "ev": -0.0154,
+    "evRaw": 0.0227,
+    "evPin": -0.045,
+    "pPin": 0.5,
+    "mainOdds": 1.9,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Über 218.5",
+    "odds": 1.91,
+    "line": 218.5,
+    "side": "over",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.5736,
+    "pMarket": 0.5168,
+    "p": 0.5417,
+    "ev": 0.0346,
+    "evRaw": 0.0956,
+    "evPin": -0.0128,
+    "pPin": 0.5168,
+    "mainOdds": 1.8,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Unter 219.5",
+    "odds": 1.88,
+    "line": 219.5,
+    "side": "under",
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.4471,
+    "pMarket": 0.5041,
+    "p": 0.4791,
+    "ev": -0.0993,
+    "evRaw": -0.1595,
+    "evPin": -0.0523,
+    "pPin": 0.5041,
+    "mainOdds": 1.9,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   }
+  ],
+  "best": {
+   "market": "Sieg",
+   "pick": "Memphis Grizzlies",
+   "odds": 4.0,
+   "line": null,
+   "side": "home",
+   "book": "sport888",
+   "bookName": "888sport",
+   "pModel": 0.2937,
+   "pMarket": 0.2393,
+   "p": 0.2631,
+   "ev": 0.0525,
+   "evRaw": 0.1747,
+   "evPin": -0.0452,
+   "pPin": 0.2387,
+   "mainOdds": 3.8,
+   "mainBook": "Tipico",
+   "nBooks": 10,
+   "why": "Pinnacle sieht es anders",
+   "value": false,
+   "stake": 0.0
+  },
+  "hasValue": false,
+  "flash": null,
+  "sideA": "Memphis Grizzlies",
+  "pickLabel": "San Antonio Spurs @ Memphis Grizzlies",
+  "conf": 0.4377,
+  "feat": {
+   "team": -6.45,
+   "player": -8.876,
+   "alt": 0.0,
+   "rest": -0.3,
+   "inj": -2.645,
+   "sched": 0,
+   "travel": 0.0,
+   "form": 3.503,
+   "TOTraw": 223.78,
+   "pModelRaw": 0.2937,
+   "pMarket": 0.2393
+  },
+  "links": {
+   "op_bet365": "https://www.bet365.de/",
+   "op_bwin": "https://sports.bwin.de/en/sports/events/6:52184",
+   "op_betano": "https://ro.betano.com/cote/e-e/96791646",
+   "op_888sport": "https://www.888sport.de/basketball/united-states/nba/san-antonio-spurs-memphis-grizzlies-e-8709399/"
+  },
+  "injuryReport": "2026-12-07 19:00 ET",
+  "reportMissing": {
+   "home": false,
+   "away": false
+  },
+  "sdUsed": 13.4573,
+  "sdMarket": 13.402816955185752,
+  "laterNight": true,
+  "middayBest": {
+   "market": "Sieg",
+   "pick": "Memphis Grizzlies",
+   "odds": 3.7,
+   "line": null,
+   "side": "home",
+   "book": "tipico_de",
+   "bookName": "Tipico",
+   "pModel": 0.3289,
+   "pMarket": 0.2622,
+   "p": 0.2899,
+   "ev": 0.0725,
+   "evRaw": 0.2169,
+   "evPin": -0.04,
+   "pPin": 0.2595,
+   "mainOdds": 3.7,
+   "mainBook": "Tipico",
+   "nBooks": 8,
+   "why": "Pinnacle sieht es anders",
+   "value": false,
+   "stake": 0.0
+  },
+  "eveningUpdate": "2026-12-08T00:13:58.640159+00:00",
+  "updateKind": "vor Spielbeginn",
+  "changed": false
  },
  {
   "id": "940d19d7badf9ce2d7ed05d9a8554024",
@@ -1447,1301 +2763,6 @@
    "mainBook": "Tipico",
    "nBooks": 4,
    "why": "Pinnacle sieht es anders",
-   "value": false,
-   "stake": 0.0
-  },
-  "eveningUpdate": "2026-12-07T23:33:50.952521+00:00",
-  "updateKind": "abends",
-  "changed": true
- },
- {
-  "id": "c3b57d1696c9a70238a581ec77f73205",
-  "sportKey": "basketball_nba",
-  "sport": "NBA",
-  "commence": "2026-12-09T02:40:00Z",
-  "away": "San Antonio Spurs",
-  "home": "Memphis Grizzlies",
-  "abbrA": "SAS",
-  "abbrH": "MEM",
-  "margin": -7.3,
-  "total": 222.0,
-  "poss": 97.4,
-  "ptsA": 114.7,
-  "ptsH": 107.4,
-  "pModelHome": 0.2937,
-  "pMarketHome": 0.2387,
-  "pFinalHome": 0.2628,
-  "parts": [
-   {
-    "n": "Team-Stärke & Tempo",
-    "m": -3.1,
-    "info": "Gewicht 0.48"
-   },
-   {
-    "n": "Heutige Aufstellung (Spieler)",
-    "m": -4.5,
-    "info": "Netto SAS +8.1, MEM -1.0 pro 100 · Gewicht 0.50"
-   },
-   {
-    "n": "Verletzungen (gegen Team-Ratings)",
-    "m": -1.6,
-    "info": "SAS −0.0, MEM −2.6 Punkte · Gewicht 0.60"
-   },
-   {
-    "n": "Heimvorteil",
-    "m": 1.3
-   },
-   {
-    "n": "Ruhe & Zeitzone",
-    "m": -0.2,
-    "info": "Ruhetage SAS 3, MEM 2"
-   },
-   {
-    "n": "Form (letzte 10)",
-    "m": 0.7,
-    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
-   }
-  ],
-  "ratings": {
-   "away": {
-    "off": 4.16,
-    "def": 4.0,
-    "pace": 98.2,
-    "w": 0.55,
-    "netCur": 10.15,
-    "netPrior": 8.25
-   },
-   "home": {
-    "off": 1.3,
-    "def": 0.24,
-    "pace": 97.3,
-    "w": 0.55,
-    "netCur": 6.16,
-    "netPrior": -5.72
-   }
-  },
-  "lineup": {
-   "away": {
-    "net": 8.1,
-    "min": 287
-   },
-   "home": {
-    "net": -1.0,
-    "min": 255
-   }
-  },
-  "schedule": {
-   "away": {
-    "rest": 3,
-    "dens": 0,
-    "km": 0.0,
-    "n": 25
-   },
-   "home": {
-    "rest": 2,
-    "dens": 0,
-    "km": 0.0,
-    "n": 25
-   }
-  },
-  "kalshi": {
-   "a": 76.5,
-   "b": 24.0,
-   "vol": 92479
-  },
-  "polymarket": null,
-  "bookKey": "tipico_de",
-  "bookName": "Tipico",
-  "whales": {
-   "trades": [],
-   "usdA": 0,
-   "usdB": 0
-  },
-  "injuries": {
-   "away": [
-    {
-     "player": "Tobias Harris",
-     "status": "Out",
-     "info": "Injury/Illness - Left Calf Strain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 1.6,
-     "bpm": 0.8,
-     "mpg": 27.7,
-     "loss": 0.0
-    },
-    {
-     "player": "Jayden Quaintance",
-     "status": "Out",
-     "info": "Injury/Illness - Right Knee Surgery",
-     "src": "NBA",
-     "pOut": 1.0
-    }
-   ],
-   "home": [
-    {
-     "player": "Cameron Boozer",
-     "status": "Out",
-     "info": "Injury/Illness - Right Medial Ankle Sprain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 1.9,
-     "bpm": 1.0,
-     "mpg": 30.9,
-     "loss": 0.7
-    },
-    {
-     "player": "Cedric Coward",
-     "status": "Questionable",
-     "info": "Injury/Illness - Right Calf Soreness",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 1.9,
-     "bpm": 1.1,
-     "mpg": 28.9,
-     "loss": 0.71
-    },
-    {
-     "player": "Jerami Grant",
-     "status": "Questionable",
-     "info": "Injury/Illness - Left Calf Strain",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 0.9,
-     "bpm": -0.1,
-     "mpg": 22.3,
-     "loss": 0.14
-    },
-    {
-     "player": "GG Jackson",
-     "status": "Out",
-     "info": "Injury/Illness - Left 5th Metatarsal Fracture",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.1,
-     "bpm": -1.7,
-     "mpg": 15.0,
-     "loss": 0.06
-    },
-    {
-     "player": "Ty Jerome",
-     "status": "Questionable",
-     "info": "Injury/Illness - Right Hamstring Soreness",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 3.0,
-     "bpm": 2.9,
-     "mpg": 29.2,
-     "loss": 1.0
-    },
-    {
-     "player": "Karim Lopez",
-     "status": "Out",
-     "info": "G League - On Assignment",
-     "src": "NBA",
-     "pOut": 1.0
-    },
-    {
-     "player": "Scotty Pippen Jr.",
-     "status": "Questionable",
-     "info": "Injury/Illness - Lumbar Disc Herniation",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 0.2,
-     "bpm": -1.5,
-     "mpg": 16.0,
-     "loss": 0.03
-    },
-    {
-     "player": "Richie Saunders",
-     "status": "Out",
-     "info": "Injury/Illness - Right Knee Surgery",
-     "src": "NBA",
-     "pOut": 1.0
-    }
-   ]
-  },
-  "bets": [
-   {
-    "market": "Sieg",
-    "pick": "San Antonio Spurs",
-    "odds": 1.27,
-    "line": null,
-    "side": "away",
-    "book": "winamax_de",
-    "bookName": "Winamax",
-    "pModel": 0.7063,
-    "pMarket": 0.7613,
-    "p": 0.7372,
-    "ev": -0.0637,
-    "evRaw": -0.103,
-    "evPin": -0.0331,
-    "pPin": 0.7613,
-    "mainOdds": 1.25,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Sieg",
-    "pick": "Memphis Grizzlies",
-    "odds": 4.0,
-    "line": null,
-    "side": "home",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.2937,
-    "pMarket": 0.2387,
-    "p": 0.2628,
-    "ev": 0.0511,
-    "evRaw": 0.1747,
-    "evPin": -0.0452,
-    "pPin": 0.2387,
-    "mainOdds": 3.8,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "Pinnacle sieht es anders",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "San Antonio Spurs -8.5",
-    "odds": 1.91,
-    "line": -8.5,
-    "side": "away",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.4646,
-    "pMarket": 0.5,
-    "p": 0.4845,
-    "ev": -0.0746,
-    "evRaw": -0.1127,
-    "evPin": -0.045,
-    "pPin": 0.5,
-    "mainOdds": 1.8,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "Memphis Grizzlies +8.5",
-    "odds": 1.91,
-    "line": 8.5,
-    "side": "home",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.5354,
-    "pMarket": 0.5,
-    "p": 0.5155,
-    "ev": -0.0154,
-    "evRaw": 0.0227,
-    "evPin": -0.045,
-    "pPin": 0.5,
-    "mainOdds": 1.9,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Über 218.5",
-    "odds": 1.91,
-    "line": 218.5,
-    "side": "over",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.5736,
-    "pMarket": 0.5168,
-    "p": 0.5417,
-    "ev": 0.0346,
-    "evRaw": 0.0956,
-    "evPin": -0.0128,
-    "pPin": 0.5168,
-    "mainOdds": 1.8,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Unter 218.5",
-    "odds": 1.91,
-    "line": 218.5,
-    "side": "under",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.4264,
-    "pMarket": 0.4832,
-    "p": 0.4583,
-    "ev": -0.1246,
-    "evRaw": -0.1856,
-    "evPin": -0.0772,
-    "pPin": 0.4832,
-    "mainOdds": 1.9,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   }
-  ],
-  "best": {
-   "market": "Sieg",
-   "pick": "Memphis Grizzlies",
-   "odds": 4.0,
-   "line": null,
-   "side": "home",
-   "book": "sport888",
-   "bookName": "888sport",
-   "pModel": 0.2937,
-   "pMarket": 0.2387,
-   "p": 0.2628,
-   "ev": 0.0511,
-   "evRaw": 0.1747,
-   "evPin": -0.0452,
-   "pPin": 0.2387,
-   "mainOdds": 3.8,
-   "mainBook": "Tipico",
-   "nBooks": 6,
-   "why": "Pinnacle sieht es anders",
-   "value": false,
-   "stake": 0.0
-  },
-  "hasValue": false,
-  "flash": null,
-  "sideA": "Memphis Grizzlies",
-  "pickLabel": "San Antonio Spurs @ Memphis Grizzlies",
-  "conf": 0.4377,
-  "feat": {
-   "team": -6.45,
-   "player": -8.876,
-   "alt": 0.0,
-   "rest": -0.3,
-   "inj": -2.645,
-   "sched": 0,
-   "travel": 0.0,
-   "form": 3.503,
-   "TOTraw": 223.78,
-   "pModelRaw": 0.2937,
-   "pMarket": 0.2387
-  },
-  "links": {},
-  "injuryReport": "2026-12-07 18:30 ET",
-  "reportMissing": {
-   "home": false,
-   "away": false
-  },
-  "sdUsed": 13.4573,
-  "sdMarket": 15.90681144179625,
-  "laterNight": true,
-  "middayBest": {
-   "market": "Sieg",
-   "pick": "Memphis Grizzlies",
-   "odds": 3.7,
-   "line": null,
-   "side": "home",
-   "book": "tipico_de",
-   "bookName": "Tipico",
-   "pModel": 0.3289,
-   "pMarket": 0.2622,
-   "p": 0.2899,
-   "ev": 0.0725,
-   "evRaw": 0.2169,
-   "evPin": -0.04,
-   "pPin": 0.2595,
-   "mainOdds": 3.7,
-   "mainBook": "Tipico",
-   "nBooks": 8,
-   "why": "Pinnacle sieht es anders",
-   "value": false,
-   "stake": 0.0
-  },
-  "eveningUpdate": "2026-12-07T23:33:50.952521+00:00",
-  "updateKind": "abends",
-  "changed": false
- },
- {
-  "id": "d227a4aed470de9d15141e0e5fd3191e",
-  "sportKey": "basketball_nba",
-  "sport": "NBA",
-  "commence": "2026-12-09T00:10:00Z",
-  "away": "Boston Celtics",
-  "home": "Atlanta Hawks",
-  "abbrA": "BOS",
-  "abbrH": "ATL",
-  "margin": -2.0,
-  "total": 216.6,
-  "poss": 97.9,
-  "ptsA": 109.3,
-  "ptsH": 107.3,
-  "pModelHome": 0.4399,
-  "pMarketHome": 0.3768,
-  "pFinalHome": 0.4044,
-  "parts": [
-   {
-    "n": "Team-Stärke & Tempo",
-    "m": -2.0,
-    "info": "Gewicht 0.48"
-   },
-   {
-    "n": "Heutige Aufstellung (Spieler)",
-    "m": -1.9,
-    "info": "Netto BOS +5.2, ATL +1.4 pro 100 · Gewicht 0.50"
-   },
-   {
-    "n": "Verletzungen (gegen Team-Ratings)",
-    "m": -0.3,
-    "info": "BOS −0.0, ATL −0.5 Punkte · Gewicht 0.60"
-   },
-   {
-    "n": "Heimvorteil",
-    "m": 1.3
-   },
-   {
-    "n": "Ruhe & Zeitzone",
-    "m": 0.2,
-    "info": "Ruhetage BOS 2, ATL 3"
-   },
-   {
-    "n": "Form (letzte 10)",
-    "m": 0.8,
-    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
-   }
-  ],
-  "ratings": {
-   "away": {
-    "off": 2.2,
-    "def": 4.03,
-    "pace": 95.3,
-    "w": 0.53,
-    "netCur": 6.9,
-    "netPrior": 7.8
-   },
-   "home": {
-    "off": -0.91,
-    "def": 2.81,
-    "pace": 100.8,
-    "w": 0.52,
-    "netCur": 2.15,
-    "netPrior": 2.33
-   }
-  },
-  "lineup": {
-   "away": {
-    "net": 5.2,
-    "min": 295
-   },
-   "home": {
-    "net": 1.4,
-    "min": 237
-   }
-  },
-  "schedule": {
-   "away": {
-    "rest": 2,
-    "dens": 0,
-    "km": 0.0,
-    "n": 24
-   },
-   "home": {
-    "rest": 3,
-    "dens": 0,
-    "km": 0.0,
-    "n": 23
-   }
-  },
-  "kalshi": {
-   "a": 61.5,
-   "b": 38.5,
-   "vol": 126139
-  },
-  "polymarket": null,
-  "bookKey": "tipico_de",
-  "bookName": "Tipico",
-  "whales": {
-   "trades": [],
-   "usdA": 0,
-   "usdB": 0
-  },
-  "injuries": {
-   "away": [],
-   "home": [
-    {
-     "player": "Luguentz Dort",
-     "status": "Out",
-     "info": "Injury/Illness - Left Shoulder AC Joint Sprain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.0,
-     "bpm": -2.1,
-     "mpg": 24.5,
-     "loss": 0.0
-    },
-    {
-     "player": "Mouhamed Gueye",
-     "status": "Out",
-     "info": "Injury/Illness - Left Foot Fracture",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.3,
-     "bpm": -1.2,
-     "mpg": 15.3,
-     "loss": 0.09
-    },
-    {
-     "player": "CJ McCollum",
-     "status": "Out",
-     "info": "Injury/Illness - Left Calf Strain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.5,
-     "bpm": -1.0,
-     "mpg": 26.4,
-     "loss": 0.36
-    },
-    {
-     "player": "Asa Newell",
-     "status": "Out",
-     "info": "Injury/Illness - Left Great Toe Surgery",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.1,
-     "bpm": -1.4,
-     "mpg": 11.0,
-     "loss": 0.06
-    },
-    {
-     "player": "Henri Veesaar",
-     "status": "Out",
-     "info": "Injury/Illness - Right ACL Repair / Surgery",
-     "src": "NBA",
-     "pOut": 1.0
-    }
-   ]
-  },
-  "bets": [
-   {
-    "market": "Sieg",
-    "pick": "Boston Celtics",
-    "odds": 1.55,
-    "line": null,
-    "side": "away",
-    "book": "leovegas_se",
-    "bookName": "LeoVegas",
-    "pModel": 0.5601,
-    "pMarket": 0.6232,
-    "p": 0.5956,
-    "ev": -0.0768,
-    "evRaw": -0.1318,
-    "evPin": -0.0212,
-    "pPin": 0.6315,
-    "mainOdds": 1.5,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Sieg",
-    "pick": "Atlanta Hawks",
-    "odds": 2.55,
-    "line": null,
-    "side": "home",
-    "book": "tipico_de",
-    "bookName": "Tipico",
-    "pModel": 0.4399,
-    "pMarket": 0.3768,
-    "p": 0.4044,
-    "ev": 0.0312,
-    "evRaw": 0.1217,
-    "evPin": -0.0602,
-    "pPin": 0.3685,
-    "mainOdds": 2.55,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "Pinnacle sieht es anders",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "Boston Celtics -4.5",
-    "odds": 1.93,
-    "line": -4.5,
-    "side": "away",
-    "book": "leovegas_se",
-    "bookName": "LeoVegas",
-    "pModel": 0.4274,
-    "pMarket": 0.4906,
-    "p": 0.4629,
-    "ev": -0.1065,
-    "evRaw": -0.1752,
-    "evPin": -0.0531,
-    "pPin": 0.4906,
-    "mainOdds": 1.83,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "Atlanta Hawks +4.5",
-    "odds": 1.91,
-    "line": 4.5,
-    "side": "home",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.5726,
-    "pMarket": 0.5094,
-    "p": 0.5371,
-    "ev": 0.0258,
-    "evRaw": 0.0937,
-    "evPin": -0.0271,
-    "pPin": 0.5094,
-    "mainOdds": 1.87,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Über 216.5",
-    "odds": 1.95,
-    "line": 216.5,
-    "side": "over",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.5024,
-    "pMarket": 0.4882,
-    "p": 0.4944,
-    "ev": -0.0359,
-    "evRaw": -0.0204,
-    "evPin": -0.048,
-    "pPin": 0.4882,
-    "mainOdds": 1.83,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Unter 216.5",
-    "odds": 1.9,
-    "line": 216.5,
-    "side": "under",
-    "book": "betano_uk",
-    "bookName": "Betano",
-    "pModel": 0.4976,
-    "pMarket": 0.5118,
-    "p": 0.5056,
-    "ev": -0.0393,
-    "evRaw": -0.0545,
-    "evPin": -0.0276,
-    "pPin": 0.5118,
-    "mainOdds": 1.87,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   }
-  ],
-  "best": {
-   "market": "Sieg",
-   "pick": "Atlanta Hawks",
-   "odds": 2.55,
-   "line": null,
-   "side": "home",
-   "book": "tipico_de",
-   "bookName": "Tipico",
-   "pModel": 0.4399,
-   "pMarket": 0.3768,
-   "p": 0.4044,
-   "ev": 0.0312,
-   "evRaw": 0.1217,
-   "evPin": -0.0602,
-   "pPin": 0.3685,
-   "mainOdds": 2.55,
-   "mainBook": "Tipico",
-   "nBooks": 6,
-   "why": "Pinnacle sieht es anders",
-   "value": false,
-   "stake": 0.0
-  },
-  "hasValue": false,
-  "flash": null,
-  "sideA": "Atlanta Hawks",
-  "pickLabel": "Boston Celtics @ Atlanta Hawks",
-  "conf": 0.4377,
-  "feat": {
-   "team": -4.238,
-   "player": -3.797,
-   "alt": 0.0,
-   "rest": 0.3,
-   "inj": -0.506,
-   "sched": 0,
-   "travel": 0.0,
-   "form": 3.542,
-   "TOTraw": 218.36,
-   "pModelRaw": 0.4399,
-   "pMarket": 0.3768
-  },
-  "links": {},
-  "injuryReport": "2026-12-07 18:30 ET",
-  "reportMissing": {
-   "home": false,
-   "away": false
-  },
-  "sdUsed": 13.4573,
-  "sdMarket": 15.90681144179625,
-  "laterNight": true,
-  "middayBest": {
-   "market": "Sieg",
-   "pick": "Atlanta Hawks",
-   "odds": 2.45,
-   "line": null,
-   "side": "home",
-   "book": "leovegas_se",
-   "bookName": "LeoVegas",
-   "pModel": 0.4315,
-   "pMarket": 0.3983,
-   "p": 0.4121,
-   "ev": 0.0096,
-   "evRaw": 0.0572,
-   "evPin": -0.0234,
-   "pPin": 0.3986,
-   "mainOdds": 2.35,
-   "mainBook": "Tipico",
-   "nBooks": 8,
-   "why": "EV unter 3 %",
-   "value": false,
-   "stake": 0.0
-  },
-  "eveningUpdate": "2026-12-07T23:33:50.952521+00:00",
-  "updateKind": "abends",
-  "changed": false
- },
- {
-  "id": "59ebce97464775b69a51777d9647b2e8",
-  "sportKey": "basketball_nba",
-  "sport": "NBA",
-  "commence": "2026-12-08T00:40:00Z",
-  "away": "Charlotte Hornets",
-  "home": "Toronto Raptors",
-  "abbrA": "CHA",
-  "abbrH": "TOR",
-  "margin": 4.5,
-  "total": 209.1,
-  "poss": 92.7,
-  "ptsA": 102.3,
-  "ptsH": 106.8,
-  "pModelHome": 0.6323,
-  "pMarketHome": 0.6802,
-  "pFinalHome": 0.6592,
-  "parts": [
-   {
-    "n": "Team-Stärke & Tempo",
-    "m": 1.9,
-    "info": "Gewicht 0.48"
-   },
-   {
-    "n": "Heutige Aufstellung (Spieler)",
-    "m": 1.7,
-    "info": "Netto CHA -3.1, TOR +0.5 pro 100 · Gewicht 0.50"
-   },
-   {
-    "n": "Verletzungen (gegen Team-Ratings)",
-    "m": -0.2,
-    "info": "CHA −1.2, TOR −1.5 Punkte · Gewicht 0.60"
-   },
-   {
-    "n": "Heimvorteil",
-    "m": 1.3
-   },
-   {
-    "n": "Form (letzte 10)",
-    "m": -0.2,
-    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
-   }
-  ],
-  "ratings": {
-   "away": {
-    "off": -2.24,
-    "def": -0.9,
-    "pace": 94.2,
-    "w": 0.5,
-    "netCur": -9.54,
-    "netPrior": 4.67
-   },
-   "home": {
-    "off": 0.8,
-    "def": 0.44,
-    "pace": 96.5,
-    "w": 0.51,
-    "netCur": 0.74,
-    "netPrior": 2.52
-   }
-  },
-  "lineup": {
-   "away": {
-    "net": -3.1,
-    "min": 284
-   },
-   "home": {
-    "net": 0.5,
-    "min": 265
-   }
-  },
-  "schedule": {
-   "away": {
-    "rest": 4,
-    "dens": 0,
-    "km": 0.0,
-    "n": 21
-   },
-   "home": {
-    "rest": 4,
-    "dens": 0,
-    "km": 0.0,
-    "n": 23
-   }
-  },
-  "kalshi": {
-   "a": 31.5,
-   "b": 68.5,
-   "vol": 176371
-  },
-  "polymarket": {
-   "pA": 0.315,
-   "pB": 0.685,
-   "volume": 104198
-  },
-  "bookKey": "tipico_de",
-  "bookName": "Tipico",
-  "whales": {
-   "trades": [
-    {
-     "side": "A",
-     "team": "Charlotte Hornets",
-     "usd": 6792,
-     "price": 0.31,
-     "buy": true,
-     "ts": 1796682605,
-     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
-    },
-    {
-     "side": "A",
-     "team": "Charlotte Hornets",
-     "usd": 5375,
-     "price": 0.32,
-     "buy": true,
-     "ts": 1796683232,
-     "wallet": "Miniature-Ad (0x52ed…8db7)"
-    },
-    {
-     "side": "B",
-     "team": "Toronto Raptors",
-     "usd": 3889,
-     "price": 0.69,
-     "buy": true,
-     "ts": 1796646974,
-     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
-    },
-    {
-     "side": "B",
-     "team": "Toronto Raptors",
-     "usd": 3001,
-     "price": 0.69,
-     "buy": true,
-     "ts": 1796657491,
-     "wallet": "Digital-Bottling-Igloo (0x16c1…2cb5)"
-    },
-    {
-     "side": "B",
-     "team": "Toronto Raptors",
-     "usd": 2857,
-     "price": 0.7,
-     "buy": true,
-     "ts": 1796679050,
-     "wallet": "All-Peasant-Drug (0xe907…cff6)"
-    },
-    {
-     "side": "B",
-     "team": "Toronto Raptors",
-     "usd": 2348,
-     "price": 0.69,
-     "buy": true,
-     "ts": 1796621696,
-     "wallet": "Spiffy-Opportunity-Engagement (0x1610…ae49)"
-    },
-    {
-     "side": "B",
-     "team": "Toronto Raptors",
-     "usd": 2127,
-     "price": 0.69,
-     "buy": true,
-     "ts": 1796657509,
-     "wallet": "Digital-Bottling-Igloo (0x16c1…2cb5)"
-    },
-    {
-     "side": "B",
-     "team": "Toronto Raptors",
-     "usd": 1963,
-     "price": 0.69,
-     "buy": true,
-     "ts": 1796646974,
-     "wallet": "Agitated-Bricklaying (0x84cf…2f63)"
-    },
-    {
-     "side": "B",
-     "team": "Toronto Raptors",
-     "usd": 1500,
-     "price": 0.7,
-     "buy": true,
-     "ts": 1796649845,
-     "wallet": "Sardonic-Quest (0x7a33…dd0f)"
-    }
-   ],
-   "usdA": 12166,
-   "usdB": 17686
-  },
-  "injuries": {
-   "away": [
-    {
-     "player": "Michael Ajayi",
-     "status": "Out",
-     "info": "G League - Two-Way",
-     "src": "NBA",
-     "pOut": 1.0
-    },
-    {
-     "player": "Kylan Boswell",
-     "status": "Out",
-     "info": "G League - Two-Way",
-     "src": "NBA",
-     "pOut": 1.0
-    },
-    {
-     "player": "PJ Hall",
-     "status": "Out",
-     "info": "G League - Two-Way",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.1,
-     "bpm": -1.0,
-     "mpg": 3.9,
-     "loss": 0.03
-    },
-    {
-     "player": "Kon Knueppel",
-     "status": "Out",
-     "info": "Injury/Illness - Left Hamstring Strain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 2.6,
-     "bpm": 2.0,
-     "mpg": 31.5,
-     "loss": 0.98
-    },
-    {
-     "player": "Liam McNeeley",
-     "status": "Out",
-     "info": "G League - On Assignment",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.0,
-     "bpm": -2.3,
-     "mpg": 8.0,
-     "loss": 0.0
-    },
-    {
-     "player": "Hannes Steinbach",
-     "status": "Out",
-     "info": "G League - On Assignment",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.1,
-     "bpm": -1.4,
-     "mpg": 11.6,
-     "loss": 0.03
-    },
-    {
-     "player": "Coby White",
-     "status": "Questionable",
-     "info": "Injury/Illness - Low Back Soreness",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 0.4,
-     "bpm": -1.1,
-     "mpg": 23.6,
-     "loss": 0.13
-    }
-   ],
-   "home": [
-    {
-     "player": "RJ Barrett",
-     "status": "Out",
-     "info": "Return to Competition Reconditioning",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 1.4,
-     "bpm": -0.1,
-     "mpg": 34.1,
-     "loss": 0.93
-    },
-    {
-     "player": "Trayce Jackson-Davis",
-     "status": "Out",
-     "info": "Injury/Illness - Left Ankle Sprain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.4,
-     "bpm": 0.4,
-     "mpg": 8.7,
-     "loss": 0.32
-    },
-    {
-     "player": "Kawhi Leonard",
-     "status": "Out",
-     "info": "Injury/Illness - Left Knee Injury Management",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 5.2,
-     "bpm": 5.8,
-     "mpg": 32.1,
-     "loss": 0.26
-    },
-    {
-     "player": "Kevin McCullar Jr.",
-     "status": "Out",
-     "info": "G League - Two-Way",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.1,
-     "bpm": -1.4,
-     "mpg": 7.4,
-     "loss": 0.0
-    }
-   ]
-  },
-  "bets": [
-   {
-    "market": "Sieg",
-    "pick": "Charlotte Hornets",
-    "odds": 2.95,
-    "line": null,
-    "side": "away",
-    "book": "betano_uk",
-    "bookName": "Betano",
-    "pModel": 0.3677,
-    "pMarket": 0.3198,
-    "p": 0.3408,
-    "ev": 0.0053,
-    "evRaw": 0.0846,
-    "evPin": -0.0422,
-    "pPin": 0.3247,
-    "mainOdds": 2.9,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Sieg",
-    "pick": "Toronto Raptors",
-    "odds": 1.45,
-    "line": null,
-    "side": "home",
-    "book": "winamax_de",
-    "bookName": "Winamax",
-    "pModel": 0.6323,
-    "pMarket": 0.6802,
-    "p": 0.6592,
-    "ev": -0.0441,
-    "evRaw": -0.0831,
-    "evPin": -0.0208,
-    "pPin": 0.6753,
-    "mainOdds": 1.4,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "Charlotte Hornets +6.5",
-    "odds": 1.85,
-    "line": 6.5,
-    "side": "away",
-    "book": "leovegas_se",
-    "bookName": "LeoVegas",
-    "pModel": 0.5576,
-    "pMarket": 0.5215,
-    "p": 0.5373,
-    "ev": -0.006,
-    "evRaw": 0.0316,
-    "evPin": -0.0352,
-    "pPin": 0.5215,
-    "mainOdds": 1.83,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "Toronto Raptors -6.5",
-    "odds": 2.0,
-    "line": -6.5,
-    "side": "home",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.4424,
-    "pMarket": 0.4785,
-    "p": 0.4627,
-    "ev": -0.0746,
-    "evRaw": -0.1153,
-    "evPin": -0.043,
-    "pPin": 0.4785,
-    "mainOdds": 1.87,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Über 207.5",
-    "odds": 1.91,
-    "line": 207.5,
-    "side": "over",
-    "book": "betano_uk",
-    "bookName": "Betano",
-    "pModel": 0.5339,
-    "pMarket": 0.4851,
-    "p": 0.5064,
-    "ev": -0.0327,
-    "evRaw": 0.0197,
-    "evPin": -0.0735,
-    "pPin": 0.4851,
-    "mainOdds": 1.83,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Unter 207.5",
-    "odds": 1.91,
-    "line": 207.5,
-    "side": "under",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.4661,
-    "pMarket": 0.5149,
-    "p": 0.4936,
-    "ev": -0.0573,
-    "evRaw": -0.1097,
-    "evPin": -0.0165,
-    "pPin": 0.5149,
-    "mainOdds": 1.87,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   }
-  ],
-  "best": {
-   "market": "Sieg",
-   "pick": "Charlotte Hornets",
-   "odds": 2.95,
-   "line": null,
-   "side": "away",
-   "book": "betano_uk",
-   "bookName": "Betano",
-   "pModel": 0.3677,
-   "pMarket": 0.3198,
-   "p": 0.3408,
-   "ev": 0.0053,
-   "evRaw": 0.0846,
-   "evPin": -0.0422,
-   "pPin": 0.3247,
-   "mainOdds": 2.9,
-   "mainBook": "Tipico",
-   "nBooks": 6,
-   "why": "EV unter 3 %",
-   "value": false,
-   "stake": 0.0
-  },
-  "hasValue": false,
-  "flash": null,
-  "sideA": "Toronto Raptors",
-  "pickLabel": "Charlotte Hornets @ Toronto Raptors",
-  "conf": 0.4377,
-  "feat": {
-   "team": 4.054,
-   "player": 3.355,
-   "alt": 0.0,
-   "rest": 0.0,
-   "inj": -0.325,
-   "sched": 0,
-   "travel": 0.0,
-   "form": -0.781,
-   "TOTraw": 210.87,
-   "pModelRaw": 0.6323,
-   "pMarket": 0.6802
-  },
-  "links": {},
-  "injuryReport": "2026-12-07 18:30 ET",
-  "reportMissing": {
-   "home": false,
-   "away": false
-  },
-  "sdUsed": 13.4573,
-  "sdMarket": 15.90681144179625,
-  "middayBest": {
-   "market": "Handicap",
-   "pick": "Charlotte Hornets +6.5",
-   "odds": 1.91,
-   "line": 6.5,
-   "side": "away",
-   "book": "sport888",
-   "bookName": "888sport",
-   "pModel": 0.5459,
-   "pMarket": 0.5173,
-   "p": 0.5292,
-   "ev": 0.0107,
-   "evRaw": 0.0426,
-   "evPin": -0.0119,
-   "pPin": 0.5173,
-   "mainOdds": 1.95,
-   "mainBook": "Tipico",
-   "nBooks": 4,
-   "why": "EV unter 3 %",
    "value": false,
    "stake": 0.0
   },

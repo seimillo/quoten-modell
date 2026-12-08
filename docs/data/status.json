@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-07T09:36:40.641001+00:00",
  "credits": {
-  "remaining": 434.0,
+  "remaining": 431.0,
   "used_now": 3.0
  },
  "stats": {
@@ -11,8 +11,8 @@
   "brierMarket": 0.23990675189473684,
   "brierRaw": 0.2290543889473684,
   "clvN": 81,
-  "clvAvg": -0.0197,
-  "clvPos": 0.284,
+  "clvAvg": -0.0193,
+  "clvPos": 0.309,
   "calibration": [
    {
     "from": 0.0,
@@ -51,7 +51,7 @@
    }
   ],
   "clvValueN": 2,
-  "clvValueAvg": -0.0253,
+  "clvValueAvg": -0.0106,
   "valueBets": 2,
   "profit": -20,
   "roi": -1.0,
@@ -132,7 +132,7 @@
    }
   },
   "clvPos": null,
-  "bets": 197,
+  "bets": 198,
   "settled": 192,
   "profit": -239.17,
   "roi": -0.1246,
@@ -177,5 +177,29 @@
   "n": {
    "nba": 95
   }
- }
+ },
+ "pregameUpdated": "2026-12-08T00:13:58.640159+00:00",
+ "pregameLog": [
+  "Kalshi KXNBAGAME: 24 Events",
+  "Polymarket nba: 100 Events",
+  "Basketball-Reference Ratings 2027: 30 Teams",
+  "Basketball-Reference Ratings 2026: 30 Teams",
+  "Basketball-Reference Tempo 2027: 31 Teams",
+  "Basketball-Reference Spieler 2027: 494 Einträge",
+  "Basketball-Reference Spieler 2026: 661 Einträge",
+  "ESPN Verletzungen: 92 Einträge",
+  "NBA-Verletzungsbericht 07.12. 19:00 ET: 56 Spieler, 0 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 6 Events, 6 mit Buchmacher-Quoten",
+  "OddsPapi: 2073 Spielerwetten-Linien",
+  "OddsPapi: 19 Buchmacher-Einträge an 5 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 14, verworfen 0 · 48 von 250 Abfragen diesen Monat",
+  "Streuung: Markt 13.4, Modell nutzt 13.4573",
+  "NBA: 5 Spiele bewertet, 2 mit Value-Wette",
+  "Basketball-Reference Saisonwerte 2027: 491 Spieler",
+  "Spielerwetten: 2128 Linien in 5 Spielen simuliert, 3 ✓",
+  "Spielerwetten vor Spielbeginn: 1 bestätigt, 1 schwächer, 0 zurückziehen, 4 geprüft",
+  "Spielerwetten Schlussquoten: 0",
+  "Push-Nachricht „Spielerwetten vor Spielbeginn“: gesendet",
+  "Abend-Update NBA: 2 Spiele mit geänderter Empfehlung",
+  "Schlussquoten: 5 Prognosen mit CLV"
+ ]
 }
