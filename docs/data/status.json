@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 101,
-  "settled": 99,
-  "brierModel": 0.23824275111111112,
-  "brierMarket": 0.24030598868686867,
-  "brierRaw": 0.23128317757575756,
+  "settled": 101,
+  "brierModel": 0.23574098029702972,
+  "brierMarket": 0.2373745592079208,
+  "brierRaw": 0.2294733295049505,
   "clvN": 81,
   "clvAvg": -0.0184,
   "clvPos": 0.309,
@@ -17,16 +17,16 @@
    {
     "from": 0.0,
     "to": 0.3,
-    "n": 14,
-    "pred": 0.233,
-    "real": 0.429
+    "n": 15,
+    "pred": 0.235,
+    "real": 0.4
    },
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 17,
-    "pred": 0.397,
-    "real": 0.353
+    "n": 18,
+    "pred": 0.396,
+    "real": 0.333
    },
    {
     "from": 0.45,
@@ -94,19 +94,19 @@
  "propStats": {
   "by": {
    "mittags": {
-    "n": 106,
-    "profit": -172.3,
-    "roi": -0.1625
+    "n": 108,
+    "profit": -165.1,
+    "roi": -0.1529
    },
    "vorSpiel": {
-    "n": 92,
-    "profit": -42.17,
-    "roi": -0.0458
+    "n": 93,
+    "profit": -52.17,
+    "roi": -0.0561
    },
    "bestaetigt": {
-    "n": 21,
-    "profit": -108.6,
-    "roi": -0.5171
+    "n": 22,
+    "profit": -118.6,
+    "roi": -0.5391
    },
    "zurueck": {
     "n": 15,
@@ -119,24 +119,24 @@
     "roi": -0.2646
    },
    "unsicher": {
-    "n": 46,
-    "profit": -20.7,
-    "roi": -0.045
+    "n": 48,
+    "profit": -13.5,
+    "roi": -0.0281
    },
    "v2": {
-    "n": 6,
-    "profit": 24.7,
-    "roi": 0.4117,
-    "hit": 0.5
+    "n": 9,
+    "profit": 21.9,
+    "roi": 0.2433,
+    "hit": 0.444
    }
   },
   "clvPos": null,
   "bets": 201,
-  "settled": 198,
-  "profit": -214.47,
-  "roi": -0.1083,
-  "hit": 0.369,
-  "expHit": 0.486,
+  "settled": 201,
+  "profit": -217.27,
+  "roi": -0.1081,
+  "hit": 0.368,
+  "expHit": 0.484,
   "clv": null,
   "clvN": 0
  },
@@ -200,5 +200,13 @@
   "Abend-Update NBA: 1 Spiele mit geänderter Empfehlung",
   "Push-Nachricht „Abend-Update: neue ✓-Wetten“: gesendet",
   "Schlussquoten: 1 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-09T07:20:18.620983+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 356 Spiele in der Saison",
+  "Spielerwerte: 2 neue Spielberichte, 478 Spieler",
+  "Trefferliste: 2 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 3",
+  "Push-Nachricht „Ergebnisse Spielerwetten“: gesendet"
  ]
 }
