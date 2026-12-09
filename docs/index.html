@@ -68,7 +68,7 @@ footer{max-width:900px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:
   <p class="muted" id="stand">Lade Daten …</p>
   <div class="kpis" id="kpis"></div>
   <div class="card" id="slipCard"><h2>Wettzettel heute</h2><div id="slip"></div>
-  <p class="hint">Alle Empfehlungen auf einen Blick: ✓ = Modell sieht Vorteil (Spiele), ⚡ = Quote besser als die faire Pinnacle-Quote (✓⚡ = beides bei derselben Wette), 🏀 = Spielerwette aus der Simulation. „Chance“: fett die eigene Einschätzung (Simulation, Modell bzw. faire Pinnacle-Quote), darunter die faire Chance der Buchmacher (ohne Marge) und die Chance, die in der angebotenen Quote steckt (1 ÷ Quote). Liegt die eigene Einschätzung über der Quoten-Chance, ist der EV positiv. <b>„mind.“</b> = Mindestquote: darunter ist der Vorteil weg. Quoten vom Mittagslauf (geplant 10:17 Uhr, GitHub startet oft bis zu 1 Stunde später). Der <a href="meine.html">Tagesschein</a> des Modells (virtuelle Kasse, 10 € je Wette, höchstens 5) wird daraus gebaut und automatisch ausgewertet. Bei 🏀 steht nach dem Lauf kurz vor Spielbeginn (ca. 0:22 Uhr), ob der Tipp noch gilt. <b>🟢 mittags sicher</b>: beide Teams haben ihren Verletzungsbericht abgegeben, der Spieler ist gesund und kein wichtiger Mitspieler oder Gegner ist fraglich – solche Tipps ändern sich bis abends selten. 🟠 = kann sich noch ändern (Grund steht dabei).</p></div>
+  <p class="hint"><b>Neustart 9.12.:</b> Im Wettzettel stehen nur noch <b>⚡-Wetten</b> – ein deutscher Buchmacher zahlt mindestens 2 % mehr als die faire Pinnacle-Quote (ohne Marge), auf genau derselben Linie. Das ist die einzige Kennzahl, die im Rücktest die Schlussquote verlässlich geschlagen hat. ✓⚡ = zusätzlich sieht auch das Modell einen Vorteil. Spielerwetten und reine Modell-Tipps sind raus: Im Rücktest mit 4.328 Spielerlinien sagte die Quote des Buchmachers den Ausgang besser voraus als die Simulation. „Chance“: fett die faire Pinnacle-Chance, darunter die Chance laut angebotener Quote. <b>„mind.“</b> = Mindestquote: darunter ist der Vorteil weg. Der <a href="meine.html">Tagesschein</a> (virtuelle Kasse, 10 € je Wette, höchstens 5) wird daraus gebaut und automatisch ausgewertet. Es wird Tage ohne Wette geben – das ist gewollt.</p></div>
   <div class="card"><h2>Alle Spiele</h2><div id="top"></div>
   <p class="hint">Erwartungswert (EV) = Chance × Quote − 1 zur besten Quote aller Buchmacher mit deutscher Lizenz (Tipico, Winamax, Betano, Betway, LeoVegas, 888sport). ✓ = strenge Auswahl: EV ≥ 3 % (Gesamtpunkte 5 %) und auch gegenüber Pinnacle nicht schlechter, höchstens eine Wette pro Spiel. Die Chance ist eine Mischung aus Modell und Markt (Markt-Anker), darum sind die Werte bewusst vorsichtig.</p></div>
 </section>
@@ -313,6 +313,8 @@ for (const g of PROPS.games) {
     safe:p.safe, risks:p.risks||[], odds:p.odds, book:p.bookName, stake:p.stake, ev:p.ev, link:LINK(g.links, p.book),
     own:p.pSim, ownLbl:"Simulation", mkt:p.pMkt, mktLbl:p.anchored?"bwin fair":p.twoSided?"Buchmacher fair":"Buchm. geschätzt"});
 }
+// Nur ⚡ (Preis über der fairen Pinnacle-Quote): Spielerwetten und reine Modell-✓ schlugen im Rücktest den Buchmacher nicht
+for (let i = slip.length-1; i >= 0; i--) if (!String(slip[i].kind).includes("⚡")) slip.splice(i,1);
 slip.sort((a,b)=>String(a.t).localeCompare(String(b.t)) || b.ev-a.ev);
 // ---------- Tagesschein des Modells (von der Pipeline gebaut) ----------
 const MAX_SCHEIN = 5;

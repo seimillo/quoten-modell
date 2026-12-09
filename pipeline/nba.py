@@ -255,8 +255,10 @@ def form(team, hist, expect):
 MIN_EV, MIN_EV_NO_SHARP, KELLY_FRAC, KELLY_CAP = 0.03, 0.05, 0.25, 0.02
 # ⚡-Wetten: Quote liegt über der fairen Pinnacle-Quote – unabhängig vom eigenen Modell.
 # Nur Anbieter, die die Wettsteuer selbst tragen (sonst frisst die Steuer den Vorteil).
-FLASH_BOOKS = ("tipico_de", "winamax_de", "op_bet365")
-FLASH_MIN = 0.015
+# ⚡ = Preis eines deutschen Buchmachers über der fairen Pinnacle-Quote (ohne Marge) – die einzige Kennzahl,
+# die im Rücktest die Schlussquote verlässlich schlug (CLV +8 %). Alle deutschen Anbieter, nur exakt Pinnacles Linie.
+FLASH_BOOKS = tuple(SOFT)
+FLASH_MIN = 0.02
 MIN_EV_TOTAL = 0.05       # Gesamtpunkte: noch nicht gegen Quoten getestet → strengere Schwelle
 
 
@@ -447,7 +449,7 @@ def model_games(events, cur, prior, pace, scores, injuries, kalshi, pm_events, c
         bets = []
         flashes = []
 
-        def add(market, pick, offers, p_model_fn, p_mkt_fn, p_pin_fn, side):
+        def add(market, pick, offers, p_model_fn, p_mkt_fn, p_pin_fn, side, exact=lambda l: True):
             """Bewertet jedes Angebot (Buch, Quote, Linie) und behält das mit dem höchsten EV."""
             best = None
             for book, q, line in offers:
@@ -464,7 +466,7 @@ def model_games(events, cur, prior, pace, scores, injuries, kalshi, pm_events, c
                             "evPin": round(pp * q - 1, 4) if pp is not None else None,
                             "pPin": round(pp, 4) if pp is not None else None}
             for book, q, line in offers:                    # ⚡: Quote gegen faire Pinnacle-Quote
-                if book not in FLASH_BOOKS:
+                if book not in FLASH_BOOKS or not exact(line):   # nur dieselbe Linie wie Pinnacle – keine Umrechnung
                     continue
                 pp = p_pin_fn(line)
                 if pp is None:
@@ -497,9 +499,11 @@ def model_games(events, cur, prior, pace, scores, injuries, kalshi, pm_events, c
                 cov_h_mkt = lambda lh: phi(z_h + (lh - lh0) / SDM)
                 pin_ok = ref_bk in SHARP
                 add("Handicap", lambda l: f"{away} {l:+g}", soft_offers(spr, away), lambda l: 1 - phi((M - l) / SDM),
-                    lambda l: 1 - cov_h_mkt(-l), (lambda l: 1 - cov_h_mkt(-l)) if pin_ok else (lambda l: None), "away")
+                    lambda l: 1 - cov_h_mkt(-l), (lambda l: 1 - cov_h_mkt(-l)) if pin_ok else (lambda l: None), "away",
+                    exact=lambda l: abs(l + lh0) < 1e-9)
                 add("Handicap", lambda l: f"{home} {l:+g}", soft_offers(spr, home), lambda l: phi((M + l) / SDM),
-                    lambda l: cov_h_mkt(l), (lambda l: cov_h_mkt(l)) if pin_ok else (lambda l: None), "home")
+                    lambda l: cov_h_mkt(l), (lambda l: cov_h_mkt(l)) if pin_ok else (lambda l: None), "home",
+                    exact=lambda l: abs(l - lh0) < 1e-9)
 
         # Gesamtpunkte
         ref_bk = next((b_ for b_ in SHARP + [bk] + SOFT if _sane(*_two(tot.get(b_) or [], "Over", "Under"))), None)
@@ -510,9 +514,10 @@ def model_games(events, cur, prior, pace, scores, injuries, kalshi, pm_events, c
                 over_mkt = lambda t: phi(z_o - (t - t0) / SDT)
                 pin_ok = ref_bk in SHARP
                 add("Gesamtpunkte", lambda l: f"Über {l:g}", soft_offers(tot, "Over"), lambda l: 1 - phi((l - TOT) / SDT),
-                    over_mkt, over_mkt if pin_ok else (lambda l: None), "over")
+                    over_mkt, over_mkt if pin_ok else (lambda l: None), "over", exact=lambda l: abs(l - t0) < 1e-9)
                 add("Gesamtpunkte", lambda l: f"Unter {l:g}", soft_offers(tot, "Under"), lambda l: phi((l - TOT) / SDT),
-                    lambda l: 1 - over_mkt(l), (lambda l: 1 - over_mkt(l)) if pin_ok else (lambda l: None), "under")
+                    lambda l: 1 - over_mkt(l), (lambda l: 1 - over_mkt(l)) if pin_ok else (lambda l: None), "under",
+                    exact=lambda l: abs(l - t0) < 1e-9)
 
         if not bets:
             continue

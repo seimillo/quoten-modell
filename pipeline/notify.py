@@ -18,6 +18,9 @@ def quiet_hours(now=None):
     return h >= 22 or h < 9
 
 
+QUIET_SINCE_RESTART = True
+
+
 def send(title, lines, tags=("basketball",), priority=3):
     if not lines or os.environ.get("NO_NOTIFY"):
         return False
@@ -49,6 +52,8 @@ def _key(g, b):
 
 def notify_value_bets(nba, title="Neue Wetten (✓ Modell, ⚡ besser als Pinnacle)"):
     """Meldet nur ✓-Wetten, die noch nicht gemeldet wurden."""
+    if QUIET_SINCE_RESTART:
+        return False                                  # Neustart 9.12.: nur noch der Tagesschein meldet sich
     sent = load_json("notified.json", {})
     lines, keys = [], []
     for g in nba:
@@ -76,6 +81,8 @@ def notify_value_bets(nba, title="Neue Wetten (✓ Modell, ⚡ besser als Pinnac
 
 def notify_changes(nba):
     """Abend-Update: Empfehlungen, die sich seit mittags geändert haben."""
+    if QUIET_SINCE_RESTART:
+        return False                                  # Neustart 9.12.: nur noch der Tagesschein meldet sich
     lines = []
     sent = load_json("notified.json", {})
     for g in nba:
@@ -91,6 +98,8 @@ def notify_changes(nba):
 
 def notify_results(settled):
     """Ergebnisse der ✓-Wetten seit dem letzten Lauf, bei 10 € Einsatz."""
+    if QUIET_SINCE_RESTART:
+        return False                                  # Neustart 9.12.: nur noch der Tagesschein meldet sich
     rows = [r for r in settled if (r.get("bet") or {}).get("value")]
     if not rows:
         return
@@ -122,6 +131,8 @@ def notify_problems(log_lines, credits=None, mode="Lauf"):
 
 def notify_props(prop_games, limit=6):
     """Neue ✓-Spielerwetten (höchstens `limit` pro Nachricht, beste zuerst)."""
+    if QUIET_SINCE_RESTART:
+        return False                                  # Neustart 9.12.: nur noch der Tagesschein meldet sich
     sent = load_json("notified.json", {})
     cands = []
     for g in prop_games:
@@ -144,6 +155,8 @@ def notify_props(prop_games, limit=6):
 
 
 def notify_props_results(rows):
+    if QUIET_SINCE_RESTART:
+        return False                                  # Neustart 9.12.: nur noch der Tagesschein meldet sich
     rows = [t for t in rows if t.get("result") in ("win", "loss", "push")]
     if not rows:
         return
@@ -168,6 +181,8 @@ def app_txt(p):
 
 def notify_props_pregame(checked, new, limit=6):
     """Kurz vor Spielbeginn: Mittags-Tipps bestätigt oder zurückziehen, dazu neue ✓."""
+    if QUIET_SINCE_RESTART:
+        return False                                  # Neustart 9.12.: nur noch der Tagesschein meldet sich
     lines = []
     sym = {"bestätigt": "✅", "schwächer": "➖", "zurückziehen": "❌"}
     for t, pre in checked:

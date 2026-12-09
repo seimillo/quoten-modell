@@ -360,7 +360,7 @@ def main():
     save_json("player_results.json", player_results(pstats, now))
     from .notify import notify_props, notify_props_results
     notify_props_results([T[k] for k in T_before if k in T and T[k].get("result")])
-    notify_props(prop_games)
+    # Spielerwetten nur noch als Info auf der Seite – keine Push-Nachricht mehr (kein nachgewiesener Vorteil)
     params = calibrate(picks, params)                 # Modell lernt aus allen ausgewerteten Spielen
     save_params(params)
 

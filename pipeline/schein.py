@@ -12,7 +12,10 @@ from .common import load_json, log, parse_time, save_json
 
 BERLIN, ET = ZoneInfo("Europe/Berlin"), ZoneInfo("America/New_York")
 START, EUR, MAX_BETS = 100.0, 10.0, 5            # höchstens 5 Wetten: nur die stärksten
-START_DAY = "2026-12-01"                 # erster Spieltag der virtuellen Kasse (US-Datum)
+START_DAY = "2026-12-09"                 # Neustart der virtuellen Kasse (US-Datum)
+# Nur ⚡-Wetten: Preis eines deutschen Buchmachers ≥ 2 % über der fairen Pinnacle-Quote. Spielerwetten und reine
+# Modell-✓ sind raus – im Rücktest sagte die Buchmacher-Quote den Ausgang besser voraus als Simulation/Modell.
+ONLY_FLASH = True
 KOMBI_MIN, KOMBI_LEGS = 4.0, 4
 FREEZE = (12, 30)                       # ab dieser Uhrzeit (deutsche Zeit) ist der Schein des Tages fest
 IDX = {"pts": 2, "reb": 3, "ast": 4, "fg3m": 5}
@@ -34,7 +37,7 @@ def candidates(nba, prop_games, now):
         base = {"type": "game", "gameId": g["id"], "game": label, "commence": g["commence"]}
         b, fl = g.get("best") or {}, g.get("flash")
         both = b.get("value") and fl and fl["pick"] == b["pick"]
-        if b.get("value"):
+        if b.get("value") and (both or not ONLY_FLASH):
             x = {**base, "kind": "✓⚡" if both else "✓", "market": b["market"], "side": b["side"], "line": b.get("line"),
                  "pick": b["pick"], "odds": b["odds"], "book": b["bookName"], "ev": b["ev"], "p": b["p"], "est": False, "safe": None}
             if both:
@@ -46,7 +49,7 @@ def candidates(nba, prop_games, now):
             out.append({**base, "kind": "⚡", "market": fl["market"], "side": fl["side"], "line": fl.get("line"),
                         "pick": fl["pick"], "odds": fl["odds"], "book": fl["bookName"], "ev": fl["evPin"], "p": fl["pPin"],
                         "est": False, "safe": None})
-    for g in prop_games or []:
+    for g in ([] if ONLY_FLASH else prop_games or []):
         if parse_time(g["commence"]) <= now:
             continue
         for p in g["props"]:
