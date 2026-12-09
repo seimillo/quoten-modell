@@ -58,8 +58,9 @@ def load_json(name, default):
 
 def save_json(name, obj):
     os.makedirs(DATA_DIR, exist_ok=True)
+    text = mask(json.dumps(obj, ensure_ascii=False, indent=1))   # Schutznetz: nie Schlüssel in die öffentlichen Daten
     with open(os.path.join(DATA_DIR, name), "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=1)
+        f.write(text)
 
 
 def now_utc():

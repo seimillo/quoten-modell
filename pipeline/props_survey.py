@@ -2,7 +2,7 @@
 from collections import Counter, defaultdict
 
 from . import oddspapi as OP
-from .common import log, save_json
+from .common import log, mask, save_json
 
 import os
 
@@ -24,7 +24,7 @@ def main():
         try:
             fx = OP._get("odds-by-tournaments", tournamentIds=OP.NBA_TOURNAMENT, bookmaker=slug, oddsFormat="decimal")
         except Exception as e:  # noqa: BLE001
-            survey[slug] = {"error": str(e)[:200]}
+            survey[slug] = {"error": mask(str(e))[:200]}
             continue
         fx = fx if isinstance(fx, list) else fx.get("data", [])
         kinds, players, games = Counter(), defaultdict(set), 0
