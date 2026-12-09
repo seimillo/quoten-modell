@@ -219,6 +219,28 @@ def props_block(nba, events, pstats, now, mode="mittags"):
     return games
 
 
+def props_probe():
+    evs, r = S.get(f"{S.ODDS_BASE}/sports/basketball_nba/events", {"apiKey": S._key()})
+    S._track_credits(r)
+    out = {"events": len(evs)}
+    if evs:
+        e = evs[0]
+        try:
+            data, r = S.get(f"{S.ODDS_BASE}/sports/basketball_nba/events/{e['id']}/odds",
+                            {"apiKey": S._key(), "markets": "player_points",
+                             "bookmakers": "pinnacle,betfair_ex_eu,draftkings,fanduel", "oddsFormat": "decimal"})
+            S._track_credits(r)
+            out["game"] = f"{e['away_team']} @ {e['home_team']}"
+            out["books"] = {b["key"]: sum(len(m["outcomes"]) for m in b.get("markets", [])) for b in data.get("bookmakers", [])}
+            pin = next((b for b in data.get("bookmakers", []) if b["key"] == "pinnacle"), None)
+            out["pinnacleExample"] = pin["markets"][0]["outcomes"][:6] if pin and pin.get("markets") else None
+        except Exception as ex:  # noqa: BLE001
+            out["error"] = str(ex)[:200]
+    out["credits"] = S.CREDITS
+    save_json("props_probe.json", out)
+    log(f"Probe Spielerwetten: {out.get('books')}")
+
+
 def player_results(pstats, now, days=12):
     """Kleine Datei mit den letzten Spielerwerten – damit „Meine Wetten“ Spielerwetten selbst auswerten kann."""
     cut = (now.date() - timedelta(days=days)).isoformat()
@@ -269,6 +291,8 @@ def main():
         old = load_json("status.json", {})
         save_json("status.json", {**old, "propsBacktestLog": LOG[-12:]})
         return
+    if mode == "props_probe":                         # Gibt es bei The Odds API Pinnacle-Spielerwetten? (1–2 Credits)
+        return props_probe()
     if mode == "props_survey_sharp":                  # Gibt es Pinnacle-Spielerwetten als fairen Maßstab?
         os.environ["SURVEY_BOOKS"], os.environ["SURVEY_OUT"] = "pinnacle,betfair-ex", "props_survey_sharp.json"
         from .props_survey import main as survey
