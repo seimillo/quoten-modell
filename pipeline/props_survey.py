@@ -4,7 +4,11 @@ from collections import Counter, defaultdict
 from . import oddspapi as OP
 from .common import log, save_json
 
-DE_BOOKS = ["bet365.de", "bwin.de", "tipico", "winamax.de", "betano.de", "betway.de", "888sport.de", "sportwetten.de", "merkurbets"]
+import os
+
+DE_BOOKS = [b for b in os.environ.get("SURVEY_BOOKS", "").split(",") if b] or \
+    ["bet365.de", "bwin.de", "tipico", "winamax.de", "betano.de", "betway.de", "888sport.de", "sportwetten.de", "merkurbets"]
+OUT = os.environ.get("SURVEY_OUT", "props_survey.json")
 
 
 def main():
@@ -45,7 +49,7 @@ def main():
         survey[slug] = {"games": games, "markets": {k: {"quotes": v, "players": len(players[k]), "example": example[k]}
                                                      for k, v in kinds.most_common()}}
         log(f"Spielerwetten {slug}: {games} Spiele, {len(kinds)} Arten")
-    save_json("props_survey.json", survey)
+    save_json(OUT, survey)
 
 
 if __name__ == "__main__":

@@ -269,6 +269,10 @@ def main():
         old = load_json("status.json", {})
         save_json("status.json", {**old, "propsBacktestLog": LOG[-12:]})
         return
+    if mode == "props_survey_sharp":                  # Gibt es Pinnacle-Spielerwetten als fairen Maßstab?
+        os.environ["SURVEY_BOOKS"], os.environ["SURVEY_OUT"] = "pinnacle,betfair-ex", "props_survey_sharp.json"
+        from .props_survey import main as survey
+        return survey()
     if mode == "props_survey":
         from .props_survey import main as survey
         survey()
