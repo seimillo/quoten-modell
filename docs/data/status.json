@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T09:59:05.044858+00:00",
+ "updated": "2026-12-09T10:11:09.697009+00:00",
  "credits": {
-  "remaining": 419.0,
+  "remaining": 416.0,
   "used_now": 3.0
  },
  "stats": {
@@ -68,7 +68,7 @@
   "Kalshi KXNBAGAME: 29 Events",
   "Polymarket nba: 100 Events",
   "ESPN-Spielplan: 4 Tage abgefragt, 356 Spiele in der Saison",
-  "ESPN-Boxscores: 2 neue Spiele, Minuten für 478 Spieler",
+  "ESPN-Boxscores: 0 neue Spiele, Minuten für 478 Spieler",
   "Spielerwerte: 0 neue Spielberichte, 478 Spieler",
   "Basketball-Reference Ratings 2027: 30 Teams",
   "Basketball-Reference Ratings 2026: 30 Teams",
@@ -76,17 +76,17 @@
   "Basketball-Reference Spieler 2027: 496 Einträge",
   "Basketball-Reference Spieler 2026: 661 Einträge",
   "ESPN Verletzungen: 96 Einträge",
-  "NBA-Verletzungsbericht 09.12. 04:45 ET: 0 Spieler, 26 Teams noch nicht gemeldet",
+  "NBA-Verletzungsbericht 09.12. 05:00 ET: 0 Spieler, 26 Teams noch nicht gemeldet",
   "Quoten basketball_nba: 6 Events, 6 mit Buchmacher-Quoten",
-  "OddsPapi: 252 Spielerwetten-Linien",
-  "OddsPapi: 5 Buchmacher-Einträge an 6 Spiele gehängt (bet365.de, bwin.de) · Handicap-Linien plausibel 5, verworfen 0 · 56 von 250 Abfragen diesen Monat",
-  "Streuung: Markt None, Modell nutzt 13.3907",
-  "NBA: 6 Spiele bewertet, 1 mit Value-Wette",
-  "Spielerwetten: 252 Linien in 1 Spielen simuliert, 0 ✓",
+  "OddsPapi: 250 Spielerwetten-Linien",
+  "OddsPapi: 5 Buchmacher-Einträge an 6 Spiele gehängt (bet365.de, bwin.de) · Handicap-Linien plausibel 5, verworfen 0 · 61 von 250 Abfragen diesen Monat",
+  "Streuung: Markt None, Modell nutzt 13.3248",
+  "NBA: 6 Spiele bewertet, 2 mit Value-Wette",
+  "Spielerwetten: 250 Linien in 1 Spielen simuliert, 0 ✓",
   "Trefferliste: 0 Prognosen ausgewertet",
-  "Tagesschein 2026-12-09: 0 Wetten (0.00 €) aus 0 Tipps · Kasse 0.00 €",
-  "Spielerwetten lernen: 1735 Spieler-Einsätze geprüft, Korrektur {'pts': 1.005, 'reb': 1.0658, 'ast': 0.9954, 'fg3m': 0.9876}",
-  "Vertrauen in die Simulation: 684 neue Linien ausgewertet · Abweichung ab 0 %: 0.62 (n=4804), Abweichung ab 5 %: 0.70 (n=2821), Abweichung ab 10 %: 0.70 (n=1571), Abweichung ab 15 %: 0.30 (n=1002)",
+  "Tagesschein 2026-12-09: 0 Wetten (0.00 €) aus 0 Tipps · Kasse 100.00 €",
+  "Spielerwetten lernen: 1735 Spieler-Einsätze geprüft, Korrektur {'pts': 1.0047, 'reb': 1.066, 'ast': 0.9912, 'fg3m': 0.9836}",
+  "Vertrauen in die Simulation: 0 neue Linien ausgewertet · Abweichung ab 0 %: 0.62 (n=4804), Abweichung ab 5 %: 0.70 (n=2821), Abweichung ab 10 %: 0.70 (n=1571), Abweichung ab 15 %: 0.30 (n=1002)",
   "Selbstkorrektur: Tipps trafen 37% (vorhergesagt 49%) → k = 0.33 (bestes 0.00, n=201)",
   "Kalibrierung: 101 NBA-Spiele ausgewertet, 12 Werte angepasst"
  ],
@@ -158,18 +158,18 @@
  ],
  "params": {
   "nba": {
-   "team_scale": 0.465,
-   "player_scale": 0.499,
-   "hca": 1.1947,
-   "rest_scale": 0.6286,
-   "inj_scale": 0.6357,
-   "sched_scale": 0.3551,
-   "travel_scale": 0.9022,
-   "form_scale": 0.2011,
-   "sd_margin": 13.3248,
-   "sd_total": 18.9957,
-   "total_bias": -1.9389,
-   "conf": 0.4816
+   "team_scale": 0.458,
+   "player_scale": 0.4985,
+   "hca": 1.1504,
+   "rest_scale": 0.6437,
+   "inj_scale": 0.6541,
+   "sched_scale": 0.3327,
+   "travel_scale": 0.9398,
+   "form_scale": 0.1934,
+   "sd_margin": 13.2619,
+   "sd_total": 18.9596,
+   "total_bias": -2.0352,
+   "conf": 0.5016
   },
   "n": {
    "nba": 101

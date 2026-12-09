@@ -1,8 +1,17 @@
 {
  "start": 100.0,
  "eur": 10.0,
- "since": null,
- "days": {},
+ "since": "2026-12-09",
+ "days": {
+  "2026-12-09": {
+   "built": "2026-12-09T10:11+00:00",
+   "kasse": 100.0,
+   "frei": 100.0,
+   "candidates": 0,
+   "bets": [],
+   "frozen": false
+  }
+ },
  "previous": [
   {
    "start": 100.0,
@@ -10,5 +19,7 @@
    "kasseEnde": 0.0,
    "tage": 9
   }
- ]
+ ],
+ "kasse": 100.0,
+ "frei": 100.0
 }
