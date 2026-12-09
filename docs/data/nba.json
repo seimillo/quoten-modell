@@ -1,5 +1,436 @@
 [
  {
+  "id": "c3b57d1696c9a70238a581ec77f73205",
+  "sportKey": "basketball_nba",
+  "sport": "NBA",
+  "commence": "2026-12-09T02:40:00Z",
+  "away": "San Antonio Spurs",
+  "home": "Memphis Grizzlies",
+  "abbrA": "SAS",
+  "abbrH": "MEM",
+  "margin": -7.9,
+  "total": 222.0,
+  "poss": 97.4,
+  "ptsA": 114.9,
+  "ptsH": 107.1,
+  "pModelHome": 0.2785,
+  "pMarketHome": 0.2198,
+  "pFinalHome": 0.2468,
+  "parts": [
+   {
+    "n": "Team-Stärke & Tempo",
+    "m": -3.0,
+    "info": "Gewicht 0.47"
+   },
+   {
+    "n": "Heutige Aufstellung (Spieler)",
+    "m": -4.9,
+    "info": "Netto SAS +8.1, MEM -2.0 pro 100 · Gewicht 0.50"
+   },
+   {
+    "n": "Verletzungen (gegen Team-Ratings)",
+    "m": -1.8,
+    "info": "SAS −1.0, MEM −3.9 Punkte · Gewicht 0.62"
+   },
+   {
+    "n": "Heimvorteil",
+    "m": 1.2
+   },
+   {
+    "n": "Ruhe & Zeitzone",
+    "m": -0.2,
+    "info": "Ruhetage SAS 3, MEM 2"
+   },
+   {
+    "n": "Form (letzte 10)",
+    "m": 0.7,
+    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
+   }
+  ],
+  "ratings": {
+   "away": {
+    "off": 4.14,
+    "def": 4.0,
+    "pace": 98.2,
+    "w": 0.55,
+    "netCur": 10.11,
+    "netPrior": 8.25
+   },
+   "home": {
+    "off": 1.31,
+    "def": 0.32,
+    "pace": 97.3,
+    "w": 0.55,
+    "netCur": 6.32,
+    "netPrior": -5.72
+   }
+  },
+  "lineup": {
+   "away": {
+    "net": 8.1,
+    "min": 272
+   },
+   "home": {
+    "net": -2.0,
+    "min": 240
+   }
+  },
+  "schedule": {
+   "away": {
+    "rest": 3,
+    "dens": 0,
+    "km": 0.0,
+    "n": 25
+   },
+   "home": {
+    "rest": 2,
+    "dens": 0,
+    "km": 0.0,
+    "n": 25
+   }
+  },
+  "kalshi": {
+   "a": 78.5,
+   "b": 21.5,
+   "vol": 1429449
+  },
+  "polymarket": null,
+  "bookKey": "tipico_de",
+  "bookName": "Tipico",
+  "whales": {
+   "trades": [],
+   "usdA": 0,
+   "usdB": 0
+  },
+  "injuries": {
+   "away": [
+    {
+     "player": "Tobias Harris",
+     "status": "Out",
+     "info": "Injury/Illness - Left Calf Strain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 1.6,
+     "bpm": 0.8,
+     "mpg": 27.7,
+     "loss": 0.0
+    },
+    {
+     "player": "Luke Kornet",
+     "status": "Out",
+     "info": "Personal Reasons",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 1.2,
+     "bpm": 1.7,
+     "mpg": 15.0,
+     "loss": 1.0
+    },
+    {
+     "player": "Jayden Quaintance",
+     "status": "Out",
+     "info": "Injury/Illness - Right Knee Surgery",
+     "src": "NBA",
+     "pOut": 1.0
+    }
+   ],
+   "home": [
+    {
+     "player": "Cameron Boozer",
+     "status": "Out",
+     "info": "Injury/Illness - Right Medial Ankle Sprain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 1.9,
+     "bpm": 1.0,
+     "mpg": 30.9,
+     "loss": 0.7
+    },
+    {
+     "player": "Cedric Coward",
+     "status": "Questionable",
+     "info": "Injury/Illness - Right Calf Soreness",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 1.9,
+     "bpm": 1.1,
+     "mpg": 28.9,
+     "loss": 0.71
+    },
+    {
+     "player": "Jerami Grant",
+     "status": "Questionable",
+     "info": "Injury/Illness - Left Calf Strain",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 0.9,
+     "bpm": -0.1,
+     "mpg": 22.3,
+     "loss": 0.14
+    },
+    {
+     "player": "GG Jackson",
+     "status": "Out",
+     "info": "Injury/Illness - Left 5th Metatarsal Fracture",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.1,
+     "bpm": -1.6,
+     "mpg": 15.0,
+     "loss": 0.06
+    },
+    {
+     "player": "Ty Jerome",
+     "status": "Out",
+     "info": "Injury/Illness - Right Hamstring Strain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 3.0,
+     "bpm": 2.9,
+     "mpg": 29.2,
+     "loss": 2.22
+    },
+    {
+     "player": "Karim Lopez",
+     "status": "Out",
+     "info": "G League - On Assignment",
+     "src": "NBA",
+     "pOut": 1.0
+    },
+    {
+     "player": "Scotty Pippen Jr.",
+     "status": "Questionable",
+     "info": "Injury/Illness - Lumbar Disc Herniation",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 0.2,
+     "bpm": -1.5,
+     "mpg": 16.0,
+     "loss": 0.03
+    },
+    {
+     "player": "Richie Saunders",
+     "status": "Out",
+     "info": "Injury/Illness - Right Knee Surgery",
+     "src": "NBA",
+     "pOut": 1.0
+    }
+   ]
+  },
+  "bets": [
+   {
+    "market": "Sieg",
+    "pick": "San Antonio Spurs",
+    "odds": 1.26,
+    "line": null,
+    "side": "away",
+    "book": "winamax_de",
+    "bookName": "Winamax",
+    "pModel": 0.7215,
+    "pMarket": 0.7802,
+    "p": 0.7532,
+    "ev": -0.051,
+    "evRaw": -0.0909,
+    "evPin": -0.023,
+    "pPin": 0.7754,
+    "mainOdds": 1.22,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Sieg",
+    "pick": "Memphis Grizzlies",
+    "odds": 4.75,
+    "line": null,
+    "side": "home",
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.2785,
+    "pMarket": 0.2198,
+    "p": 0.2468,
+    "ev": 0.1723,
+    "evRaw": 0.3228,
+    "evPin": 0.0667,
+    "pPin": 0.2246,
+    "mainOdds": 4.1,
+    "mainBook": "Tipico",
+    "nBooks": 10,
+    "why": null,
+    "value": true,
+    "stake": 0.0115
+   },
+   {
+    "market": "Handicap",
+    "pick": "San Antonio Spurs -9.5",
+    "odds": 1.91,
+    "line": -9.5,
+    "side": "away",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.4514,
+    "pMarket": 0.4973,
+    "p": 0.4762,
+    "ev": -0.0904,
+    "evRaw": -0.1378,
+    "evPin": -0.0501,
+    "pPin": 0.4973,
+    "mainOdds": 1.8,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "Memphis Grizzlies +9.5",
+    "odds": 1.95,
+    "line": 9.5,
+    "side": "home",
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.5486,
+    "pMarket": 0.5027,
+    "p": 0.5238,
+    "ev": 0.0214,
+    "evRaw": 0.0697,
+    "evPin": -0.0198,
+    "pPin": 0.5027,
+    "mainOdds": 1.9,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Über 216.5",
+    "odds": 1.9,
+    "line": 216.5,
+    "side": "over",
+    "book": "betano_uk",
+    "bookName": "Betano",
+    "pModel": 0.6136,
+    "pMarket": 0.5132,
+    "p": 0.5594,
+    "ev": 0.0629,
+    "evRaw": 0.1659,
+    "evPin": -0.025,
+    "pPin": 0.5132,
+    "mainOdds": 1.83,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "Pinnacle sieht es anders",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Unter 217.5",
+    "odds": 1.88,
+    "line": 217.5,
+    "side": "under",
+    "book": "op_betano",
+    "bookName": "Betano",
+    "pModel": 0.4066,
+    "pMarket": 0.5078,
+    "p": 0.4612,
+    "ev": -0.1329,
+    "evRaw": -0.2355,
+    "evPin": -0.0454,
+    "pPin": 0.5078,
+    "mainOdds": 1.87,
+    "mainBook": "Tipico",
+    "nBooks": 6,
+    "why": "EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   }
+  ],
+  "best": {
+   "market": "Sieg",
+   "pick": "Memphis Grizzlies",
+   "odds": 4.75,
+   "line": null,
+   "side": "home",
+   "book": "op_betano",
+   "bookName": "Betano",
+   "pModel": 0.2785,
+   "pMarket": 0.2198,
+   "p": 0.2468,
+   "ev": 0.1723,
+   "evRaw": 0.3228,
+   "evPin": 0.0667,
+   "pPin": 0.2246,
+   "mainOdds": 4.1,
+   "mainBook": "Tipico",
+   "nBooks": 10,
+   "why": null,
+   "value": true,
+   "stake": 0.0115
+  },
+  "hasValue": true,
+  "flash": null,
+  "sideA": "Memphis Grizzlies",
+  "pickLabel": "San Antonio Spurs @ Memphis Grizzlies",
+  "conf": 0.4602,
+  "feat": {
+   "team": -6.344,
+   "player": -9.757,
+   "alt": 0.0,
+   "rest": -0.3,
+   "inj": -2.868,
+   "sched": 0,
+   "travel": 0.0,
+   "form": 3.428,
+   "TOTraw": 223.83,
+   "pModelRaw": 0.2785,
+   "pMarket": 0.2198
+  },
+  "links": {
+   "op_bet365": "https://www.bet365.de/",
+   "op_bwin": "https://sports.bwin.de/en/sports/events/6:52184",
+   "op_betano": "https://ro.betano.com/cote/e-e/96791646",
+   "op_888sport": "https://www.888sport.de/basketball/united-states/nba/san-antonio-spurs-memphis-grizzlies-e-8709399/"
+  },
+  "injuryReport": "2026-12-08 19:15 ET",
+  "reportMissing": {
+   "home": false,
+   "away": false
+  },
+  "sdUsed": 13.3907,
+  "sdMarket": null,
+  "middayBest": {
+   "market": "Sieg",
+   "pick": "Memphis Grizzlies",
+   "odds": 4.0,
+   "line": null,
+   "side": "home",
+   "book": "sport888",
+   "bookName": "888sport",
+   "pModel": 0.2937,
+   "pMarket": 0.2416,
+   "p": 0.2644,
+   "ev": 0.0575,
+   "evRaw": 0.1747,
+   "evPin": -0.0472,
+   "pPin": 0.2382,
+   "mainOdds": 3.8,
+   "mainBook": "Tipico",
+   "nBooks": 8,
+   "why": "Pinnacle sieht es anders",
+   "value": false,
+   "stake": 0.0
+  },
+  "eveningUpdate": "2026-12-09T00:19:32.898741+00:00",
+  "updateKind": "vor Spielbeginn",
+  "changed": true
+ },
+ {
   "id": "d227a4aed470de9d15141e0e5fd3191e",
   "sportKey": "basketball_nba",
   "sport": "NBA",
@@ -372,431 +803,5 @@
   "eveningUpdate": "2026-12-08T23:36:03.713619+00:00",
   "updateKind": "abends",
   "changed": false
- },
- {
-  "id": "c3b57d1696c9a70238a581ec77f73205",
-  "sportKey": "basketball_nba",
-  "sport": "NBA",
-  "commence": "2026-12-09T02:40:00Z",
-  "away": "San Antonio Spurs",
-  "home": "Memphis Grizzlies",
-  "abbrA": "SAS",
-  "abbrH": "MEM",
-  "margin": -7.9,
-  "total": 222.0,
-  "poss": 97.4,
-  "ptsA": 114.9,
-  "ptsH": 107.1,
-  "pModelHome": 0.2785,
-  "pMarketHome": 0.2167,
-  "pFinalHome": 0.2451,
-  "parts": [
-   {
-    "n": "Team-Stärke & Tempo",
-    "m": -3.0,
-    "info": "Gewicht 0.47"
-   },
-   {
-    "n": "Heutige Aufstellung (Spieler)",
-    "m": -4.9,
-    "info": "Netto SAS +8.1, MEM -2.0 pro 100 · Gewicht 0.50"
-   },
-   {
-    "n": "Verletzungen (gegen Team-Ratings)",
-    "m": -1.8,
-    "info": "SAS −1.0, MEM −3.9 Punkte · Gewicht 0.62"
-   },
-   {
-    "n": "Heimvorteil",
-    "m": 1.2
-   },
-   {
-    "n": "Ruhe & Zeitzone",
-    "m": -0.2,
-    "info": "Ruhetage SAS 3, MEM 2"
-   },
-   {
-    "n": "Form (letzte 10)",
-    "m": 0.7,
-    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
-   }
-  ],
-  "ratings": {
-   "away": {
-    "off": 4.14,
-    "def": 4.0,
-    "pace": 98.2,
-    "w": 0.55,
-    "netCur": 10.11,
-    "netPrior": 8.25
-   },
-   "home": {
-    "off": 1.31,
-    "def": 0.32,
-    "pace": 97.3,
-    "w": 0.55,
-    "netCur": 6.32,
-    "netPrior": -5.72
-   }
-  },
-  "lineup": {
-   "away": {
-    "net": 8.1,
-    "min": 272
-   },
-   "home": {
-    "net": -2.0,
-    "min": 240
-   }
-  },
-  "schedule": {
-   "away": {
-    "rest": 3,
-    "dens": 0,
-    "km": 0.0,
-    "n": 25
-   },
-   "home": {
-    "rest": 2,
-    "dens": 0,
-    "km": 0.0,
-    "n": 25
-   }
-  },
-  "kalshi": {
-   "a": 78.5,
-   "b": 21.5,
-   "vol": 1313199
-  },
-  "polymarket": null,
-  "bookKey": "tipico_de",
-  "bookName": "Tipico",
-  "whales": {
-   "trades": [],
-   "usdA": 0,
-   "usdB": 0
-  },
-  "injuries": {
-   "away": [
-    {
-     "player": "Tobias Harris",
-     "status": "Out",
-     "info": "Injury/Illness - Left Calf Strain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 1.6,
-     "bpm": 0.8,
-     "mpg": 27.7,
-     "loss": 0.0
-    },
-    {
-     "player": "Luke Kornet",
-     "status": "Out",
-     "info": "Personal Reasons",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 1.2,
-     "bpm": 1.7,
-     "mpg": 15.0,
-     "loss": 1.0
-    },
-    {
-     "player": "Jayden Quaintance",
-     "status": "Out",
-     "info": "Injury/Illness - Right Knee Surgery",
-     "src": "NBA",
-     "pOut": 1.0
-    }
-   ],
-   "home": [
-    {
-     "player": "Cameron Boozer",
-     "status": "Out",
-     "info": "Injury/Illness - Right Medial Ankle Sprain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 1.9,
-     "bpm": 1.0,
-     "mpg": 30.9,
-     "loss": 0.7
-    },
-    {
-     "player": "Cedric Coward",
-     "status": "Questionable",
-     "info": "Injury/Illness - Right Calf Soreness",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 1.9,
-     "bpm": 1.1,
-     "mpg": 28.9,
-     "loss": 0.71
-    },
-    {
-     "player": "Jerami Grant",
-     "status": "Questionable",
-     "info": "Injury/Illness - Left Calf Strain",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 0.9,
-     "bpm": -0.1,
-     "mpg": 22.3,
-     "loss": 0.14
-    },
-    {
-     "player": "GG Jackson",
-     "status": "Out",
-     "info": "Injury/Illness - Left 5th Metatarsal Fracture",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 0.1,
-     "bpm": -1.6,
-     "mpg": 15.0,
-     "loss": 0.06
-    },
-    {
-     "player": "Ty Jerome",
-     "status": "Out",
-     "info": "Injury/Illness - Right Hamstring Strain",
-     "src": "NBA",
-     "pOut": 1.0,
-     "value": 3.0,
-     "bpm": 2.9,
-     "mpg": 29.2,
-     "loss": 2.22
-    },
-    {
-     "player": "Karim Lopez",
-     "status": "Out",
-     "info": "G League - On Assignment",
-     "src": "NBA",
-     "pOut": 1.0
-    },
-    {
-     "player": "Scotty Pippen Jr.",
-     "status": "Questionable",
-     "info": "Injury/Illness - Lumbar Disc Herniation",
-     "src": "NBA",
-     "pOut": 0.45,
-     "value": 0.2,
-     "bpm": -1.5,
-     "mpg": 16.0,
-     "loss": 0.03
-    },
-    {
-     "player": "Richie Saunders",
-     "status": "Out",
-     "info": "Injury/Illness - Right Knee Surgery",
-     "src": "NBA",
-     "pOut": 1.0
-    }
-   ]
-  },
-  "bets": [
-   {
-    "market": "Sieg",
-    "pick": "San Antonio Spurs",
-    "odds": 1.26,
-    "line": null,
-    "side": "away",
-    "book": "winamax_de",
-    "bookName": "Winamax",
-    "pModel": 0.7215,
-    "pMarket": 0.7833,
-    "p": 0.7549,
-    "ev": -0.0488,
-    "evRaw": -0.0909,
-    "evPin": -0.0151,
-    "pPin": 0.7817,
-    "mainOdds": 1.22,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Sieg",
-    "pick": "Memphis Grizzlies",
-    "odds": 4.25,
-    "line": null,
-    "side": "home",
-    "book": "betway",
-    "bookName": "Betway",
-    "pModel": 0.2785,
-    "pMarket": 0.2167,
-    "p": 0.2451,
-    "ev": 0.0417,
-    "evRaw": 0.1835,
-    "evPin": -0.0721,
-    "pPin": 0.2183,
-    "mainOdds": 4.1,
-    "mainBook": "Tipico",
-    "nBooks": 6,
-    "why": "Pinnacle sieht es anders",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "San Antonio Spurs -9.5",
-    "odds": 1.91,
-    "line": -9.5,
-    "side": "away",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.4514,
-    "pMarket": 0.5107,
-    "p": 0.4834,
-    "ev": -0.0767,
-    "evRaw": -0.1378,
-    "evPin": -0.0247,
-    "pPin": 0.5107,
-    "mainOdds": 1.77,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Handicap",
-    "pick": "Memphis Grizzlies +9.5",
-    "odds": 1.93,
-    "line": 9.5,
-    "side": "home",
-    "book": "tipico_de",
-    "bookName": "Tipico",
-    "pModel": 0.5486,
-    "pMarket": 0.4893,
-    "p": 0.5166,
-    "ev": -0.0029,
-    "evRaw": 0.0588,
-    "evPin": -0.0556,
-    "pPin": 0.4893,
-    "mainOdds": 1.93,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 3 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Über 217.5",
-    "odds": 1.95,
-    "line": 217.5,
-    "side": "over",
-    "book": "betano_uk",
-    "bookName": "Betano",
-    "pModel": 0.5934,
-    "pMarket": 0.4895,
-    "p": 0.5373,
-    "ev": 0.0478,
-    "evRaw": 0.1571,
-    "evPin": -0.0454,
-    "pPin": 0.4895,
-    "mainOdds": 1.83,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   },
-   {
-    "market": "Gesamtpunkte",
-    "pick": "Unter 217.5",
-    "odds": 1.91,
-    "line": 217.5,
-    "side": "under",
-    "book": "sport888",
-    "bookName": "888sport",
-    "pModel": 0.4066,
-    "pMarket": 0.5105,
-    "p": 0.4627,
-    "ev": -0.1163,
-    "evRaw": -0.2233,
-    "evPin": -0.025,
-    "pPin": 0.5105,
-    "mainOdds": 1.87,
-    "mainBook": "Tipico",
-    "nBooks": 3,
-    "why": "EV unter 5 %",
-    "value": false,
-    "stake": 0.0
-   }
-  ],
-  "best": {
-   "market": "Gesamtpunkte",
-   "pick": "Über 217.5",
-   "odds": 1.95,
-   "line": 217.5,
-   "side": "over",
-   "book": "betano_uk",
-   "bookName": "Betano",
-   "pModel": 0.5934,
-   "pMarket": 0.4895,
-   "p": 0.5373,
-   "ev": 0.0478,
-   "evRaw": 0.1571,
-   "evPin": -0.0454,
-   "pPin": 0.4895,
-   "mainOdds": 1.83,
-   "mainBook": "Tipico",
-   "nBooks": 3,
-   "why": "EV unter 5 %",
-   "value": false,
-   "stake": 0.0
-  },
-  "hasValue": false,
-  "flash": null,
-  "sideA": "Memphis Grizzlies",
-  "pickLabel": "San Antonio Spurs @ Memphis Grizzlies",
-  "conf": 0.4602,
-  "feat": {
-   "team": -6.344,
-   "player": -9.757,
-   "alt": 0.0,
-   "rest": -0.3,
-   "inj": -2.868,
-   "sched": 0,
-   "travel": 0.0,
-   "form": 3.428,
-   "TOTraw": 223.83,
-   "pModelRaw": 0.2785,
-   "pMarket": 0.2167
-  },
-  "links": {},
-  "injuryReport": "2026-12-08 18:30 ET",
-  "reportMissing": {
-   "home": false,
-   "away": false
-  },
-  "sdUsed": 13.3907,
-  "sdMarket": null,
-  "middayBest": {
-   "market": "Sieg",
-   "pick": "Memphis Grizzlies",
-   "odds": 4.0,
-   "line": null,
-   "side": "home",
-   "book": "sport888",
-   "bookName": "888sport",
-   "pModel": 0.2937,
-   "pMarket": 0.2416,
-   "p": 0.2644,
-   "ev": 0.0575,
-   "evRaw": 0.1747,
-   "evPin": -0.0472,
-   "pPin": 0.2382,
-   "mainOdds": 3.8,
-   "mainBook": "Tipico",
-   "nBooks": 8,
-   "why": "Pinnacle sieht es anders",
-   "value": false,
-   "stake": 0.0
-  },
-  "eveningUpdate": "2026-12-08T23:36:03.713619+00:00",
-  "updateKind": "abends",
-  "changed": true
  }
 ]

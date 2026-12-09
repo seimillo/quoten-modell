@@ -7370,7 +7370,15 @@
   "game": "SAS @ MEM",
   "commence": "2026-12-09T02:40:00Z",
   "result": null,
-  "value": null
+  "value": null,
+  "pre": {
+   "status": "Linie jetzt 19.5",
+   "line": 19.5,
+   "odds": 18.0,
+   "ev": 0.2095,
+   "pSim": 0.1213,
+   "at": "2026-12-09T00:19+00:00"
+  }
  },
  "c3b57d1696c9a70238a581ec77f73205|keldon johnson|pts|9.5|over": {
   "src": "mittags",
@@ -7391,6 +7399,45 @@
   "mean": 9.1,
   "pRaw": 0.3639,
   "pMkt": 0.2867,
+  "two": false,
+  "v": 2,
+  "safe": false,
+  "risks": [
+   "Gegner Cedric Coward fraglich"
+  ],
+  "alt": [],
+  "game": "SAS @ MEM",
+  "commence": "2026-12-09T02:40:00Z",
+  "result": null,
+  "value": null,
+  "pre": {
+   "status": "bestätigt",
+   "odds": 3.2,
+   "ev": 0.0856,
+   "pSim": 0.4359,
+   "pOut": 0.0,
+   "at": "2026-12-09T00:19+00:00"
+  }
+ },
+ "c3b57d1696c9a70238a581ec77f73205|julian champagnie|pts|9.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Julian Champagnie",
+  "key": "julian champagnie",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 9.5,
+  "side": "over",
+  "odds": 2.5,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5372,
+  "p": 0.4307,
+  "ev": 0.0766,
+  "stake": 0.01,
+  "mean": 10.8,
+  "pRaw": 0.4912,
+  "pMkt": 0.3875,
   "two": false,
   "v": 2,
   "safe": false,
