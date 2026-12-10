@@ -1,17 +1,17 @@
 {
  "nba": {
-  "team_scale": 0.458,
-  "player_scale": 0.4985,
-  "hca": 1.1504,
-  "rest_scale": 0.6437,
-  "inj_scale": 0.6541,
-  "sched_scale": 0.3327,
-  "travel_scale": 0.9398,
-  "form_scale": 0.1934,
-  "sd_margin": 13.2619,
-  "sd_total": 18.9596,
-  "total_bias": -2.0352,
-  "conf": 0.5016
+  "team_scale": 0.4513,
+  "player_scale": 0.4982,
+  "hca": 1.1079,
+  "rest_scale": 0.6584,
+  "inj_scale": 0.6715,
+  "sched_scale": 0.3118,
+  "travel_scale": 0.9751,
+  "form_scale": 0.186,
+  "sd_margin": 13.2019,
+  "sd_total": 18.9257,
+  "total_bias": -2.1254,
+  "conf": 0.5204
  },
  "history": [
   {
@@ -1453,6 +1453,95 @@
      "key": "conf",
      "old": 0.4816,
      "new": 0.5016,
+     "target": 0.8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "changes": [
+    {
+     "sport": "NBA",
+     "key": "team_scale",
+     "old": 0.458,
+     "new": 0.4513,
+     "target": 0.351
+    },
+    {
+     "sport": "NBA",
+     "key": "hca",
+     "old": 1.1504,
+     "new": 1.1079,
+     "target": 0.475
+    },
+    {
+     "sport": "NBA",
+     "key": "rest_scale",
+     "old": 0.6437,
+     "new": 0.6584,
+     "target": 0.877
+    },
+    {
+     "sport": "NBA",
+     "key": "inj_scale",
+     "old": 0.6541,
+     "new": 0.6715,
+     "target": 0.931
+    },
+    {
+     "sport": "NBA",
+     "key": "player_scale",
+     "old": 0.4985,
+     "new": 0.4982,
+     "target": 0.494
+    },
+    {
+     "sport": "NBA",
+     "key": "sched_scale",
+     "old": 0.3327,
+     "new": 0.3118,
+     "target": -0.148
+    },
+    {
+     "sport": "NBA",
+     "key": "travel_scale",
+     "old": 0.9398,
+     "new": 0.9751,
+     "target": 2.517
+    },
+    {
+     "sport": "NBA",
+     "key": "form_scale",
+     "old": 0.1934,
+     "new": 0.186,
+     "target": 0.076
+    },
+    {
+     "sport": "NBA",
+     "key": "sd_margin",
+     "old": 13.2619,
+     "new": 13.2019,
+     "target": 12.309
+    },
+    {
+     "sport": "NBA",
+     "key": "sd_total",
+     "old": 18.9596,
+     "new": 18.9257,
+     "target": 18.422
+    },
+    {
+     "sport": "NBA",
+     "key": "total_bias",
+     "old": -2.0352,
+     "new": -2.1254,
+     "target": -3.468
+    },
+    {
+     "sport": "NBA",
+     "key": "conf",
+     "old": 0.5016,
+     "new": 0.5204,
      "target": 0.8
     }
    ]
