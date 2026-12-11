@@ -5374,45 +5374,39 @@
   "away": "San Antonio Spurs",
   "a": null,
   "b": null,
-  "pModelA": 0.4443,
-  "pMarketA": 0.4145,
-  "pModelRaw": 0.4738,
+  "pModelA": 0.5382,
+  "pMarketA": 0.4554,
+  "pModelRaw": 0.6145,
   "feat": {
    "team": -1.975,
-   "player": -3.17,
+   "player": 0.388,
    "alt": 0.0,
    "rest": 0.0,
-   "inj": 1.002,
+   "inj": 5.389,
    "sched": 0,
    "travel": 0.0,
-   "form": -0.992,
+   "form": -1.005,
    "TOTraw": 215.88,
-   "pModelRaw": 0.4738,
-   "pMarket": 0.4145
+   "pModelRaw": 0.6145,
+   "pMarket": 0.4554
   },
   "bet": {
-   "market": "Handicap",
-   "pick": "Boston Celtics +2.5",
-   "odds": 1.91,
-   "ev": -0.0037,
-   "line": 2.5,
+   "market": "Sieg",
+   "pick": "Boston Celtics",
+   "odds": 2.18,
+   "ev": 0.1733,
+   "line": null,
    "side": "home",
-   "book": "sport888",
-   "bookName": "888sport",
+   "book": "leovegas_se",
+   "bookName": "LeoVegas",
    "value": false,
    "stake": 0.0,
-   "evPin": null
+   "evPin": -0.0014
   },
   "result": null,
   "betResult": null,
   "score": null,
-  "flashResult": null,
-  "close": {
-   "pFair": 0.5058,
-   "fairOdds": 1.977,
-   "clv": -0.0338,
-   "ts": "2026-12-11T00:28+00:00"
-  }
+  "flashResult": null
  },
  "34ff61dda661c447d568b9cfa765c26d": {
   "id": "34ff61dda661c447d568b9cfa765c26d",
