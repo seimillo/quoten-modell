@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 115,
-  "settled": 101,
-  "brierModel": 0.23574098029702972,
-  "brierMarket": 0.2373745592079208,
-  "brierRaw": 0.2294733295049505,
+  "settled": 114,
+  "brierModel": 0.24389083140350876,
+  "brierMarket": 0.24503121175438594,
+  "brierRaw": 0.23888939649122806,
   "clvN": 95,
   "clvAvg": -0.0242,
   "clvPos": 0.274,
@@ -17,46 +17,46 @@
    {
     "from": 0.0,
     "to": 0.3,
-    "n": 15,
-    "pred": 0.235,
-    "real": 0.4
+    "n": 17,
+    "pred": 0.233,
+    "real": 0.412
    },
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 18,
-    "pred": 0.396,
-    "real": 0.333
+    "n": 22,
+    "pred": 0.394,
+    "real": 0.364
    },
    {
     "from": 0.45,
     "to": 0.55,
-    "n": 16,
-    "pred": 0.507,
-    "real": 0.375
+    "n": 20,
+    "pred": 0.505,
+    "real": 0.45
    },
    {
     "from": 0.55,
     "to": 0.7,
-    "n": 29,
+    "n": 30,
     "pred": 0.628,
-    "real": 0.517
+    "real": 0.5
    },
    {
     "from": 0.7,
     "to": 1.0,
-    "n": 23,
-    "pred": 0.788,
-    "real": 0.783
+    "n": 25,
+    "pred": 0.782,
+    "real": 0.72
    }
   ],
   "clvValueN": 4,
   "clvValueAvg": -0.0054,
-  "valueBets": 3,
-  "profit": -30,
+  "valueBets": 5,
+  "profit": -50,
   "roi": -1.0,
-  "kellyBets": 3,
-  "kellyGrowth": -0.0469,
+  "kellyBets": 5,
+  "kellyGrowth": -0.0851,
   "flashBets": 6,
   "flashSettled": 6,
   "flashProfit": 1.8,
@@ -93,14 +93,14 @@
  "propStats": {
   "by": {
    "mittags": {
-    "n": 108,
-    "profit": -165.1,
-    "roi": -0.1529
+    "n": 112,
+    "profit": -122.6,
+    "roi": -0.1095
    },
    "vorSpiel": {
-    "n": 93,
-    "profit": -52.17,
-    "roi": -0.0561
+    "n": 99,
+    "profit": -72.77,
+    "roi": -0.0735
    },
    "bestaetigt": {
     "n": 22,
@@ -113,29 +113,29 @@
     "roi": 0.4527
    },
    "sicher": {
-    "n": 50,
-    "profit": -132.3,
-    "roi": -0.2646
+    "n": 51,
+    "profit": -119.8,
+    "roi": -0.2349
    },
    "unsicher": {
-    "n": 48,
-    "profit": -13.5,
-    "roi": -0.0281
+    "n": 51,
+    "profit": 16.5,
+    "roi": 0.0324
    },
    "v2": {
-    "n": 9,
-    "profit": 21.9,
-    "roi": 0.2433,
-    "hit": 0.444
+    "n": 19,
+    "profit": 43.8,
+    "roi": 0.2305,
+    "hit": 0.474
    }
   },
   "clvPos": null,
   "bets": 211,
-  "settled": 201,
-  "profit": -217.27,
-  "roi": -0.1081,
-  "hit": 0.368,
-  "expHit": 0.484,
+  "settled": 211,
+  "profit": -195.37,
+  "roi": -0.0926,
+  "hit": 0.374,
+  "expHit": 0.482,
   "clv": null,
   "clvN": 0
  },
@@ -197,5 +197,12 @@
   "Spielerwetten Schlussquoten: 0",
   "Abend-Update NBA: 9 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 10 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-11T07:17:25.797463+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 369 Spiele in der Saison",
+  "Spielerwerte: 13 neue Spielberichte, 479 Spieler",
+  "Trefferliste: 13 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 10"
  ]
 }
