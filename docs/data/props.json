@@ -1,5 +1,4458 @@
 {
- "updated": "2026-12-11T09:56:03.099791+00:00",
- "mode": "mittags",
- "games": []
+ "updated": "2026-12-12T00:20:23.214995+00:00",
+ "mode": "vor Spielbeginn",
+ "games": [
+  {
+   "id": "ce52f05acc97569d227181b0b9bc145d",
+   "commence": "2026-12-13T00:40:00Z",
+   "label": "ORL @ PHI",
+   "simSummary": {
+    "PHI|lebron james": {
+     "pts": [
+      17.64,
+      12.0,
+      22.0
+     ],
+     "reb": [
+      6.64,
+      4.0,
+      9.0
+     ],
+     "ast": [
+      5.86,
+      4.0,
+      8.0
+     ],
+     "fg3m": [
+      1.32,
+      0.0,
+      2.0
+     ]
+    },
+    "PHI|joel embiid": {
+     "pts": [
+      20.33,
+      15.0,
+      25.0
+     ],
+     "reb": [
+      8.53,
+      6.0,
+      11.0
+     ],
+     "ast": [
+      3.95,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      0.72,
+      0.0,
+      1.0
+     ]
+    },
+    "PHI|tyrese maxey": {
+     "pts": [
+      22.88,
+      17.0,
+      28.0
+     ],
+     "reb": [
+      3.57,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      5.08,
+      3.0,
+      7.0
+     ],
+     "fg3m": [
+      2.01,
+      1.0,
+      3.0
+     ]
+    },
+    "PHI|vj edgecombe": {
+     "pts": [
+      13.9,
+      9.0,
+      18.0
+     ],
+     "reb": [
+      6.04,
+      4.0,
+      8.0
+     ],
+     "ast": [
+      4.17,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      1.59,
+      0.0,
+      2.0
+     ]
+    },
+    "PHI|jabari walker": {
+     "pts": [
+      6.4,
+      3.0,
+      9.0
+     ],
+     "reb": [
+      4.82,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      0.83,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.57,
+      0.0,
+      1.0
+     ]
+    },
+    "PHI|justin edwards": {
+     "pts": [
+      2.41,
+      1.0,
+      4.0
+     ],
+     "reb": [
+      0.76,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.38,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.41,
+      0.0,
+      1.0
+     ]
+    },
+    "PHI|adem bona": {
+     "pts": [
+      2.67,
+      1.0,
+      4.0
+     ],
+     "reb": [
+      3.15,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.43,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.01,
+      0.0,
+      0.0
+     ]
+    },
+    "PHI|kentavious caldwell pope": {
+     "pts": [
+      7.4,
+      4.0,
+      10.0
+     ],
+     "reb": [
+      2.89,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      1.99,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      1.28,
+      0.0,
+      2.0
+     ]
+    },
+    "PHI|anfernee simons": {
+     "pts": [
+      10.79,
+      7.0,
+      14.0
+     ],
+     "reb": [
+      1.97,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      1.48,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      2.01,
+      1.0,
+      3.0
+     ]
+    },
+    "PHI|labaron philon": {
+     "pts": [
+      3.45,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      1.09,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.81,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.34,
+      0.0,
+      0.0
+     ]
+    },
+    "PHI|rayan rupert": {
+     "pts": [
+      0.88,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.58,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.19,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.11,
+      0.0,
+      0.0
+     ]
+    },
+    "PHI|tacko fall": {
+     "pts": [
+      1.61,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      1.12,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.25,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.1,
+      0.0,
+      0.0
+     ]
+    },
+    "PHI|caleb love": {
+     "pts": [
+      0.99,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.26,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.25,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.18,
+      0.0,
+      0.0
+     ]
+    },
+    "PHI|dominick barlow": {
+     "pts": [
+      4.79,
+      2.0,
+      7.0
+     ],
+     "reb": [
+      2.94,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.53,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.13,
+      0.0,
+      0.0
+     ]
+    },
+    "ORL|jamal cain": {
+     "pts": [
+      1.91,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      0.91,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.22,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.25,
+      0.0,
+      0.0
+     ]
+    },
+    "ORL|franz wagner": {
+     "pts": [
+      22.64,
+      17.0,
+      28.0
+     ],
+     "reb": [
+      6.72,
+      4.0,
+      9.0
+     ],
+     "ast": [
+      6.31,
+      4.0,
+      8.0
+     ],
+     "fg3m": [
+      1.11,
+      0.0,
+      2.0
+     ]
+    },
+    "ORL|wendell carter": {
+     "pts": [
+      11.64,
+      7.0,
+      15.0
+     ],
+     "reb": [
+      8.35,
+      6.0,
+      11.0
+     ],
+     "ast": [
+      1.59,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.81,
+      0.0,
+      1.0
+     ]
+    },
+    "ORL|desmond bane": {
+     "pts": [
+      17.52,
+      12.0,
+      22.0
+     ],
+     "reb": [
+      3.79,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      3.05,
+      1.0,
+      4.0
+     ],
+     "fg3m": [
+      3.0,
+      1.0,
+      4.0
+     ]
+    },
+    "ORL|jase richardson": {
+     "pts": [
+      1.04,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.33,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.34,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.13,
+      0.0,
+      0.0
+     ]
+    },
+    "ORL|tristan da silva": {
+     "pts": [
+      12.37,
+      8.0,
+      16.0
+     ],
+     "reb": [
+      3.89,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      1.48,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      2.47,
+      1.0,
+      4.0
+     ]
+    },
+    "ORL|nikola vucevic": {
+     "pts": [
+      3.97,
+      2.0,
+      6.0
+     ],
+     "reb": [
+      3.02,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.8,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.49,
+      0.0,
+      1.0
+     ]
+    },
+    "ORL|jevon carter": {
+     "pts": [
+      4.08,
+      2.0,
+      6.0
+     ],
+     "reb": [
+      1.09,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      1.15,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.96,
+      0.0,
+      1.0
+     ]
+    },
+    "ORL|alex morales": {
+     "pts": [
+      0.57,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.44,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.17,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.06,
+      0.0,
+      0.0
+     ]
+    },
+    "ORL|anthony black": {
+     "pts": [
+      13.02,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      4.77,
+      3.0,
+      6.0
+     ],
+     "ast": [
+      4.44,
+      3.0,
+      6.0
+     ],
+     "fg3m": [
+      1.38,
+      0.0,
+      2.0
+     ]
+    },
+    "ORL|goga bitadze": {
+     "pts": [
+      6.63,
+      3.0,
+      9.0
+     ],
+     "reb": [
+      6.57,
+      4.0,
+      9.0
+     ],
+     "ast": [
+      1.29,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.02,
+      0.0,
+      0.0
+     ]
+    },
+    "ORL|jalen suggs": {
+     "pts": [
+      9.65,
+      6.0,
+      13.0
+     ],
+     "reb": [
+      4.62,
+      3.0,
+      6.0
+     ],
+     "ast": [
+      4.36,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      1.4,
+      0.0,
+      2.0
+     ]
+    },
+    "ORL|kevin porter": {
+     "pts": [
+      2.23,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      0.8,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.87,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.17,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "home": "Philadelphia 76ers",
+   "away": "Orlando Magic",
+   "nProps": 32,
+   "props": [
+    {
+     "player": "Franz Wagner",
+     "key": "franz wagner",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 24.5,
+     "side": "under",
+     "odds": 1.9,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 22.6,
+     "median": 22.0,
+     "expMin": 35.2,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.6227,
+     "pMkt": 0.4763,
+     "p": 0.5432,
+     "ev": 0.0321,
+     "w": 0.7,
+     "pRaw": 0.5788,
+     "k": 0.322,
+     "evRaw": 0.1831,
+     "value": false
+    },
+    {
+     "player": "Anthony Black",
+     "key": "anthony black",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "over",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.0,
+     "median": 12.0,
+     "expMin": 30.4,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.6269,
+     "pMkt": 0.4947,
+     "p": 0.559,
+     "ev": 0.0246,
+     "w": 0.7,
+     "pRaw": 0.5872,
+     "k": 0.322,
+     "evRaw": 0.1491,
+     "value": false
+    },
+    {
+     "player": "Joel Embiid",
+     "key": "joel embiid",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 20.3,
+     "median": 20.0,
+     "expMin": 32.4,
+     "pOut": 0.1,
+     "gp": 13,
+     "pSim": 0.6487,
+     "pMkt": 0.5164,
+     "p": 0.5835,
+     "ev": 0.0212,
+     "w": 0.7,
+     "pRaw": 0.609,
+     "k": 0.322,
+     "evRaw": 0.1353,
+     "value": false
+    },
+    {
+     "player": "Goga Bitadze",
+     "key": "goga bitadze",
+     "team": "ORL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "under",
+     "odds": 1.667,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.6,
+     "median": 6.0,
+     "expMin": 20.7,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.6529,
+     "pMkt": 0.5526,
+     "p": 0.6073,
+     "ev": 0.0123,
+     "w": 0.7,
+     "pRaw": 0.6228,
+     "k": 0.322,
+     "evRaw": 0.0884,
+     "value": false
+    },
+    {
+     "player": "Desmond Bane",
+     "key": "desmond bane",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 18.5,
+     "side": "under",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 17.5,
+     "median": 17.0,
+     "expMin": 33.4,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.5942,
+     "pMkt": 0.4947,
+     "p": 0.5516,
+     "ev": 0.0111,
+     "w": 0.7,
+     "pRaw": 0.5644,
+     "k": 0.322,
+     "evRaw": 0.0892,
+     "value": false
+    },
+    {
+     "player": "LeBron James",
+     "key": "lebron james",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 18.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 17.6,
+     "median": 17.0,
+     "expMin": 33.2,
+     "pOut": 0.1,
+     "gp": 14,
+     "pSim": 0.5859,
+     "pMkt": 0.4836,
+     "p": 0.5453,
+     "ev": 0.0088,
+     "w": 0.7,
+     "pRaw": 0.5552,
+     "k": 0.322,
+     "evRaw": 0.084,
+     "value": false
+    },
+    {
+     "player": "LeBron James",
+     "key": "lebron james",
+     "team": "PHI",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "under",
+     "odds": 1.667,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.9,
+     "median": 6.0,
+     "expMin": 33.2,
+     "pOut": 0.1,
+     "gp": 14,
+     "pSim": 0.6308,
+     "pMkt": 0.5526,
+     "p": 0.6023,
+     "ev": 0.004,
+     "w": 0.7,
+     "pRaw": 0.6074,
+     "k": 0.322,
+     "evRaw": 0.0516,
+     "value": false
+    },
+    {
+     "player": "Joel Embiid",
+     "key": "joel embiid",
+     "team": "PHI",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 8.5,
+     "side": "under",
+     "odds": 1.95,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.5,
+     "median": 8.0,
+     "expMin": 32.4,
+     "pOut": 0.1,
+     "gp": 13,
+     "pSim": 0.5365,
+     "pMkt": 0.4653,
+     "p": 0.5136,
+     "ev": 0.0014,
+     "w": 0.7,
+     "pRaw": 0.5151,
+     "k": 0.322,
+     "evRaw": 0.0461,
+     "value": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "key": "tyrese maxey",
+     "team": "PHI",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "under",
+     "odds": 2.1,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.1,
+     "median": 5.0,
+     "expMin": 35.1,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4691,
+     "pMkt": 0.4215,
+     "p": 0.4681,
+     "ev": -0.0169,
+     "w": 0.624,
+     "pRaw": 0.4512,
+     "k": 0.322,
+     "evRaw": -0.0149,
+     "value": false
+    },
+    {
+     "player": "Jalen Suggs",
+     "key": "jalen suggs",
+     "team": "ORL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 3.5,
+     "side": "over",
+     "odds": 1.667,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 4.4,
+     "median": 4.0,
+     "expMin": 26.4,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.5743,
+     "pMkt": 0.5526,
+     "p": 0.589,
+     "ev": -0.0181,
+     "w": 0.624,
+     "pRaw": 0.5662,
+     "k": 0.322,
+     "evRaw": -0.0426,
+     "value": false
+    },
+    {
+     "player": "Wendell Carter Jr.",
+     "key": "wendell carter",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 11.6,
+     "median": 11.0,
+     "expMin": 31.0,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.5327,
+     "pMkt": 0.5079,
+     "p": 0.5452,
+     "ev": -0.0187,
+     "w": 0.624,
+     "pRaw": 0.5234,
+     "k": 0.322,
+     "evRaw": -0.0411,
+     "value": false
+    },
+    {
+     "player": "Franz Wagner",
+     "key": "franz wagner",
+     "team": "ORL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "under",
+     "odds": 1.667,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.3,
+     "median": 6.0,
+     "expMin": 35.2,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.5668,
+     "pMkt": 0.5526,
+     "p": 0.5875,
+     "ev": -0.0206,
+     "w": 0.624,
+     "pRaw": 0.5615,
+     "k": 0.322,
+     "evRaw": -0.0551,
+     "value": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "key": "vj edgecombe",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.9,
+     "median": 13.0,
+     "expMin": 35.4,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.5373,
+     "pMkt": 0.525,
+     "p": 0.559,
+     "ev": -0.0218,
+     "w": 0.624,
+     "pRaw": 0.5327,
+     "k": 0.322,
+     "evRaw": -0.0597,
+     "value": false
+    },
+    {
+     "player": "Wendell Carter Jr.",
+     "key": "wendell carter",
+     "team": "ORL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "over",
+     "odds": 1.65,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.4,
+     "median": 8.0,
+     "expMin": 31.0,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.5571,
+     "pMkt": 0.5621,
+     "p": 0.5909,
+     "ev": -0.025,
+     "w": 0.624,
+     "pRaw": 0.559,
+     "k": 0.322,
+     "evRaw": -0.0808,
+     "value": false
+    },
+    {
+     "player": "LeBron James",
+     "key": "lebron james",
+     "team": "PHI",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "over",
+     "odds": 2.0,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.6,
+     "median": 6.0,
+     "expMin": 33.2,
+     "pOut": 0.1,
+     "gp": 14,
+     "pSim": 0.4687,
+     "pMkt": 0.4474,
+     "p": 0.4873,
+     "ev": -0.0253,
+     "w": 0.624,
+     "pRaw": 0.4607,
+     "k": 0.322,
+     "evRaw": -0.0626,
+     "value": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "key": "tyrese maxey",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 22.9,
+     "median": 22.0,
+     "expMin": 35.1,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5224,
+     "pMkt": 0.5164,
+     "p": 0.5549,
+     "ev": -0.0289,
+     "w": 0.624,
+     "pRaw": 0.5201,
+     "k": 0.322,
+     "evRaw": -0.0858,
+     "value": false
+    },
+    {
+     "player": "Wendell Carter Jr.",
+     "key": "wendell carter",
+     "team": "ORL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "under",
+     "odds": 2.05,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.4,
+     "median": 8.0,
+     "expMin": 31.0,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.4429,
+     "pMkt": 0.4379,
+     "p": 0.4727,
+     "ev": -0.0309,
+     "w": 0.624,
+     "pRaw": 0.441,
+     "k": 0.322,
+     "evRaw": -0.0921,
+     "value": false
+    },
+    {
+     "player": "LeBron James",
+     "key": "lebron james",
+     "team": "PHI",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 6.5,
+     "side": "under",
+     "odds": 1.667,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.6,
+     "median": 6.0,
+     "expMin": 33.2,
+     "pOut": 0.1,
+     "gp": 14,
+     "pSim": 0.5313,
+     "pMkt": 0.5526,
+     "p": 0.5804,
+     "ev": -0.0325,
+     "w": 0.624,
+     "pRaw": 0.5393,
+     "k": 0.322,
+     "evRaw": -0.1143,
+     "value": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "key": "vj edgecombe",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "under",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.9,
+     "median": 13.0,
+     "expMin": 35.4,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.4627,
+     "pMkt": 0.475,
+     "p": 0.5056,
+     "ev": -0.0347,
+     "w": 0.624,
+     "pRaw": 0.4673,
+     "k": 0.322,
+     "evRaw": -0.1167,
+     "value": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "key": "tyrese maxey",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "over",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 22.9,
+     "median": 22.0,
+     "expMin": 35.1,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4776,
+     "pMkt": 0.4836,
+     "p": 0.521,
+     "ev": -0.0361,
+     "w": 0.624,
+     "pRaw": 0.4799,
+     "k": 0.322,
+     "evRaw": -0.1164,
+     "value": false
+    },
+    {
+     "player": "Wendell Carter Jr.",
+     "key": "wendell carter",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 11.6,
+     "median": 11.0,
+     "expMin": 31.0,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.4673,
+     "pMkt": 0.4921,
+     "p": 0.52,
+     "ev": -0.0381,
+     "w": 0.624,
+     "pRaw": 0.4766,
+     "k": 0.322,
+     "evRaw": -0.1355,
+     "value": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "key": "tyrese maxey",
+     "team": "PHI",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.6,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.1,
+     "median": 5.0,
+     "expMin": 35.1,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5309,
+     "pMkt": 0.5785,
+     "p": 0.6005,
+     "ev": -0.0393,
+     "w": 0.624,
+     "pRaw": 0.5488,
+     "k": 0.322,
+     "evRaw": -0.1506,
+     "value": false
+    },
+    {
+     "player": "Franz Wagner",
+     "key": "franz wagner",
+     "team": "ORL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "over",
+     "odds": 2.0,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.3,
+     "median": 6.0,
+     "expMin": 35.2,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.4332,
+     "pMkt": 0.4474,
+     "p": 0.4802,
+     "ev": -0.0396,
+     "w": 0.624,
+     "pRaw": 0.4385,
+     "k": 0.322,
+     "evRaw": -0.1336,
+     "value": false
+    },
+    {
+     "player": "Jalen Suggs",
+     "key": "jalen suggs",
+     "team": "ORL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 3.5,
+     "side": "under",
+     "odds": 2.0,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 4.4,
+     "median": 4.0,
+     "expMin": 26.4,
+     "pOut": 0.0,
+     "gp": 11,
+     "pSim": 0.4257,
+     "pMkt": 0.4474,
+     "p": 0.4787,
+     "ev": -0.0426,
+     "w": 0.624,
+     "pRaw": 0.4338,
+     "k": 0.322,
+     "evRaw": -0.1486,
+     "value": false
+    },
+    {
+     "player": "Joel Embiid",
+     "key": "joel embiid",
+     "team": "PHI",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 8.5,
+     "side": "over",
+     "odds": 1.727,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.5,
+     "median": 8.0,
+     "expMin": 32.4,
+     "pOut": 0.1,
+     "gp": 13,
+     "pSim": 0.4635,
+     "pMkt": 0.5347,
+     "p": 0.5487,
+     "ev": -0.0524,
+     "w": 0.7,
+     "pRaw": 0.4849,
+     "k": 0.322,
+     "evRaw": -0.1995,
+     "value": false
+    },
+    {
+     "player": "LeBron James",
+     "key": "lebron james",
+     "team": "PHI",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "over",
+     "odds": 2.0,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.9,
+     "median": 6.0,
+     "expMin": 33.2,
+     "pOut": 0.1,
+     "gp": 14,
+     "pSim": 0.3692,
+     "pMkt": 0.4474,
+     "p": 0.4654,
+     "ev": -0.0691,
+     "w": 0.7,
+     "pRaw": 0.3926,
+     "k": 0.322,
+     "evRaw": -0.2616,
+     "value": false
+    },
+    {
+     "player": "Desmond Bane",
+     "key": "desmond bane",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 18.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 17.5,
+     "median": 17.0,
+     "expMin": 33.4,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.4058,
+     "pMkt": 0.5053,
+     "p": 0.5169,
+     "ev": -0.0695,
+     "w": 0.7,
+     "pRaw": 0.4356,
+     "k": 0.322,
+     "evRaw": -0.2696,
+     "value": false
+    },
+    {
+     "player": "LeBron James",
+     "key": "lebron james",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 18.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 17.6,
+     "median": 17.0,
+     "expMin": 33.2,
+     "pOut": 0.1,
+     "gp": 14,
+     "pSim": 0.4141,
+     "pMkt": 0.5164,
+     "p": 0.5306,
+     "ev": -0.0714,
+     "w": 0.7,
+     "pRaw": 0.4448,
+     "k": 0.322,
+     "evRaw": -0.2754,
+     "value": false
+    },
+    {
+     "player": "Goga Bitadze",
+     "key": "goga bitadze",
+     "team": "ORL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "over",
+     "odds": 2.0,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.6,
+     "median": 6.0,
+     "expMin": 20.7,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.3471,
+     "pMkt": 0.4474,
+     "p": 0.4605,
+     "ev": -0.0791,
+     "w": 0.7,
+     "pRaw": 0.3772,
+     "k": 0.322,
+     "evRaw": -0.3058,
+     "value": false
+    },
+    {
+     "player": "Anthony Black",
+     "key": "anthony black",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "under",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.0,
+     "median": 12.0,
+     "expMin": 30.4,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.3731,
+     "pMkt": 0.5053,
+     "p": 0.5096,
+     "ev": -0.0828,
+     "w": 0.7,
+     "pRaw": 0.4128,
+     "k": 0.322,
+     "evRaw": -0.3284,
+     "value": false
+    },
+    {
+     "player": "Franz Wagner",
+     "key": "franz wagner",
+     "team": "ORL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 24.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 22.6,
+     "median": 22.0,
+     "expMin": 35.2,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.3773,
+     "pMkt": 0.5237,
+     "p": 0.5231,
+     "ev": -0.0846,
+     "w": 0.7,
+     "pRaw": 0.4212,
+     "k": 0.322,
+     "evRaw": -0.3397,
+     "value": false
+    },
+    {
+     "player": "Joel Embiid",
+     "key": "joel embiid",
+     "team": "PHI",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 22.5,
+     "side": "over",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 20.3,
+     "median": 20.0,
+     "expMin": 32.4,
+     "pOut": 0.1,
+     "gp": 13,
+     "pSim": 0.3513,
+     "pMkt": 0.4836,
+     "p": 0.4924,
+     "ev": -0.0891,
+     "w": 0.7,
+     "pRaw": 0.391,
+     "k": 0.322,
+     "evRaw": -0.3501,
+     "value": false
+    }
+   ],
+   "links": {
+    "op_bwin": "https://sports.bwin.de/en/sports/events/6:52466",
+    "op_888sport": "https://www.888sport.de/basketball/united-states/nba/orlando-magic-philadelphia-76ers-e-8703109/"
+   }
+  },
+  {
+   "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+   "commence": "2026-12-12T22:10:00Z",
+   "label": "MIL @ MEM",
+   "simSummary": {
+    "MEM|cedric coward": {
+     "pts": [
+      20.6,
+      15.0,
+      25.0
+     ],
+     "reb": [
+      9.65,
+      7.0,
+      12.0
+     ],
+     "ast": [
+      4.27,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      3.16,
+      1.0,
+      4.0
+     ]
+    },
+    "MEM|jaylen wells": {
+     "pts": [
+      14.22,
+      9.0,
+      18.0
+     ],
+     "reb": [
+      4.01,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      1.58,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      2.77,
+      1.0,
+      4.0
+     ]
+    },
+    "MEM|zach edey": {
+     "pts": [
+      7.92,
+      4.0,
+      11.0
+     ],
+     "reb": [
+      6.09,
+      4.0,
+      8.0
+     ],
+     "ast": [
+      0.86,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.14,
+      0.0,
+      0.0
+     ]
+    },
+    "MEM|kris murray": {
+     "pts": [
+      6.92,
+      4.0,
+      9.0
+     ],
+     "reb": [
+      4.28,
+      2.0,
+      6.0
+     ],
+     "ast": [
+      1.9,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.76,
+      0.0,
+      1.0
+     ]
+    },
+    "MEM|isaiah stewart": {
+     "pts": [
+      11.66,
+      8.0,
+      15.0
+     ],
+     "reb": [
+      4.71,
+      3.0,
+      6.0
+     ],
+     "ast": [
+      0.94,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.92,
+      0.0,
+      1.0
+     ]
+    },
+    "MEM|cam spencer": {
+     "pts": [
+      18.22,
+      13.0,
+      23.0
+     ],
+     "reb": [
+      4.32,
+      2.0,
+      6.0
+     ],
+     "ast": [
+      8.78,
+      6.0,
+      11.0
+     ],
+     "fg3m": [
+      3.42,
+      2.0,
+      5.0
+     ]
+    },
+    "MEM|olivier maxence prosper": {
+     "pts": [
+      8.84,
+      5.0,
+      12.0
+     ],
+     "reb": [
+      3.23,
+      2.0,
+      4.0
+     ],
+     "ast": [
+      0.8,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.94,
+      0.0,
+      1.0
+     ]
+    },
+    "MEM|quinten post": {
+     "pts": [
+      2.51,
+      1.0,
+      4.0
+     ],
+     "reb": [
+      1.27,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.36,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.46,
+      0.0,
+      1.0
+     ]
+    },
+    "MEM|taylor hendricks": {
+     "pts": [
+      12.93,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      5.7,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      1.37,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.82,
+      1.0,
+      3.0
+     ]
+    },
+    "MEM|jahmai mashack": {
+     "pts": [
+      3.24,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      1.98,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      1.72,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      0.35,
+      0.0,
+      0.0
+     ]
+    },
+    "MEM|javon small": {
+     "pts": [
+      9.19,
+      5.0,
+      12.0
+     ],
+     "reb": [
+      3.01,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      4.27,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      1.5,
+      0.0,
+      2.0
+     ]
+    },
+    "MEM|lawson lovering": {
+     "pts": [
+      1.64,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      1.07,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.4,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.14,
+      0.0,
+      0.0
+     ]
+    },
+    "MEM|scotty pippen": {
+     "pts": [
+      1.01,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.29,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.27,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.11,
+      0.0,
+      0.0
+     ]
+    },
+    "MIL|jaime jaquez": {
+     "pts": [
+      15.37,
+      11.0,
+      19.0
+     ],
+     "reb": [
+      5.92,
+      4.0,
+      8.0
+     ],
+     "ast": [
+      3.49,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      1.37,
+      0.0,
+      2.0
+     ]
+    },
+    "MIL|tyler herro": {
+     "pts": [
+      24.39,
+      18.0,
+      30.0
+     ],
+     "reb": [
+      5.59,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      5.02,
+      3.0,
+      7.0
+     ],
+     "fg3m": [
+      3.02,
+      1.0,
+      4.0
+     ]
+    },
+    "MIL|brayden burries": {
+     "pts": [
+      13.15,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      7.07,
+      5.0,
+      9.0
+     ],
+     "ast": [
+      2.94,
+      1.0,
+      4.0
+     ],
+     "fg3m": [
+      1.19,
+      0.0,
+      2.0
+     ]
+    },
+    "MIL|nate ament": {
+     "pts": [
+      7.93,
+      4.0,
+      11.0
+     ],
+     "reb": [
+      3.99,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      0.9,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.88,
+      0.0,
+      1.0
+     ]
+    },
+    "MIL|jericho sims": {
+     "pts": [
+      0.71,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.85,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.22,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "MIL|kelel ware": {
+     "pts": [
+      13.02,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      10.67,
+      8.0,
+      13.0
+     ],
+     "ast": [
+      1.25,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.11,
+      0.0,
+      2.0
+     ]
+    },
+    "MIL|aj green": {
+     "pts": [
+      5.4,
+      3.0,
+      7.0
+     ],
+     "reb": [
+      1.38,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.99,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.38,
+      0.0,
+      2.0
+     ]
+    },
+    "MIL|ryan rollins": {
+     "pts": [
+      13.13,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      5.01,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      4.57,
+      3.0,
+      6.0
+     ],
+     "fg3m": [
+      1.9,
+      1.0,
+      3.0
+     ]
+    },
+    "MIL|ousmane dieng": {
+     "pts": [
+      8.95,
+      5.0,
+      12.0
+     ],
+     "reb": [
+      4.14,
+      2.0,
+      6.0
+     ],
+     "ast": [
+      3.14,
+      2.0,
+      4.0
+     ],
+     "fg3m": [
+      1.33,
+      0.0,
+      2.0
+     ]
+    },
+    "MIL|gary trent": {
+     "pts": [
+      1.66,
+      0.0,
+      2.0
+     ],
+     "reb": [
+      0.27,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.2,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.34,
+      0.0,
+      0.0
+     ]
+    },
+    "MIL|pete nance": {
+     "pts": [
+      4.58,
+      2.0,
+      6.0
+     ],
+     "reb": [
+      2.44,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      0.98,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.77,
+      0.0,
+      1.0
+     ]
+    },
+    "MIL|caris levert": {
+     "pts": [
+      2.23,
+      0.0,
+      3.0
+     ],
+     "reb": [
+      0.73,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.71,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.23,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "home": "Memphis Grizzlies",
+   "away": "Milwaukee Bucks",
+   "nProps": 32,
+   "props": [
+    {
+     "player": "Jaylen Wells",
+     "key": "jaylen wells",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "over",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 14.2,
+     "median": 13.0,
+     "expMin": 28.9,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.6226,
+     "pMkt": 0.475,
+     "p": 0.5414,
+     "ev": 0.0335,
+     "w": 0.7,
+     "pRaw": 0.5783,
+     "k": 0.322,
+     "evRaw": 0.1885,
+     "value": false
+    },
+    {
+     "player": "Tyler Herro",
+     "key": "tyler herro",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 21.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 24.4,
+     "median": 24.0,
+     "expMin": 38.2,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.6034,
+     "pMkt": 0.5053,
+     "p": 0.5615,
+     "ev": 0.0107,
+     "w": 0.7,
+     "pRaw": 0.574,
+     "k": 0.322,
+     "evRaw": 0.0861,
+     "value": false
+    },
+    {
+     "player": "Brayden Burries",
+     "key": "brayden burries",
+     "team": "MIL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.7,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 7.1,
+     "median": 7.0,
+     "expMin": 28.3,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.7566,
+     "pMkt": 0.5398,
+     "p": 0.5936,
+     "ev": 0.0091,
+     "w": 0.3,
+     "pRaw": 0.6048,
+     "k": 0.322,
+     "evRaw": 0.2862,
+     "value": false
+    },
+    {
+     "player": "Zach Edey",
+     "key": "zach edey",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "under",
+     "odds": 1.73,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 7.9,
+     "median": 7.0,
+     "expMin": 16.2,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.7448,
+     "pMkt": 0.5286,
+     "p": 0.583,
+     "ev": 0.0086,
+     "w": 0.3,
+     "pRaw": 0.5935,
+     "k": 0.322,
+     "evRaw": 0.2885,
+     "value": false
+    },
+    {
+     "player": "Ryan Rollins",
+     "key": "ryan rollins",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 13.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.1,
+     "median": 12.0,
+     "expMin": 29.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5732,
+     "pMkt": 0.4921,
+     "p": 0.5432,
+     "ev": 0.005,
+     "w": 0.7,
+     "pRaw": 0.5489,
+     "k": 0.322,
+     "evRaw": 0.0604,
+     "value": false
+    },
+    {
+     "player": "Zach Edey",
+     "key": "zach edey",
+     "team": "MEM",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "under",
+     "odds": 1.71,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.1,
+     "median": 6.0,
+     "expMin": 16.2,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.7055,
+     "pMkt": 0.5379,
+     "p": 0.5859,
+     "ev": 0.0019,
+     "w": 0.3,
+     "pRaw": 0.5882,
+     "k": 0.322,
+     "evRaw": 0.2064,
+     "value": false
+    },
+    {
+     "player": "Cedric Coward",
+     "key": "cedric coward",
+     "team": "MEM",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "over",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.6,
+     "median": 9.0,
+     "expMin": 33.6,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.6767,
+     "pMkt": 0.4836,
+     "p": 0.5409,
+     "ev": 0.0006,
+     "w": 0.3,
+     "pRaw": 0.5415,
+     "k": 0.322,
+     "evRaw": 0.2519,
+     "value": false
+    },
+    {
+     "player": "Jaime Jaquez Jr.",
+     "key": "jaime jaquez",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 13.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 15.4,
+     "median": 15.0,
+     "expMin": 30.6,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5674,
+     "pMkt": 0.5079,
+     "p": 0.5536,
+     "ev": -0.0035,
+     "w": 0.7,
+     "pRaw": 0.5495,
+     "k": 0.322,
+     "evRaw": 0.0213,
+     "value": false
+    },
+    {
+     "player": "Ryan Rollins",
+     "key": "ryan rollins",
+     "team": "MIL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 4.6,
+     "median": 4.0,
+     "expMin": 29.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.543,
+     "pMkt": 0.4921,
+     "p": 0.5364,
+     "ev": -0.0076,
+     "w": 0.7,
+     "pRaw": 0.5277,
+     "k": 0.322,
+     "evRaw": 0.0045,
+     "value": false
+    },
+    {
+     "player": "Cam Spencer",
+     "key": "cam spencer",
+     "team": "MEM",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 7.5,
+     "side": "over",
+     "odds": 1.631,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.8,
+     "median": 8.0,
+     "expMin": 31.5,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.5955,
+     "pMkt": 0.5661,
+     "p": 0.6039,
+     "ev": -0.0151,
+     "w": 0.624,
+     "pRaw": 0.5844,
+     "k": 0.322,
+     "evRaw": -0.0287,
+     "value": false
+    },
+    {
+     "player": "Tyler Herro",
+     "key": "tyler herro",
+     "team": "MIL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "under",
+     "odds": 2.0,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.0,
+     "median": 5.0,
+     "expMin": 38.2,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4817,
+     "pMkt": 0.4474,
+     "p": 0.4899,
+     "ev": -0.0201,
+     "w": 0.624,
+     "pRaw": 0.4688,
+     "k": 0.322,
+     "evRaw": -0.0366,
+     "value": false
+    },
+    {
+     "player": "Cedric Coward",
+     "key": "cedric coward",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 19.5,
+     "side": "over",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 20.6,
+     "median": 20.0,
+     "expMin": 33.6,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.5155,
+     "pMkt": 0.4836,
+     "p": 0.5286,
+     "ev": -0.0221,
+     "w": 0.624,
+     "pRaw": 0.5035,
+     "k": 0.322,
+     "evRaw": -0.0463,
+     "value": false
+    },
+    {
+     "player": "Kel'el Ware",
+     "key": "kelel ware",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "under",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.0,
+     "median": 12.0,
+     "expMin": 27.7,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.5202,
+     "pMkt": 0.5053,
+     "p": 0.5424,
+     "ev": -0.0237,
+     "w": 0.624,
+     "pRaw": 0.5146,
+     "k": 0.322,
+     "evRaw": -0.0636,
+     "value": false
+    },
+    {
+     "player": "Cedric Coward",
+     "key": "cedric coward",
+     "team": "MEM",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 3.5,
+     "side": "under",
+     "odds": 2.2,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 4.3,
+     "median": 4.0,
+     "expMin": 33.6,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.4321,
+     "pMkt": 0.3953,
+     "p": 0.4429,
+     "ev": -0.0257,
+     "w": 0.624,
+     "pRaw": 0.4182,
+     "k": 0.322,
+     "evRaw": -0.0494,
+     "value": false
+    },
+    {
+     "player": "Cam Spencer",
+     "key": "cam spencer",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 17.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 18.2,
+     "median": 18.0,
+     "expMin": 31.5,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.4971,
+     "pMkt": 0.4921,
+     "p": 0.5259,
+     "ev": -0.027,
+     "w": 0.624,
+     "pRaw": 0.4952,
+     "k": 0.322,
+     "evRaw": -0.0804,
+     "value": false
+    },
+    {
+     "player": "Cam Spencer",
+     "key": "cam spencer",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 17.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 18.2,
+     "median": 18.0,
+     "expMin": 31.5,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.5029,
+     "pMkt": 0.5079,
+     "p": 0.5392,
+     "ev": -0.0294,
+     "w": 0.624,
+     "pRaw": 0.5048,
+     "k": 0.322,
+     "evRaw": -0.0948,
+     "value": false
+    },
+    {
+     "player": "Kel'el Ware",
+     "key": "kelel ware",
+     "team": "MIL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 10.5,
+     "side": "over",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 10.7,
+     "median": 10.0,
+     "expMin": 27.7,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.4783,
+     "pMkt": 0.4714,
+     "p": 0.5083,
+     "ev": -0.0296,
+     "w": 0.624,
+     "pRaw": 0.4757,
+     "k": 0.322,
+     "evRaw": -0.0869,
+     "value": false
+    },
+    {
+     "player": "Kel'el Ware",
+     "key": "kelel ware",
+     "team": "MIL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 10.5,
+     "side": "under",
+     "odds": 1.73,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 10.7,
+     "median": 10.0,
+     "expMin": 27.7,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.5217,
+     "pMkt": 0.5286,
+     "p": 0.5607,
+     "ev": -0.0299,
+     "w": 0.624,
+     "pRaw": 0.5243,
+     "k": 0.322,
+     "evRaw": -0.0975,
+     "value": false
+    },
+    {
+     "player": "Cedric Coward",
+     "key": "cedric coward",
+     "team": "MEM",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 3.5,
+     "side": "over",
+     "odds": 1.533,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 4.3,
+     "median": 4.0,
+     "expMin": 33.6,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.5679,
+     "pMkt": 0.6047,
+     "p": 0.6296,
+     "ev": -0.0348,
+     "w": 0.624,
+     "pRaw": 0.5818,
+     "k": 0.322,
+     "evRaw": -0.1294,
+     "value": false
+    },
+    {
+     "player": "Kel'el Ware",
+     "key": "kelel ware",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "over",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.0,
+     "median": 12.0,
+     "expMin": 27.7,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.4798,
+     "pMkt": 0.4947,
+     "p": 0.5262,
+     "ev": -0.0355,
+     "w": 0.624,
+     "pRaw": 0.4854,
+     "k": 0.322,
+     "evRaw": -0.1205,
+     "value": false
+    },
+    {
+     "player": "Tyler Herro",
+     "key": "tyler herro",
+     "team": "MIL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.667,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.0,
+     "median": 5.0,
+     "expMin": 38.2,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5183,
+     "pMkt": 0.5526,
+     "p": 0.5778,
+     "ev": -0.0369,
+     "w": 0.624,
+     "pRaw": 0.5312,
+     "k": 0.322,
+     "evRaw": -0.136,
+     "value": false
+    },
+    {
+     "player": "Cedric Coward",
+     "key": "cedric coward",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 19.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 20.6,
+     "median": 20.0,
+     "expMin": 33.6,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.4845,
+     "pMkt": 0.5164,
+     "p": 0.5473,
+     "ev": -0.0422,
+     "w": 0.624,
+     "pRaw": 0.4965,
+     "k": 0.322,
+     "evRaw": -0.1521,
+     "value": false
+    },
+    {
+     "player": "Cam Spencer",
+     "key": "cam spencer",
+     "team": "MEM",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 7.5,
+     "side": "under",
+     "odds": 2.05,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.8,
+     "median": 8.0,
+     "expMin": 31.5,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.4045,
+     "pMkt": 0.4339,
+     "p": 0.4645,
+     "ev": -0.0477,
+     "w": 0.624,
+     "pRaw": 0.4156,
+     "k": 0.322,
+     "evRaw": -0.1708,
+     "value": false
+    },
+    {
+     "player": "Ryan Rollins",
+     "key": "ryan rollins",
+     "team": "MIL",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 4.6,
+     "median": 4.0,
+     "expMin": 29.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.457,
+     "pMkt": 0.5079,
+     "p": 0.5287,
+     "ev": -0.0483,
+     "w": 0.7,
+     "pRaw": 0.4723,
+     "k": 0.322,
+     "evRaw": -0.1774,
+     "value": false
+    },
+    {
+     "player": "Jaime Jaquez Jr.",
+     "key": "jaime jaquez",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 13.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 15.4,
+     "median": 15.0,
+     "expMin": 30.6,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4326,
+     "pMkt": 0.4921,
+     "p": 0.5115,
+     "ev": -0.0537,
+     "w": 0.7,
+     "pRaw": 0.4505,
+     "k": 0.322,
+     "evRaw": -0.1997,
+     "value": false
+    },
+    {
+     "player": "Ryan Rollins",
+     "key": "ryan rollins",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 13.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.1,
+     "median": 12.0,
+     "expMin": 29.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4268,
+     "pMkt": 0.5079,
+     "p": 0.5219,
+     "ev": -0.0605,
+     "w": 0.7,
+     "pRaw": 0.4511,
+     "k": 0.322,
+     "evRaw": -0.2318,
+     "value": false
+    },
+    {
+     "player": "Zach Edey",
+     "key": "zach edey",
+     "team": "MEM",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "over",
+     "odds": 1.95,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.1,
+     "median": 6.0,
+     "expMin": 16.2,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.2945,
+     "pMkt": 0.4621,
+     "p": 0.4803,
+     "ev": -0.0634,
+     "w": 0.3,
+     "pRaw": 0.4118,
+     "k": 0.322,
+     "evRaw": -0.4257,
+     "value": false
+    },
+    {
+     "player": "Cedric Coward",
+     "key": "cedric coward",
+     "team": "MEM",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.6,
+     "median": 9.0,
+     "expMin": 33.6,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.3233,
+     "pMkt": 0.5164,
+     "p": 0.5351,
+     "ev": -0.0637,
+     "w": 0.3,
+     "pRaw": 0.4585,
+     "k": 0.322,
+     "evRaw": -0.4342,
+     "value": false
+    },
+    {
+     "player": "Tyler Herro",
+     "key": "tyler herro",
+     "team": "MIL",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 21.5,
+     "side": "under",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 24.4,
+     "median": 24.0,
+     "expMin": 38.2,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.3966,
+     "pMkt": 0.4947,
+     "p": 0.5071,
+     "ev": -0.0705,
+     "w": 0.7,
+     "pRaw": 0.426,
+     "k": 0.322,
+     "evRaw": -0.273,
+     "value": false
+    },
+    {
+     "player": "Zach Edey",
+     "key": "zach edey",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 10.5,
+     "side": "over",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 7.9,
+     "median": 7.0,
+     "expMin": 16.2,
+     "pOut": 0.0,
+     "gp": 14,
+     "pSim": 0.2552,
+     "pMkt": 0.4714,
+     "p": 0.4861,
+     "ev": -0.0721,
+     "w": 0.3,
+     "pRaw": 0.4065,
+     "k": 0.322,
+     "evRaw": -0.5128,
+     "value": false
+    },
+    {
+     "player": "Brayden Burries",
+     "key": "brayden burries",
+     "team": "MIL",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 4.5,
+     "side": "under",
+     "odds": 1.95,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 7.1,
+     "median": 7.0,
+     "expMin": 28.3,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.2434,
+     "pMkt": 0.4602,
+     "p": 0.4749,
+     "ev": -0.0739,
+     "w": 0.3,
+     "pRaw": 0.3952,
+     "k": 0.322,
+     "evRaw": -0.5254,
+     "value": false
+    },
+    {
+     "player": "Jaylen Wells",
+     "key": "jaylen wells",
+     "team": "MEM",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 11.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 14.2,
+     "median": 13.0,
+     "expMin": 28.9,
+     "pOut": 0.0,
+     "gp": 19,
+     "pSim": 0.3774,
+     "pMkt": 0.525,
+     "p": 0.5232,
+     "ev": -0.0844,
+     "w": 0.7,
+     "pRaw": 0.4217,
+     "k": 0.322,
+     "evRaw": -0.3396,
+     "value": false
+    }
+   ],
+   "links": {
+    "op_bwin": "https://sports.bwin.de/en/sports/events/6:52463",
+    "op_888sport": "https://www.888sport.de/basketball/united-states/nba/milwaukee-bucks-memphis-grizzlies-e-8709194/"
+   }
+  },
+  {
+   "id": "107805571c077145074f4d64f1f3fc7d",
+   "commence": "2026-12-13T01:40:00Z",
+   "label": "NYK @ MIA",
+   "simSummary": {
+    "MIA|giannis antetokounmpo": {
+     "pts": [
+      26.28,
+      20.0,
+      32.0
+     ],
+     "reb": [
+      12.36,
+      9.0,
+      15.0
+     ],
+     "ast": [
+      5.35,
+      3.0,
+      7.0
+     ],
+     "fg3m": [
+      0.47,
+      0.0,
+      1.0
+     ]
+    },
+    "MIA|andrew wiggins": {
+     "pts": [
+      9.25,
+      6.0,
+      12.0
+     ],
+     "reb": [
+      3.26,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      1.7,
+      0.0,
+      3.0
+     ],
+     "fg3m": [
+      1.2,
+      0.0,
+      2.0
+     ]
+    },
+    "MIA|bam adebayo": {
+     "pts": [
+      18.02,
+      13.0,
+      22.0
+     ],
+     "reb": [
+      9.1,
+      6.0,
+      11.0
+     ],
+     "ast": [
+      3.59,
+      2.0,
+      5.0
+     ],
+     "fg3m": [
+      1.05,
+      0.0,
+      2.0
+     ]
+    },
+    "MIA|klay thompson": {
+     "pts": [
+      13.65,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      2.31,
+      1.0,
+      3.0
+     ],
+     "ast": [
+      2.17,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      3.06,
+      1.0,
+      4.0
+     ]
+    },
+    "MIA|davion mitchell": {
+     "pts": [
+      14.29,
+      10.0,
+      18.0
+     ],
+     "reb": [
+      2.79,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      8.27,
+      6.0,
+      10.0
+     ],
+     "fg3m": [
+      1.86,
+      1.0,
+      3.0
+     ]
+    },
+    "MIA|bobby portis": {
+     "pts": [
+      8.15,
+      5.0,
+      11.0
+     ],
+     "reb": [
+      5.44,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      1.17,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      1.19,
+      0.0,
+      2.0
+     ]
+    },
+    "MIA|myron gardner": {
+     "pts": [
+      3.76,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      2.77,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.91,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.56,
+      0.0,
+      1.0
+     ]
+    },
+    "MIA|nikola jovic": {
+     "pts": [
+      3.35,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      1.64,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      1.6,
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.51,
+      0.0,
+      1.0
+     ]
+    },
+    "MIA|nick richards": {
+     "pts": [
+      0.57,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.5,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.04,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.01,
+      0.0,
+      0.0
+     ]
+    },
+    "MIA|dru smith": {
+     "pts": [
+      0.83,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.4,
+      0.0,
+      1.0
+     ],
+     "ast": [
+      0.43,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.08,
+      0.0,
+      0.0
+     ]
+    },
+    "MIA|ryan conwell": {
+     "pts": [
+      9.46,
+      6.0,
+      12.0
+     ],
+     "reb": [
+      2.76,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      1.88,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      1.77,
+      1.0,
+      3.0
+     ]
+    },
+    "MIA|simone fontecchio": {
+     "pts": [
+      3.81,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      1.51,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.65,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.7,
+      0.0,
+      1.0
+     ]
+    },
+    "MIA|keshad johnson": {
+     "pts": [
+      0.31,
+      0.0,
+      0.0
+     ],
+     "reb": [
+      0.19,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.07,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.04,
+      0.0,
+      0.0
+     ]
+    },
+    "NYK|og anunoby": {
+     "pts": [
+      16.14,
+      11.0,
+      20.0
+     ],
+     "reb": [
+      5.8,
+      3.0,
+      8.0
+     ],
+     "ast": [
+      2.19,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      1.99,
+      1.0,
+      3.0
+     ]
+    },
+    "NYK|karl anthony towns": {
+     "pts": [
+      22.44,
+      16.0,
+      28.0
+     ],
+     "reb": [
+      13.66,
+      10.0,
+      17.0
+     ],
+     "ast": [
+      4.1,
+      2.0,
+      6.0
+     ],
+     "fg3m": [
+      1.98,
+      1.0,
+      3.0
+     ]
+    },
+    "NYK|josh hart": {
+     "pts": [
+      10.44,
+      6.0,
+      14.0
+     ],
+     "reb": [
+      7.84,
+      5.0,
+      10.0
+     ],
+     "ast": [
+      5.08,
+      3.0,
+      7.0
+     ],
+     "fg3m": [
+      1.63,
+      0.0,
+      2.0
+     ]
+    },
+    "NYK|mikal bridges": {
+     "pts": [
+      12.54,
+      8.0,
+      16.0
+     ],
+     "reb": [
+      4.34,
+      2.0,
+      6.0
+     ],
+     "ast": [
+      3.22,
+      2.0,
+      4.0
+     ],
+     "fg3m": [
+      1.56,
+      0.0,
+      2.0
+     ]
+    },
+    "NYK|jalen brunson": {
+     "pts": [
+      27.22,
+      20.0,
+      33.0
+     ],
+     "reb": [
+      3.47,
+      2.0,
+      5.0
+     ],
+     "ast": [
+      6.45,
+      4.0,
+      8.0
+     ],
+     "fg3m": [
+      2.7,
+      1.0,
+      4.0
+     ]
+    },
+    "NYK|mohamed diawara": {
+     "pts": [
+      3.36,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      1.65,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.85,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.68,
+      0.0,
+      1.0
+     ]
+    },
+    "NYK|andre drummond": {
+     "pts": [
+      3.08,
+      1.0,
+      4.0
+     ],
+     "reb": [
+      4.96,
+      3.0,
+      7.0
+     ],
+     "ast": [
+      0.66,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.17,
+      0.0,
+      0.0
+     ]
+    },
+    "NYK|landry shamet": {
+     "pts": [
+      13.36,
+      9.0,
+      17.0
+     ],
+     "reb": [
+      2.81,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      2.2,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      2.82,
+      1.0,
+      4.0
+     ]
+    },
+    "NYK|jose alvarado": {
+     "pts": [
+      5.22,
+      2.0,
+      7.0
+     ],
+     "reb": [
+      1.62,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      2.25,
+      1.0,
+      3.0
+     ],
+     "fg3m": [
+      1.02,
+      0.0,
+      2.0
+     ]
+    },
+    "NYK|dalton knecht": {
+     "pts": [
+      0.46,
+      0.0,
+      0.0
+     ],
+     "reb": [
+      0.16,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.04,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.08,
+      0.0,
+      0.0
+     ]
+    },
+    "NYK|pacome dadiet": {
+     "pts": [
+      3.6,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      1.1,
+      0.0,
+      2.0
+     ],
+     "ast": [
+      0.74,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.48,
+      0.0,
+      1.0
+     ]
+    },
+    "NYK|james wiseman": {
+     "pts": [
+      3.49,
+      1.0,
+      5.0
+     ],
+     "reb": [
+      3.06,
+      1.0,
+      4.0
+     ],
+     "ast": [
+      0.4,
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.12,
+      0.0,
+      0.0
+     ]
+    },
+    "NYK|tyler nickel": {
+     "pts": [
+      0.63,
+      0.0,
+      1.0
+     ],
+     "reb": [
+      0.2,
+      0.0,
+      0.0
+     ],
+     "ast": [
+      0.11,
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.09,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "home": "Miami Heat",
+   "away": "New York Knicks",
+   "nProps": 32,
+   "props": [
+    {
+     "player": "Klay Thompson",
+     "key": "klay thompson",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.7,
+     "median": 13.0,
+     "expMin": 26.7,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.5959,
+     "pMkt": 0.4836,
+     "p": 0.5475,
+     "ev": 0.0129,
+     "w": 0.7,
+     "pRaw": 0.5622,
+     "k": 0.322,
+     "evRaw": 0.1024,
+     "value": false
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "key": "giannis antetokounmpo",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 27.5,
+     "side": "under",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 26.3,
+     "median": 26.0,
+     "expMin": 33.8,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.5895,
+     "pMkt": 0.5053,
+     "p": 0.5583,
+     "ev": 0.005,
+     "w": 0.7,
+     "pRaw": 0.5642,
+     "k": 0.322,
+     "evRaw": 0.0611,
+     "value": false
+    },
+    {
+     "player": "Davion Mitchell",
+     "key": "davion mitchell",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "over",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 14.3,
+     "median": 14.0,
+     "expMin": 36.9,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5683,
+     "pMkt": 0.4921,
+     "p": 0.5421,
+     "ev": 0.0029,
+     "w": 0.7,
+     "pRaw": 0.5454,
+     "k": 0.322,
+     "evRaw": 0.0514,
+     "value": false
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "key": "giannis antetokounmpo",
+     "team": "MIA",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 5.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.4,
+     "median": 5.0,
+     "expMin": 33.8,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.5712,
+     "pMkt": 0.4836,
+     "p": 0.542,
+     "ev": 0.0026,
+     "w": 0.7,
+     "pRaw": 0.5449,
+     "k": 0.322,
+     "evRaw": 0.0567,
+     "value": false
+    },
+    {
+     "player": "Mikal Bridges",
+     "key": "mikal bridges",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "under",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.5,
+     "median": 12.0,
+     "expMin": 33.4,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.5483,
+     "pMkt": 0.475,
+     "p": 0.5246,
+     "ev": 0.0015,
+     "w": 0.7,
+     "pRaw": 0.5263,
+     "k": 0.322,
+     "evRaw": 0.0467,
+     "value": false
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "key": "karl anthony towns",
+     "team": "NYK",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 12.5,
+     "side": "over",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.7,
+     "median": 13.0,
+     "expMin": 34.6,
+     "pOut": 0.1,
+     "gp": 16,
+     "pSim": 0.5632,
+     "pMkt": 0.4836,
+     "p": 0.5401,
+     "ev": -0.0007,
+     "w": 0.7,
+     "pRaw": 0.5393,
+     "k": 0.322,
+     "evRaw": 0.0419,
+     "value": false
+    },
+    {
+     "player": "Davion Mitchell",
+     "key": "davion mitchell",
+     "team": "MIA",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 8.5,
+     "side": "under",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.3,
+     "median": 8.0,
+     "expMin": 36.9,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5698,
+     "pMkt": 0.5053,
+     "p": 0.5539,
+     "ev": -0.003,
+     "w": 0.7,
+     "pRaw": 0.5504,
+     "k": 0.322,
+     "evRaw": 0.0256,
+     "value": false
+    },
+    {
+     "player": "Jalen Brunson",
+     "key": "jalen brunson",
+     "team": "NYK",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.4,
+     "median": 6.0,
+     "expMin": 37.5,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.5499,
+     "pMkt": 0.4836,
+     "p": 0.5371,
+     "ev": -0.0063,
+     "w": 0.7,
+     "pRaw": 0.53,
+     "k": 0.322,
+     "evRaw": 0.0173,
+     "value": false
+    },
+    {
+     "player": "OG Anunoby",
+     "key": "og anunoby",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 16.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 16.1,
+     "median": 15.0,
+     "expMin": 34.3,
+     "pOut": 0.45,
+     "gp": 12,
+     "pSim": 0.5694,
+     "pMkt": 0.525,
+     "p": 0.5654,
+     "ev": -0.0105,
+     "w": 0.624,
+     "pRaw": 0.5527,
+     "k": 0.322,
+     "evRaw": -0.0035,
+     "value": false
+    },
+    {
+     "player": "Bam Adebayo",
+     "key": "bam adebayo",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 17.5,
+     "side": "under",
+     "odds": 1.9,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 18.0,
+     "median": 17.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.517,
+     "pMkt": 0.4763,
+     "p": 0.5184,
+     "ev": -0.0151,
+     "w": 0.624,
+     "pRaw": 0.5017,
+     "k": 0.322,
+     "evRaw": -0.0177,
+     "value": false
+    },
+    {
+     "player": "Jalen Brunson",
+     "key": "jalen brunson",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 26.5,
+     "side": "under",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 27.2,
+     "median": 26.0,
+     "expMin": 37.5,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.5122,
+     "pMkt": 0.475,
+     "p": 0.5156,
+     "ev": -0.0158,
+     "w": 0.624,
+     "pRaw": 0.4982,
+     "k": 0.322,
+     "evRaw": -0.0222,
+     "value": false
+    },
+    {
+     "player": "Josh Hart",
+     "key": "josh hart",
+     "team": "NYK",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "over",
+     "odds": 2.0,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 7.8,
+     "median": 7.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4924,
+     "pMkt": 0.4459,
+     "p": 0.4919,
+     "ev": -0.0161,
+     "w": 0.624,
+     "pRaw": 0.4749,
+     "k": 0.322,
+     "evRaw": -0.0152,
+     "value": false
+    },
+    {
+     "player": "Josh Hart",
+     "key": "josh hart",
+     "team": "NYK",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "over",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.1,
+     "median": 5.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5244,
+     "pMkt": 0.5,
+     "p": 0.5358,
+     "ev": -0.0179,
+     "w": 0.624,
+     "pRaw": 0.5152,
+     "k": 0.322,
+     "evRaw": -0.0388,
+     "value": false
+    },
+    {
+     "player": "Bam Adebayo",
+     "key": "bam adebayo",
+     "team": "MIA",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "under",
+     "odds": 1.667,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.1,
+     "median": 9.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.5762,
+     "pMkt": 0.5463,
+     "p": 0.5886,
+     "ev": -0.0188,
+     "w": 0.624,
+     "pRaw": 0.5649,
+     "k": 0.322,
+     "evRaw": -0.0395,
+     "value": false
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "key": "giannis antetokounmpo",
+     "team": "MIA",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 11.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.4,
+     "median": 12.0,
+     "expMin": 33.8,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.5444,
+     "pMkt": 0.525,
+     "p": 0.5604,
+     "ev": -0.0193,
+     "w": 0.624,
+     "pRaw": 0.5371,
+     "k": 0.322,
+     "evRaw": -0.0473,
+     "value": false
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "key": "karl anthony towns",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 21.5,
+     "side": "under",
+     "odds": 1.85,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 22.4,
+     "median": 22.0,
+     "expMin": 34.6,
+     "pOut": 0.1,
+     "gp": 16,
+     "pSim": 0.495,
+     "pMkt": 0.4921,
+     "p": 0.5255,
+     "ev": -0.0278,
+     "w": 0.624,
+     "pRaw": 0.4939,
+     "k": 0.322,
+     "evRaw": -0.0842,
+     "value": false
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "key": "karl anthony towns",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 21.5,
+     "side": "over",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 22.4,
+     "median": 22.0,
+     "expMin": 34.6,
+     "pOut": 0.1,
+     "gp": 16,
+     "pSim": 0.505,
+     "pMkt": 0.5079,
+     "p": 0.5396,
+     "ev": -0.0287,
+     "w": 0.624,
+     "pRaw": 0.5061,
+     "k": 0.322,
+     "evRaw": -0.091,
+     "value": false
+    },
+    {
+     "player": "Josh Hart",
+     "key": "josh hart",
+     "team": "NYK",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 4.5,
+     "side": "under",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.1,
+     "median": 5.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.4756,
+     "pMkt": 0.5,
+     "p": 0.526,
+     "ev": -0.0359,
+     "w": 0.624,
+     "pRaw": 0.4848,
+     "k": 0.322,
+     "evRaw": -0.1282,
+     "value": false
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "key": "giannis antetokounmpo",
+     "team": "MIA",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 11.5,
+     "side": "under",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.4,
+     "median": 12.0,
+     "expMin": 33.8,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.4556,
+     "pMkt": 0.475,
+     "p": 0.5042,
+     "ev": -0.0375,
+     "w": 0.624,
+     "pRaw": 0.4629,
+     "k": 0.322,
+     "evRaw": -0.1303,
+     "value": false
+    },
+    {
+     "player": "Jalen Brunson",
+     "key": "jalen brunson",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 26.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 27.2,
+     "median": 26.0,
+     "expMin": 37.5,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.4878,
+     "pMkt": 0.525,
+     "p": 0.549,
+     "ev": -0.0392,
+     "w": 0.624,
+     "pRaw": 0.5018,
+     "k": 0.322,
+     "evRaw": -0.1463,
+     "value": false
+    },
+    {
+     "player": "Bam Adebayo",
+     "key": "bam adebayo",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 17.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 18.0,
+     "median": 17.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.483,
+     "pMkt": 0.5237,
+     "p": 0.5479,
+     "ev": -0.0412,
+     "w": 0.624,
+     "pRaw": 0.4983,
+     "k": 0.322,
+     "evRaw": -0.1548,
+     "value": false
+    },
+    {
+     "player": "Josh Hart",
+     "key": "josh hart",
+     "team": "NYK",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 7.5,
+     "side": "under",
+     "odds": 1.66,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 7.8,
+     "median": 7.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 13,
+     "pSim": 0.5076,
+     "pMkt": 0.5541,
+     "p": 0.5775,
+     "ev": -0.0413,
+     "w": 0.624,
+     "pRaw": 0.5251,
+     "k": 0.322,
+     "evRaw": -0.1574,
+     "value": false
+    },
+    {
+     "player": "OG Anunoby",
+     "key": "og anunoby",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 16.5,
+     "side": "over",
+     "odds": 1.909,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 16.1,
+     "median": 15.0,
+     "expMin": 34.3,
+     "pOut": 0.45,
+     "gp": 12,
+     "pSim": 0.4306,
+     "pMkt": 0.475,
+     "p": 0.4992,
+     "ev": -0.0471,
+     "w": 0.624,
+     "pRaw": 0.4473,
+     "k": 0.322,
+     "evRaw": -0.1781,
+     "value": false
+    },
+    {
+     "player": "Bam Adebayo",
+     "key": "bam adebayo",
+     "team": "MIA",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 9.5,
+     "side": "over",
+     "odds": 1.95,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 9.1,
+     "median": 9.0,
+     "expMin": 34.4,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4238,
+     "pMkt": 0.4537,
+     "p": 0.4878,
+     "ev": -0.0488,
+     "w": 0.624,
+     "pRaw": 0.4351,
+     "k": 0.322,
+     "evRaw": -0.1736,
+     "value": false
+    },
+    {
+     "player": "Mikal Bridges",
+     "key": "mikal bridges",
+     "team": "NYK",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 12.5,
+     "median": 12.0,
+     "expMin": 33.4,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.4517,
+     "pMkt": 0.525,
+     "p": 0.54,
+     "ev": -0.0551,
+     "w": 0.7,
+     "pRaw": 0.4737,
+     "k": 0.322,
+     "evRaw": -0.2095,
+     "value": false
+    },
+    {
+     "player": "Davion Mitchell",
+     "key": "davion mitchell",
+     "team": "MIA",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 8.5,
+     "side": "over",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 8.3,
+     "median": 8.0,
+     "expMin": 36.9,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4302,
+     "pMkt": 0.4947,
+     "p": 0.5146,
+     "ev": -0.0567,
+     "w": 0.7,
+     "pRaw": 0.4496,
+     "k": 0.322,
+     "evRaw": -0.2114,
+     "value": false
+    },
+    {
+     "player": "Jalen Brunson",
+     "key": "jalen brunson",
+     "team": "NYK",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 6.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 6.4,
+     "median": 6.0,
+     "expMin": 37.5,
+     "pOut": 0.0,
+     "gp": 18,
+     "pSim": 0.4501,
+     "pMkt": 0.5164,
+     "p": 0.5388,
+     "ev": -0.0572,
+     "w": 0.7,
+     "pRaw": 0.47,
+     "k": 0.322,
+     "evRaw": -0.2123,
+     "value": false
+    },
+    {
+     "player": "Davion Mitchell",
+     "key": "davion mitchell",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 12.5,
+     "side": "under",
+     "odds": 1.8,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 14.3,
+     "median": 14.0,
+     "expMin": 36.9,
+     "pOut": 0.0,
+     "gp": 17,
+     "pSim": 0.4317,
+     "pMkt": 0.5079,
+     "p": 0.523,
+     "ev": -0.0585,
+     "w": 0.7,
+     "pRaw": 0.4546,
+     "k": 0.322,
+     "evRaw": -0.2229,
+     "value": false
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "key": "karl anthony towns",
+     "team": "NYK",
+     "stat": "reb",
+     "statName": "Rebounds",
+     "line": 12.5,
+     "side": "under",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.7,
+     "median": 13.0,
+     "expMin": 34.6,
+     "pOut": 0.1,
+     "gp": 16,
+     "pSim": 0.4368,
+     "pMkt": 0.5164,
+     "p": 0.5358,
+     "ev": -0.0624,
+     "w": 0.7,
+     "pRaw": 0.4607,
+     "k": 0.322,
+     "evRaw": -0.2356,
+     "value": false
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "key": "giannis antetokounmpo",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 27.5,
+     "side": "over",
+     "odds": 1.833,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 26.3,
+     "median": 26.0,
+     "expMin": 33.8,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.4105,
+     "pMkt": 0.4947,
+     "p": 0.5102,
+     "ev": -0.0648,
+     "w": 0.7,
+     "pRaw": 0.4358,
+     "k": 0.322,
+     "evRaw": -0.2476,
+     "value": false
+    },
+    {
+     "player": "Giannis Antetokounmpo",
+     "key": "giannis antetokounmpo",
+     "team": "MIA",
+     "stat": "ast",
+     "statName": "Assists",
+     "line": 5.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 5.4,
+     "median": 5.0,
+     "expMin": 33.8,
+     "pOut": 0.0,
+     "gp": 15,
+     "pSim": 0.4288,
+     "pMkt": 0.5164,
+     "p": 0.534,
+     "ev": -0.0656,
+     "w": 0.7,
+     "pRaw": 0.4551,
+     "k": 0.322,
+     "evRaw": -0.2496,
+     "value": false
+    },
+    {
+     "player": "Klay Thompson",
+     "key": "klay thompson",
+     "team": "MIA",
+     "stat": "pts",
+     "statName": "Punkte",
+     "line": 14.5,
+     "side": "over",
+     "odds": 1.75,
+     "book": "op_888sport",
+     "bookName": "888sport",
+     "twoSided": true,
+     "anchored": false,
+     "mean": 13.7,
+     "median": 13.0,
+     "expMin": 26.7,
+     "pOut": 0.0,
+     "gp": 16,
+     "pSim": 0.4041,
+     "pMkt": 0.5164,
+     "p": 0.5284,
+     "ev": -0.0753,
+     "w": 0.7,
+     "pRaw": 0.4378,
+     "k": 0.322,
+     "evRaw": -0.2928,
+     "value": false
+    }
+   ],
+   "links": {
+    "op_bwin": "https://sports.bwin.de/en/sports/events/6:52470",
+    "op_888sport": "https://www.888sport.de/basketball/united-states/nba/new-york-knicks-miami-heat-e-8713619/"
+   }
+  }
+ ]
 }
