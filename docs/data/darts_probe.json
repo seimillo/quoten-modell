@@ -1,0 +1,3780 @@
+{
+ "time": "2026-12-12T16:11:19.976186+00:00",
+ "oddsapi_darts": [],
+ "oddspapi": {
+  "tournaments": [
+   {
+    "tournamentId": 592,
+    "tournamentSlug": "european-championship",
+    "tournamentName": "European Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 597,
+    "tournamentSlug": "grand-slam-of-darts",
+    "tournamentName": "Grand Slam of Darts",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 616,
+    "tournamentSlug": "pdc-world-championship",
+    "tournamentName": "PDC World Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 123,
+    "upcomingFixtures": 4,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 631,
+    "tournamentSlug": "pdc-players-championship",
+    "tournamentName": "PDC Players Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 670,
+    "tournamentSlug": "uk-open",
+    "tournamentName": "UK Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 689,
+    "tournamentSlug": "world-matchplay",
+    "tournamentName": "World Matchplay",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 751,
+    "tournamentSlug": "world-grand-prix",
+    "tournamentName": "World Grand Prix",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 774,
+    "tournamentSlug": "niu",
+    "tournamentName": "NIU",
+    "categorySlug": "england",
+    "categoryName": "England",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 1548,
+    "tournamentSlug": "world-masters",
+    "tournamentName": "World Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 1556,
+    "tournamentSlug": "pdc-players-championship-1556",
+    "tournamentName": "PDC Players Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 1744,
+    "tournamentSlug": "world-cup-of-darts",
+    "tournamentName": "World Cup of Darts",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 2167,
+    "tournamentSlug": "niu",
+    "tournamentName": "N.I.U",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 2169,
+    "tournamentSlug": "niu-2169",
+    "tournamentName": "N.I.U",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 16344,
+    "tournamentSlug": "north-american-darts-championship",
+    "tournamentName": "North American Darts Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24407,
+    "tournamentSlug": "pdc-european-tour-german-darts-open",
+    "tournamentName": "PDC European Tour - German Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24409,
+    "tournamentSlug": "pdc-european-tour-german-darts-grand-prix",
+    "tournamentName": "PDC European Tour - German Darts Grand Prix",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24411,
+    "tournamentSlug": "pdc-european-tour-european-darts-open",
+    "tournamentName": "PDC European Tour - European Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24413,
+    "tournamentSlug": "pdc-european-tour-austrian-darts-open",
+    "tournamentName": "PDC European Tour - Austrian Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24415,
+    "tournamentSlug": "pdc-european-tour-european-darts-grand-prix",
+    "tournamentName": "PDC European Tour - European Darts Grand Prix",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24425,
+    "tournamentSlug": "pdc-european-tour-german-darts-championship",
+    "tournamentName": "PDC European Tour - German Darts Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24427,
+    "tournamentSlug": "pdc-european-tour-dutch-darts-championship",
+    "tournamentName": "PDC European Tour - Dutch Darts Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24429,
+    "tournamentSlug": "pdc-european-tour-international-darts-open",
+    "tournamentName": "PDC European Tour - International Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24431,
+    "tournamentSlug": "pdc-european-tour-european-darts-trophy",
+    "tournamentName": "PDC European Tour - European Darts Trophy",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24900,
+    "tournamentSlug": "niu-24900",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24902,
+    "tournamentSlug": "niu-24902",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24904,
+    "tournamentSlug": "niu-24904",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24906,
+    "tournamentSlug": "niu-24906",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24908,
+    "tournamentSlug": "niu-24908",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24910,
+    "tournamentSlug": "niu-24910",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24912,
+    "tournamentSlug": "niu-24912",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24914,
+    "tournamentSlug": "niu-24914",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24918,
+    "tournamentSlug": "niu-24918",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24920,
+    "tournamentSlug": "niu-24920",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 24922,
+    "tournamentSlug": "niu-24922",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 25469,
+    "tournamentSlug": "pdc-world-series-of-darts-us-darts-masters",
+    "tournamentName": "PDC World Series of Darts - US Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 26750,
+    "tournamentSlug": "pdc-world-series-of-darts-finals",
+    "tournamentName": "PDC World Series of Darts - Finals",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 27230,
+    "tournamentSlug": "premier-league",
+    "tournamentName": "Premier League",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 27729,
+    "tournamentSlug": "pdc-european-tour-czech-darts-open",
+    "tournamentName": "PDC European Tour - Czech Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 29334,
+    "tournamentSlug": "pdc-world-series-of-darts-new-zealand-darts-masters",
+    "tournamentName": "PDC World Series of Darts - New Zealand Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 31615,
+    "tournamentSlug": "pdc-european-tour-hungarian-darts-trophy",
+    "tournamentName": "PDC European Tour - Hungarian Darts Trophy",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 31619,
+    "tournamentSlug": "pdc-european-tour-belgian-darts-open",
+    "tournamentName": "PDC European Tour - Belgian Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 31697,
+    "tournamentSlug": "pdc-world-series-of-darts-nordic-darts-masters",
+    "tournamentName": "PDC World Series of Darts - Nordic Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 33994,
+    "tournamentSlug": "modus-super-series",
+    "tournamentName": "Modus Super Series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 54,
+    "upcomingFixtures": 25,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 35933,
+    "tournamentSlug": "wdf-world-championship",
+    "tournamentName": "WDF World Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 35935,
+    "tournamentSlug": "wdf-world-championship-women",
+    "tournamentName": "WDF World Championship, Women",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 36045,
+    "tournamentSlug": "world-seniors-darts-championship",
+    "tournamentName": "World Seniors Darts Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 36383,
+    "tournamentSlug": "pdc-european-tour-belgian-darts-open-36383",
+    "tournamentName": "PDC European Tour  Belgian Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 36901,
+    "tournamentSlug": "world-seniors-darts-masters",
+    "tournamentName": "World Seniors Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 37129,
+    "tournamentSlug": "pdc-world-series-of-darts-dutch-darts-masters",
+    "tournamentName": "PDC World Series of Darts - Dutch Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 37191,
+    "tournamentSlug": "womens-world-matchplay",
+    "tournamentName": "Women's World Matchplay",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 38051,
+    "tournamentSlug": "pdc-world-series-of-darts-bahrain-darts-masters",
+    "tournamentName": "PDC World Series of Darts - Bahrain Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 38119,
+    "tournamentSlug": "world-youth-championship-final",
+    "tournamentName": "World Youth Championship Final",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 38121,
+    "tournamentSlug": "pdc-european-tour-baltic-sea-darts-open",
+    "tournamentName": "PDC European Tour - Baltic Sea Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 38457,
+    "tournamentSlug": "super-league-darts-germany",
+    "tournamentName": "Super League Darts Germany",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 39527,
+    "tournamentSlug": "pdc-world-series-of-darts-poland-darts-masters",
+    "tournamentName": "PDC World Series of Darts - Poland Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 39559,
+    "tournamentSlug": "european-tour-4-german-darts-grand-prix",
+    "tournamentName": "European Tour 4 - German Darts Grand Prix",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 39647,
+    "tournamentSlug": "european-tour-5-austrian-darts-open",
+    "tournamentName": "European Tour 5 - Austrian Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 39685,
+    "tournamentSlug": "european-team-championship",
+    "tournamentName": "European Team Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 41170,
+    "tournamentSlug": "niu-41170",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 41280,
+    "tournamentSlug": "pdc-european-tour-flanders-darts-trophy",
+    "tournamentName": "PDC European Tour - Flanders Darts Trophy",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 41282,
+    "tournamentSlug": "pdc-european-tour-swiss-darts-trophy",
+    "tournamentName": "PDC European Tour - Swiss Darts Trophy",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 41889,
+    "tournamentSlug": "pdc-world-series-of-darts-australian-darts-masters",
+    "tournamentName": "PDC World Series of Darts - Australian Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 45351,
+    "tournamentSlug": "adc-global-championship",
+    "tournamentName": "ADC Global Championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 49079,
+    "tournamentSlug": "pdc-european-tour-poland-darts-open",
+    "tournamentName": "PDC European Tour - Poland Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 49081,
+    "tournamentSlug": "pdc-european-tour-slovak-darts-open",
+    "tournamentName": "PDC European Tour - Slovak Darts Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 49083,
+    "tournamentSlug": "saudi-arabia-darts-masters",
+    "tournamentName": "Saudi Arabia Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 53516,
+    "tournamentSlug": "european-tour-grand-prix-de-france",
+    "tournamentName": "European Tour - Grand Prix de France",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 53518,
+    "tournamentSlug": "european-open",
+    "tournamentName": "European Open",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 53522,
+    "tournamentSlug": "adc-winmau-championship-grand-final",
+    "tournamentName": "ADC Winmau Championship Grand Final",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 53524,
+    "tournamentSlug": "wadc-tour-finals",
+    "tournamentName": "WADC Tour Finals",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 53584,
+    "tournamentSlug": "anz-premier-league",
+    "tournamentName": "ANZ Premier League",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 54168,
+    "tournamentSlug": "adc-undisputed-champion-of-champions",
+    "tournamentName": "ADC Undisputed Champion of Champions",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 54184,
+    "tournamentSlug": "danish-darts-masters",
+    "tournamentName": "Danish Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 54332,
+    "tournamentSlug": "modus-super-series-seniors-showdown",
+    "tournamentName": "NIU",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   },
+   {
+    "tournamentId": 54398,
+    "tournamentSlug": "pdc-world-series-of-darts-swedish-darts-masters",
+    "tournamentName": "PDC World Series of Darts – Swedish Darts Masters",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "futureFixtures": 0,
+    "upcomingFixtures": 0,
+    "liveFixtures": 0
+   }
+  ],
+  "markets_n": 50,
+  "markets": [
+   {
+    "marketId": 191,
+    "marketName": "Winner",
+    "marketType": "moneyline",
+    "handicap": 0.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      191,
+      "1"
+     ],
+     [
+      192,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 193,
+    "marketName": "Most 180s",
+    "marketType": "moneyline-180s",
+    "handicap": 0.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      193,
+      "1"
+     ],
+     [
+      194,
+      "X"
+     ],
+     [
+      195,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 196,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 3.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      196,
+      "Over"
+     ],
+     [
+      197,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 198,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 4.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      198,
+      "Over"
+     ],
+     [
+      199,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1910,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 4.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1910,
+      "Over"
+     ],
+     [
+      1911,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1912,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 5.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1912,
+      "Over"
+     ],
+     [
+      1913,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1914,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 5.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1914,
+      "Over"
+     ],
+     [
+      1915,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1916,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 6.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1916,
+      "Over"
+     ],
+     [
+      1917,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1918,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 6.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1918,
+      "Over"
+     ],
+     [
+      1919,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1920,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 7.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1920,
+      "Over"
+     ],
+     [
+      1921,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1922,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 7.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1922,
+      "Over"
+     ],
+     [
+      1923,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1924,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 8.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1924,
+      "Over"
+     ],
+     [
+      1925,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1926,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 8.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1926,
+      "Over"
+     ],
+     [
+      1927,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1928,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 9.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1928,
+      "Over"
+     ],
+     [
+      1929,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1930,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 9.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1930,
+      "Over"
+     ],
+     [
+      1931,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1932,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 10.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1932,
+      "Over"
+     ],
+     [
+      1933,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1934,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 10.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1934,
+      "Over"
+     ],
+     [
+      1935,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1936,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 11.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1936,
+      "Over"
+     ],
+     [
+      1937,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1938,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 11.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1938,
+      "Over"
+     ],
+     [
+      1939,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1940,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 12.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1940,
+      "Over"
+     ],
+     [
+      1941,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1942,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 12.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1942,
+      "Over"
+     ],
+     [
+      1943,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1944,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 13.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1944,
+      "Over"
+     ],
+     [
+      1945,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1946,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 13.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1946,
+      "Over"
+     ],
+     [
+      1947,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1948,
+    "marketName": "Total Legs",
+    "marketType": "totals",
+    "handicap": 14.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1948,
+      "Over"
+     ],
+     [
+      1949,
+      "Under"
+     ]
+    ]
+   },
+   {
+    "marketId": 1950,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -6.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1950,
+      "1"
+     ],
+     [
+      1951,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1952,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -5.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1952,
+      "1"
+     ],
+     [
+      1953,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1954,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -5.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1954,
+      "1"
+     ],
+     [
+      1955,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1956,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -4.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1956,
+      "1"
+     ],
+     [
+      1957,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1958,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -4.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1958,
+      "1"
+     ],
+     [
+      1959,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1960,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -3.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1960,
+      "1"
+     ],
+     [
+      1961,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1962,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -3.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1962,
+      "1"
+     ],
+     [
+      1963,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1964,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -2.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1964,
+      "1"
+     ],
+     [
+      1965,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1966,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -2.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1966,
+      "1"
+     ],
+     [
+      1967,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1968,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -1.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1968,
+      "1"
+     ],
+     [
+      1969,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1970,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -1.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1970,
+      "1"
+     ],
+     [
+      1971,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1972,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": -0.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1972,
+      "1"
+     ],
+     [
+      1973,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1974,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 0.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1974,
+      "1"
+     ],
+     [
+      1975,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1976,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 0.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1976,
+      "1"
+     ],
+     [
+      1977,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1978,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 1.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1978,
+      "1"
+     ],
+     [
+      1979,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1980,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 1.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1980,
+      "1"
+     ],
+     [
+      1981,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1982,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 2.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1982,
+      "1"
+     ],
+     [
+      1983,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1984,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 2.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1984,
+      "1"
+     ],
+     [
+      1985,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1986,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 3.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1986,
+      "1"
+     ],
+     [
+      1987,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1988,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 3.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1988,
+      "1"
+     ],
+     [
+      1989,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1990,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 4.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1990,
+      "1"
+     ],
+     [
+      1991,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1992,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 4.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1992,
+      "1"
+     ],
+     [
+      1993,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1994,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 5.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1994,
+      "1"
+     ],
+     [
+      1995,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1996,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 5.5,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1996,
+      "1"
+     ],
+     [
+      1997,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 1998,
+    "marketName": "Leg Handicap",
+    "marketType": "spreads",
+    "handicap": 6.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      1998,
+      "1"
+     ],
+     [
+      1999,
+      "2"
+     ]
+    ]
+   },
+   {
+    "marketId": 19100,
+    "marketName": "Odd Even",
+    "marketType": "oddeven",
+    "handicap": 0.0,
+    "period": "result",
+    "playerProp": false,
+    "outcomes": [
+     [
+      19100,
+      "Odd"
+     ],
+     [
+      19101,
+      "Even"
+     ]
+    ]
+   }
+  ],
+  "fixtures_n": 142,
+  "fixtures": [
+   {
+    "fixtureId": "id1900061677222416",
+    "participant1Id": 431329,
+    "participant2Id": 1136743,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T19:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222416,
+     "mollybetId": "2026-12-12,10035247,10069428",
+     "opticoddsId": "20261212F53CC055",
+     "lsportsId": 21094637,
+     "txoddsId": null,
+     "sofascoreId": 17642403,
+     "betgeniusId": 14758438,
+     "flashscoreId": "QcT8r1og",
+     "pinnacleId": 1641795137,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Kuivenhoven, Maik",
+    "participant1ShortName": "Kuivenhoven, Maik",
+    "participant1Abbr": "KUI",
+    "participant2Name": "Sevada, Adam",
+    "participant2ShortName": "Sevada, Adam",
+    "participant2Abbr": "SEV",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1903399477684952",
+    "participant1Id": 1303248,
+    "participant2Id": 1409930,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T19:50:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T13:02:29.949Z",
+    "externalProviders": {
+     "betradarId": 77684952,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21237484,
+     "txoddsId": null,
+     "sofascoreId": 17739629,
+     "betgeniusId": 14812556,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Lawrie, Mitchell",
+    "participant1ShortName": "Lawrie, Mitchell",
+    "participant1Abbr": "LAW",
+    "participant2Name": "Meeks, Zachary",
+    "participant2ShortName": "Meeks, Zachary",
+    "participant2Abbr": "MEE",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1900061677222440",
+    "participant1Id": 548333,
+    "participant2Id": 26283,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T20:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T14:54:38.635Z",
+    "externalProviders": {
+     "betradarId": 77222440,
+     "mollybetId": "2026-12-12,10035346,10070138",
+     "opticoddsId": "2026121218FDCFE9",
+     "lsportsId": 21094603,
+     "txoddsId": null,
+     "sofascoreId": 17642415,
+     "betgeniusId": 14758474,
+     "flashscoreId": "AoLov1Cc",
+     "pinnacleId": 1641795156,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Zonneveld, Niels",
+    "participant1ShortName": "Zonneveld, Niels",
+    "participant1Abbr": "ZON",
+    "participant2Name": "Mawson, Gary",
+    "participant2ShortName": "Mawson, Gary",
+    "participant2Abbr": "MAW",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1903399477684954",
+    "participant1Id": 1040865,
+    "participant2Id": 1150667,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T20:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T13:02:29.949Z",
+    "externalProviders": {
+     "betradarId": 77684954,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21237479,
+     "txoddsId": null,
+     "sofascoreId": 17739630,
+     "betgeniusId": 14812557,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Jackson, Sam",
+    "participant1ShortName": "Jackson, Sam",
+    "participant1Abbr": "JAC",
+    "participant2Name": "Branley, Ryan",
+    "participant2ShortName": "Branley, Ryan",
+    "participant2Abbr": "BRA",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477684956",
+    "participant1Id": 1409930,
+    "participant2Id": 1392482,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T20:35:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T13:02:29.950Z",
+    "externalProviders": {
+     "betradarId": 77684956,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21237541,
+     "txoddsId": null,
+     "sofascoreId": 17739631,
+     "betgeniusId": 14812558,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Meeks, Zachary",
+    "participant1ShortName": "Meeks, Zachary",
+    "participant1Abbr": "MEE",
+    "participant2Name": "Cook, Lewis",
+    "participant2ShortName": "Cook, Lewis",
+    "participant2Abbr": "COO",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477684958",
+    "participant1Id": 1150667,
+    "participant2Id": 957605,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T20:55:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T13:02:29.950Z",
+    "externalProviders": {
+     "betradarId": 77684958,
+     "mollybetId": null,
+     "opticoddsId": "202612120757FB25",
+     "lsportsId": 21236919,
+     "txoddsId": null,
+     "sofascoreId": 17739632,
+     "betgeniusId": 14812559,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Branley, Ryan",
+    "participant1ShortName": "Branley, Ryan",
+    "participant1Abbr": "BRA",
+    "participant2Name": "Hopkins, Connor",
+    "participant2ShortName": "Hopkins, Connor",
+    "participant2Abbr": "HOP",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1900061677222428",
+    "participant1Id": 26110,
+    "participant2Id": 320253,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T21:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222428,
+     "mollybetId": "2026-12-12,10035420,10057508",
+     "opticoddsId": "202612126C31F0F6",
+     "lsportsId": 21094541,
+     "txoddsId": null,
+     "sofascoreId": 17642409,
+     "betgeniusId": 14758467,
+     "flashscoreId": "MmuxZmEd",
+     "pinnacleId": 1641797891,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Wade, James",
+    "participant1ShortName": "Wade, James",
+    "participant1Abbr": "WAD",
+    "participant2Name": "Greaves, Beau",
+    "participant2ShortName": "Greaves, Beau",
+    "participant2Abbr": "GRE",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1903399477684960",
+    "participant1Id": 1392482,
+    "participant2Id": 1303248,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T21:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T13:02:29.951Z",
+    "externalProviders": {
+     "betradarId": 77684960,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21236922,
+     "txoddsId": null,
+     "sofascoreId": 17739633,
+     "betgeniusId": 14812560,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Cook, Lewis",
+    "participant1ShortName": "Cook, Lewis",
+    "participant1Abbr": "COO",
+    "participant2Name": "Lawrie, Mitchell",
+    "participant2ShortName": "Lawrie, Mitchell",
+    "participant2Abbr": "LAW",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477684962",
+    "participant1Id": 957605,
+    "participant2Id": 1040865,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T21:35:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T13:15:23.723Z",
+    "externalProviders": {
+     "betradarId": 77684962,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21237787,
+     "txoddsId": null,
+     "sofascoreId": 17739634,
+     "betgeniusId": 14812561,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Hopkins, Connor",
+    "participant1ShortName": "Hopkins, Connor",
+    "participant1Abbr": "HOP",
+    "participant2Name": "Jackson, Sam",
+    "participant2ShortName": "Jackson, Sam",
+    "participant2Abbr": "JAC",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477684964",
+    "participant1Id": 1062344,
+    "participant2Id": 1062346,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": false,
+    "startTime": "2026-12-12T22:05:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-09T21:02:18.225Z",
+    "externalProviders": {
+     "betradarId": 77684964,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": null,
+     "txoddsId": null,
+     "sofascoreId": null,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Winner Group 1",
+    "participant1ShortName": "Winner Group 1",
+    "participant1Abbr": "WIN",
+    "participant2Name": "Runner Up Group 2",
+    "participant2ShortName": "Runner Up Group 2",
+    "participant2Abbr": "RUN",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1900061677222430",
+    "participant1Id": 286203,
+    "participant2Id": 519914,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T22:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-11T20:35:28.392Z",
+    "externalProviders": {
+     "betradarId": 77222430,
+     "mollybetId": "2026-12-12,10035537,10103200",
+     "opticoddsId": "20261212BA813442",
+     "lsportsId": 21094631,
+     "txoddsId": null,
+     "sofascoreId": 17642410,
+     "betgeniusId": 14758419,
+     "flashscoreId": "SpSNdi63",
+     "pinnacleId": 1641795279,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Clemens, Gabriel",
+    "participant1ShortName": "Clemens, Gabriel",
+    "participant1Abbr": "CLE",
+    "participant2Name": "Cuming, Mal",
+    "participant2ShortName": "Cuming, Mal",
+    "participant2Abbr": "CUM",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1903399477684966",
+    "participant1Id": 1062352,
+    "participant2Id": 1062348,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": false,
+    "startTime": "2026-12-12T22:30:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-09T21:02:18.225Z",
+    "externalProviders": {
+     "betradarId": 77684966,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": null,
+     "txoddsId": null,
+     "sofascoreId": null,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Winner Group 2",
+    "participant1ShortName": "Winner Group 2",
+    "participant1Abbr": "WIN",
+    "participant2Name": "Runner Up Group 1",
+    "participant2ShortName": "Runner Up Group 1",
+    "participant2Abbr": "RUN",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477684968",
+    "participant1Id": 1283727,
+    "participant2Id": 1283729,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": null,
+    "statusId": 0,
+    "hasOdds": false,
+    "startTime": "2026-12-12T23:00:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-09T21:02:18.225Z",
+    "externalProviders": {
+     "betradarId": 77684968,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": null,
+     "txoddsId": null,
+     "sofascoreId": null,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Semi Final Winner 1",
+    "participant1ShortName": "Semi Final Winner 1",
+    "participant1Abbr": "SEM",
+    "participant2Name": "Semi Final Winner 2",
+    "participant2ShortName": "Semi Final Winner 2",
+    "participant2Abbr": "SEM",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1900061677222422",
+    "participant1Id": 51766,
+    "participant2Id": 1414068,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T12:45:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-11T20:35:28.391Z",
+    "externalProviders": {
+     "betradarId": 77222422,
+     "mollybetId": "2026-12-13,10035505,10110468",
+     "opticoddsId": "20261213A64502B6",
+     "lsportsId": 21103083,
+     "txoddsId": null,
+     "sofascoreId": 17642406,
+     "betgeniusId": 14758470,
+     "flashscoreId": "IijbtWLM",
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "White, Ian",
+    "participant1ShortName": "White, Ian",
+    "participant1Abbr": "WHI",
+    "participant2Name": "Cheng, Kam Weng",
+    "participant2ShortName": "Cheng, Kam Weng",
+    "participant2Abbr": "CHE",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222434",
+    "participant1Id": 590379,
+    "participant2Id": 1150765,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T13:45:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-11T20:35:28.393Z",
+    "externalProviders": {
+     "betradarId": 77222434,
+     "mollybetId": "2026-12-13,10057483,10062016",
+     "opticoddsId": "2026121312E70BD3",
+     "lsportsId": 21094642,
+     "txoddsId": null,
+     "sofascoreId": 17642412,
+     "betgeniusId": 14758454,
+     "flashscoreId": "CzcdMAUj",
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Scutt, Connor",
+    "participant1ShortName": "Scutt, Connor",
+    "participant1Abbr": "SCU",
+    "participant2Name": "Wilson, Carl",
+    "participant2ShortName": "Wilson, Carl",
+    "participant2Abbr": "WIL",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222474",
+    "participant1Id": 51537,
+    "participant2Id": 761322,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T14:45:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222474,
+     "mollybetId": "2026-12-13,10037649,10066767",
+     "opticoddsId": "20261213F0AFC5CE",
+     "lsportsId": 21094610,
+     "txoddsId": null,
+     "sofascoreId": 17642432,
+     "betgeniusId": 14758429,
+     "flashscoreId": "vo31bPb5",
+     "pinnacleId": 1641819770,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Gilding, Andrew",
+    "participant1ShortName": "Gilding, Andrew",
+    "participant1Abbr": "GIL",
+    "participant2Name": "Lee, Lok Yin",
+    "participant2ShortName": "Lee, Lok Yin",
+    "participant2Abbr": "LEE",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222420",
+    "participant1Id": 143410,
+    "participant2Id": 256299,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T15:45:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222420,
+     "mollybetId": "2026-12-13,10035258,10062141",
+     "opticoddsId": "20261213448FDB3B",
+     "lsportsId": 21094556,
+     "txoddsId": null,
+     "sofascoreId": 17642405,
+     "betgeniusId": 14758424,
+     "flashscoreId": "ARnjrhiA",
+     "pinnacleId": 1641834723,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Dobey, Chris",
+    "participant1ShortName": "Dobey, Chris",
+    "participant1Abbr": "DOB",
+    "participant2Name": "Dekker, Cor",
+    "participant2ShortName": "Dekker, Cor",
+    "participant2Abbr": "DEK",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222442",
+    "participant1Id": 132040,
+    "participant2Id": 969801,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T19:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222442,
+     "mollybetId": "2026-12-13,10035357,10057480",
+     "opticoddsId": "202612136A7C1F41",
+     "lsportsId": 21094643,
+     "txoddsId": null,
+     "sofascoreId": 17642416,
+     "betgeniusId": 14763994,
+     "flashscoreId": "z7y1zJBM",
+     "pinnacleId": 1641840956,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Razma, Madars",
+    "participant1ShortName": "Razma, Madars",
+    "participant1Abbr": "RAZ",
+    "participant2Name": "Nebrida, Paolo",
+    "participant2ShortName": "Nebrida, Paolo",
+    "participant2Abbr": "NEB",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222438",
+    "participant1Id": 572935,
+    "participant2Id": 385616,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T20:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-11T20:35:28.394Z",
+    "externalProviders": {
+     "betradarId": 77222438,
+     "mollybetId": "2026-12-13,10037638,10068319",
+     "opticoddsId": "20261213D0792765",
+     "lsportsId": 21094602,
+     "txoddsId": null,
+     "sofascoreId": 17642413,
+     "betgeniusId": 14763995,
+     "flashscoreId": "6kSWUdZq",
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Wenig, Lukas",
+    "participant1ShortName": "Wenig, Lukas",
+    "participant1Abbr": "WEN",
+    "participant2Name": "Pruim, Vicky",
+    "participant2ShortName": "Pruim, Vicky",
+    "participant2Abbr": "PRU",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222478",
+    "participant1Id": 590369,
+    "participant2Id": 1364894,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T21:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222478,
+     "mollybetId": "2026-12-13,10057493,10100154",
+     "opticoddsId": "202612132FB8D8AA",
+     "lsportsId": 21094609,
+     "txoddsId": null,
+     "sofascoreId": 17642434,
+     "betgeniusId": 14763996,
+     "flashscoreId": "rFcYCODb",
+     "pinnacleId": 1641839356,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "van Veen, Gian",
+    "participant1ShortName": "van Veen, Gian",
+    "participant1Abbr": "VAN",
+    "participant2Name": "Krueger, Fred",
+    "participant2ShortName": "Krueger, Fred",
+    "participant2Abbr": "KRU",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222498",
+    "participant1Id": 26272,
+    "participant2Id": 590305,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-13T22:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222498,
+     "mollybetId": "2026-12-13,10035443,10059070",
+     "opticoddsId": "202612132FC38775",
+     "lsportsId": 21094620,
+     "txoddsId": null,
+     "sofascoreId": 17642445,
+     "betgeniusId": 14758411,
+     "flashscoreId": "vqvMNuSG",
+     "pinnacleId": 1641840983,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Anderson, Gary",
+    "participant1ShortName": "Anderson, Gary",
+    "participant1Abbr": "AND",
+    "participant2Name": "van der Velde, Jurjen",
+    "participant2ShortName": "van der Velde, Jurjen",
+    "participant2Abbr": "VAN",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1903399477708884",
+    "participant1Id": 62050,
+    "participant2Id": 1205593,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T09:40:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.422Z",
+    "externalProviders": {
+     "betradarId": 77708884,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238855,
+     "txoddsId": null,
+     "sofascoreId": 17753302,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Gulliver, Trina",
+    "participant1ShortName": "Gulliver, Trina",
+    "participant1Abbr": "GUL",
+    "participant2Name": "Clarke, Steph",
+    "participant2ShortName": "Clarke, Steph",
+    "participant2Abbr": "CLA",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708886",
+    "participant1Id": 1303254,
+    "participant2Id": 1137351,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T10:00:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.423Z",
+    "externalProviders": {
+     "betradarId": 77708886,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238854,
+     "txoddsId": null,
+     "sofascoreId": 17753303,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Feiertag, Tracy",
+    "participant1ShortName": "Feiertag, Tracy",
+    "participant1Abbr": "FEI",
+    "participant2Name": "Viinikainen, Kirsi",
+    "participant2ShortName": "Viinikainen, Kirsi",
+    "participant2Abbr": "VII",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708888",
+    "participant1Id": 862095,
+    "participant2Id": 443390,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T10:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.424Z",
+    "externalProviders": {
+     "betradarId": 77708888,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238860,
+     "txoddsId": null,
+     "sofascoreId": 17753304,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Hyde, Lorraine",
+    "participant1ShortName": "Hyde, Lorraine",
+    "participant1Abbr": "HYD",
+    "participant2Name": "O'Sullivan, Rhian",
+    "participant2ShortName": "O'Sullivan, Rhian",
+    "participant2Abbr": "O'S",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708890",
+    "participant1Id": 1205593,
+    "participant2Id": 1303254,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T10:35:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.432Z",
+    "externalProviders": {
+     "betradarId": 77708890,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238862,
+     "txoddsId": null,
+     "sofascoreId": 17753305,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Clarke, Steph",
+    "participant1ShortName": "Clarke, Steph",
+    "participant1Abbr": "CLA",
+    "participant2Name": "Feiertag, Tracy",
+    "participant2ShortName": "Feiertag, Tracy",
+    "participant2Abbr": "FEI",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708892",
+    "participant1Id": 443390,
+    "participant2Id": 62050,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T10:50:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.425Z",
+    "externalProviders": {
+     "betradarId": 77708892,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238871,
+     "txoddsId": null,
+     "sofascoreId": 17753306,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "O'Sullivan, Rhian",
+    "participant1ShortName": "O'Sullivan, Rhian",
+    "participant1Abbr": "O'S",
+    "participant2Name": "Gulliver, Trina",
+    "participant2ShortName": "Gulliver, Trina",
+    "participant2Abbr": "GUL",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708894",
+    "participant1Id": 1137351,
+    "participant2Id": 862095,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T11:10:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.426Z",
+    "externalProviders": {
+     "betradarId": 77708894,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238870,
+     "txoddsId": null,
+     "sofascoreId": 17753307,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Viinikainen, Kirsi",
+    "participant1ShortName": "Viinikainen, Kirsi",
+    "participant1Abbr": "VII",
+    "participant2Name": "Hyde, Lorraine",
+    "participant2ShortName": "Hyde, Lorraine",
+    "participant2Abbr": "HYD",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708896",
+    "participant1Id": 1205593,
+    "participant2Id": 443390,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T11:25:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.427Z",
+    "externalProviders": {
+     "betradarId": 77708896,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238873,
+     "txoddsId": null,
+     "sofascoreId": 17753308,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Clarke, Steph",
+    "participant1ShortName": "Clarke, Steph",
+    "participant1Abbr": "CLA",
+    "participant2Name": "O'Sullivan, Rhian",
+    "participant2ShortName": "O'Sullivan, Rhian",
+    "participant2Abbr": "O'S",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708898",
+    "participant1Id": 1303254,
+    "participant2Id": 862095,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T11:45:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.429Z",
+    "externalProviders": {
+     "betradarId": 77708898,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238874,
+     "txoddsId": null,
+     "sofascoreId": 17753292,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Feiertag, Tracy",
+    "participant1ShortName": "Feiertag, Tracy",
+    "participant1Abbr": "FEI",
+    "participant2Name": "Hyde, Lorraine",
+    "participant2ShortName": "Hyde, Lorraine",
+    "participant2Abbr": "HYD",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708902",
+    "participant1Id": 62050,
+    "participant2Id": 1137351,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T12:00:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.429Z",
+    "externalProviders": {
+     "betradarId": 77708902,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238876,
+     "txoddsId": null,
+     "sofascoreId": 17753293,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Gulliver, Trina",
+    "participant1ShortName": "Gulliver, Trina",
+    "participant1Abbr": "GUL",
+    "participant2Name": "Viinikainen, Kirsi",
+    "participant2ShortName": "Viinikainen, Kirsi",
+    "participant2Abbr": "VII",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708904",
+    "participant1Id": 443390,
+    "participant2Id": 1303254,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T12:20:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.429Z",
+    "externalProviders": {
+     "betradarId": 77708904,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238877,
+     "txoddsId": null,
+     "sofascoreId": 17753294,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "O'Sullivan, Rhian",
+    "participant1ShortName": "O'Sullivan, Rhian",
+    "participant1Abbr": "O'S",
+    "participant2Name": "Feiertag, Tracy",
+    "participant2ShortName": "Feiertag, Tracy",
+    "participant2Abbr": "FEI",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708906",
+    "participant1Id": 1137351,
+    "participant2Id": 1205593,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T12:35:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.430Z",
+    "externalProviders": {
+     "betradarId": 77708906,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238875,
+     "txoddsId": null,
+     "sofascoreId": 17753295,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Viinikainen, Kirsi",
+    "participant1ShortName": "Viinikainen, Kirsi",
+    "participant1Abbr": "VII",
+    "participant2Name": "Clarke, Steph",
+    "participant2ShortName": "Clarke, Steph",
+    "participant2Abbr": "CLA",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708908",
+    "participant1Id": 862095,
+    "participant2Id": 62050,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T12:55:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.430Z",
+    "externalProviders": {
+     "betradarId": 77708908,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238883,
+     "txoddsId": null,
+     "sofascoreId": 17753296,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Hyde, Lorraine",
+    "participant1ShortName": "Hyde, Lorraine",
+    "participant1Abbr": "HYD",
+    "participant2Name": "Gulliver, Trina",
+    "participant2ShortName": "Gulliver, Trina",
+    "participant2Abbr": "GUL",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708910",
+    "participant1Id": 1137351,
+    "participant2Id": 443390,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T13:10:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.431Z",
+    "externalProviders": {
+     "betradarId": 77708910,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238884,
+     "txoddsId": null,
+     "sofascoreId": 17753297,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Viinikainen, Kirsi",
+    "participant1ShortName": "Viinikainen, Kirsi",
+    "participant1Abbr": "VII",
+    "participant2Name": "O'Sullivan, Rhian",
+    "participant2ShortName": "O'Sullivan, Rhian",
+    "participant2Abbr": "O'S",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708912",
+    "participant1Id": 62050,
+    "participant2Id": 1303254,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T13:30:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T15:32:47.432Z",
+    "externalProviders": {
+     "betradarId": 77708912,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": 21238885,
+     "txoddsId": null,
+     "sofascoreId": 17753298,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Gulliver, Trina",
+    "participant1ShortName": "Gulliver, Trina",
+    "participant1Abbr": "GUL",
+    "participant2Name": "Feiertag, Tracy",
+    "participant2ShortName": "Feiertag, Tracy",
+    "participant2Abbr": "FEI",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1903399477708914",
+    "participant1Id": 1205593,
+    "participant2Id": 862095,
+    "sportId": 19,
+    "tournamentId": 33994,
+    "seasonId": 137526,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T13:50:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-11T12:02:04.553Z",
+    "externalProviders": {
+     "betradarId": 77708914,
+     "mollybetId": null,
+     "opticoddsId": null,
+     "lsportsId": null,
+     "txoddsId": null,
+     "sofascoreId": 17753300,
+     "betgeniusId": null,
+     "flashscoreId": null,
+     "pinnacleId": null,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Clarke, Steph",
+    "participant1ShortName": "Clarke, Steph",
+    "participant1Abbr": "CLA",
+    "participant2Name": "Hyde, Lorraine",
+    "participant2ShortName": "Hyde, Lorraine",
+    "participant2Abbr": "HYD",
+    "sportName": "Darts",
+    "tournamentSlug": "modus-super-series",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "Modus Super Series"
+   },
+   {
+    "fixtureId": "id1900061677222476",
+    "participant1Id": 53501,
+    "participant2Id": 39340,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T19:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222476,
+     "mollybetId": "2026-12-14,10035239,10057608",
+     "opticoddsId": "20261214A0D92A31",
+     "lsportsId": 21094655,
+     "txoddsId": null,
+     "sofascoreId": 17642433,
+     "betgeniusId": 14758436,
+     "flashscoreId": "6X4g0oUh",
+     "pinnacleId": 1641869981,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Huybrechts, Kim",
+    "participant1ShortName": "Huybrechts, Kim",
+    "participant1Abbr": "HUY",
+    "participant2Name": "Muramatsu, Haruki",
+    "participant2ShortName": "Muramatsu, Haruki",
+    "participant2Abbr": "MUR",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222386",
+    "participant1Id": 245555,
+    "participant2Id": 616764,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T20:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-11T20:35:28.387Z",
+    "externalProviders": {
+     "betradarId": 77222386,
+     "mollybetId": "2026-12-14,10035495,10059234",
+     "opticoddsId": "202612147528EF8E",
+     "lsportsId": 21094555,
+     "txoddsId": null,
+     "sofascoreId": 17642387,
+     "betgeniusId": 14763999,
+     "flashscoreId": "QyC0gwH8",
+     "pinnacleId": 1641855836,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Cross, Rob",
+    "participant1ShortName": "Cross, Rob",
+    "participant1Abbr": "CRO",
+    "participant2Name": "Coulson, Derek",
+    "participant2ShortName": "Coulson, Derek",
+    "participant2Abbr": "COU",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222494",
+    "participant1Id": 68642,
+    "participant2Id": 348040,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T21:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "externalProviders": {
+     "betradarId": 77222494,
+     "mollybetId": "2026-12-14,10035348,10037683",
+     "opticoddsId": "202612142A9962AE",
+     "lsportsId": 21094616,
+     "txoddsId": null,
+     "sofascoreId": 17642442,
+     "betgeniusId": 14764000,
+     "flashscoreId": "2gwgxusA",
+     "pinnacleId": 1641876597,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Smith, Ross",
+    "participant1ShortName": "Smith, Ross",
+    "participant1Abbr": "SMI",
+    "participant2Name": "Rodriguez, Rusty-Jake",
+    "participant2ShortName": "Rodriguez, Rusty-Jake",
+    "participant2Abbr": "RODR",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   },
+   {
+    "fixtureId": "id1900061677222500",
+    "participant1Id": 35936,
+    "participant2Id": 1272928,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-14T22:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-11T20:35:28.398Z",
+    "externalProviders": {
+     "betradarId": 77222500,
+     "mollybetId": "2026-12-14,10035256,10084731",
+     "opticoddsId": "202612141F45D8D0",
+     "lsportsId": 21094660,
+     "txoddsId": null,
+     "sofascoreId": 17642446,
+     "betgeniusId": 14758457,
+     "flashscoreId": "ruTaGcKj",
+     "pinnacleId": 1641876600,
+     "oddinId": null
+    },
+    "statusName": "Upcoming",
+    "participant1Name": "Smith, Michael",
+    "participant1ShortName": "Smith, Michael",
+    "participant1Abbr": "SMI",
+    "participant2Name": "Klinge, Brody",
+    "participant2ShortName": "Klinge, Brody",
+    "participant2Abbr": "KLI",
+    "sportName": "Darts",
+    "tournamentSlug": "pdc-world-championship",
+    "categorySlug": "international",
+    "categoryName": "International",
+    "tournamentName": "PDC World Championship"
+   }
+  ],
+  "wc_tournament": 616,
+  "bet365_n": 56,
+  "bet365_first": [
+   {
+    "fixtureId": "id1900061677222416",
+    "participant1Id": 431329,
+    "participant2Id": 1136743,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T19:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-01T17:12:00.847Z",
+    "bookmakerOdds": {
+     "bet365.de": {
+      "bookmakerIsActive": true,
+      "bookmakerFixtureId": "205502777",
+      "fixturePath": "https://www.bet365.de/",
+      "suspended": false,
+      "markets": {
+       "191": {
+        "bookmakerMarketId": "703",
+        "marketActive": true,
+        "outcomes": {
+         "191": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "593849372",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-03T18:58:38.398Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.37,
+            "priceAmerican": "-270",
+            "priceFractional": "2/5",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "192": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "593849377",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-03T18:58:38.398Z",
+            "limit": null,
+            "playerName": null,
+            "price": 3.0,
+            "priceAmerican": "200",
+            "priceFractional": "2/1",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "1964": {
+        "bookmakerMarketId": "150178",
+        "marketActive": true,
+        "outcomes": {
+         "1965": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790635",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.25,
+            "priceAmerican": "-400",
+            "priceFractional": "2/7",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "1964": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790632",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 3.5,
+            "priceAmerican": "250",
+            "priceFractional": "5/2",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "193": {
+        "bookmakerMarketId": "150030",
+        "marketActive": true,
+        "outcomes": {
+         "195": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790495",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T14:01:08.431Z",
+            "limit": null,
+            "playerName": null,
+            "price": 3.75,
+            "priceAmerican": "275",
+            "priceFractional": "11/4",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "194": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790497",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-05T14:07:40.884Z",
+            "limit": null,
+            "playerName": null,
+            "price": 6.0,
+            "priceAmerican": "500",
+            "priceFractional": "5/1",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "193": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790491",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T14:01:08.431Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.5,
+            "priceAmerican": "-200",
+            "priceFractional": "8/15",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "1980": {
+        "bookmakerMarketId": "150178",
+        "marketActive": true,
+        "outcomes": {
+         "1980": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790636",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.15,
+            "priceAmerican": "-667",
+            "priceFractional": "2/11",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "1981": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790639",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 4.5,
+            "priceAmerican": "350",
+            "priceFractional": "7/2",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "1968": {
+        "bookmakerMarketId": "150116",
+        "marketActive": true,
+        "outcomes": {
+         "1968": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790505",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.8,
+            "priceAmerican": "-125",
+            "priceFractional": "5/6",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "1969": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790507",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.8,
+            "priceAmerican": "-125",
+            "priceFractional": "5/6",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "1984": {
+        "bookmakerMarketId": "150178",
+        "marketActive": true,
+        "outcomes": {
+         "1985": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790644",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 10.0,
+            "priceAmerican": "900",
+            "priceFractional": "9/1",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "1984": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624790642",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-04T14:54:30.323Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.052,
+            "priceAmerican": "-1923",
+            "priceFractional": "1/16",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "fixtureId": "id1900061677222440",
+    "participant1Id": 548333,
+    "participant2Id": 26283,
+    "sportId": 19,
+    "tournamentId": 616,
+    "seasonId": 136450,
+    "statusId": 0,
+    "hasOdds": true,
+    "startTime": "2026-12-12T20:15:00.000Z",
+    "trueStartTime": null,
+    "trueEndTime": null,
+    "updatedAt": "2026-12-12T14:54:38.635Z",
+    "bookmakerOdds": {
+     "bet365.de": {
+      "bookmakerIsActive": true,
+      "bookmakerFixtureId": "205503235",
+      "fixturePath": "https://www.bet365.de/",
+      "suspended": false,
+      "markets": {
+       "191": {
+        "bookmakerMarketId": "703",
+        "marketActive": true,
+        "outcomes": {
+         "192": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "593922456",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 8.0,
+            "priceAmerican": "700",
+            "priceFractional": "7/1",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "191": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "593922455",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.068,
+            "priceAmerican": "-1471",
+            "priceFractional": "1/12",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "193": {
+        "bookmakerMarketId": "150030",
+        "marketActive": true,
+        "outcomes": {
+         "195": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789242",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-07T23:49:39.602Z",
+            "limit": null,
+            "playerName": null,
+            "price": 9.0,
+            "priceAmerican": "800",
+            "priceFractional": "8/1",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "193": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789234",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-07T23:49:39.602Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.13,
+            "priceAmerican": "-769",
+            "priceFractional": "1/6",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "194": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789248",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 8.0,
+            "priceAmerican": "700",
+            "priceFractional": "7/1",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "1980": {
+        "bookmakerMarketId": "150178",
+        "marketActive": true,
+        "outcomes": {
+         "1980": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789694",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.032,
+            "priceAmerican": "-3125",
+            "priceFractional": "1/25",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "1981": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789699",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 13.0,
+            "priceAmerican": "1200",
+            "priceFractional": "12/1",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "1968": {
+        "bookmakerMarketId": "150178",
+        "marketActive": true,
+        "outcomes": {
+         "1968": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789686",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.17,
+            "priceAmerican": "-588",
+            "priceFractional": "1/5",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "1969": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789691",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 4.33,
+            "priceAmerican": "333",
+            "priceFractional": "10/3",
+            "mainLine": false,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       },
+       "1964": {
+        "bookmakerMarketId": "150116",
+        "marketActive": true,
+        "outcomes": {
+         "1965": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789297",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 2.1,
+            "priceAmerican": "110",
+            "priceFractional": "11/10",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         },
+         "1964": {
+          "players": {
+           "0": {
+            "active": true,
+            "betslip": null,
+            "bookmakerOutcomeId": "624789280",
+            "bookmakerChangedAt": null,
+            "changedAt": "2026-12-12T13:02:00.372Z",
+            "limit": null,
+            "playerName": null,
+            "price": 1.63,
+            "priceAmerican": "-159",
+            "priceFractional": "4/6",
+            "mainLine": true,
+            "exchangeMeta": null
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  ],
+  "bet365_market_counts": {
+   "191": 56,
+   "1964": 56,
+   "193": 47,
+   "1980": 56,
+   "1968": 56,
+   "1984": 34
+  }
+ },
+ "sofascore": {
+  "https://api.sofascore.com": {
+   "status": 403,
+   "len": 48,
+   "head": "{\"error\": {\"code\": 403, \"reason\": \"Forbidden\" }}"
+  },
+  "https://www.sofascore.com": {
+   "status": 403,
+   "len": 48,
+   "head": "{\"error\": {\"code\": 403, \"reason\": \"Forbidden\" }}"
+  }
+ },
+ "dartsorakel": {
+  "25": {
+   "status": 403,
+   "len": 5911,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-PexAGCJforZ81xFNf9D3FG&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare."
+  },
+  "33": {
+   "status": 403,
+   "len": 5912,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-WDqI2CT52MZrFLyfwY28I5&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare."
+  },
+  "2": {
+   "status": 403,
+   "len": 5908,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-mDDiBSEjQ1IJtUT9wnsrZ3&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare."
+  },
+  "page": {
+   "status": 403,
+   "len": 5271,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+  }
+ }
+}
