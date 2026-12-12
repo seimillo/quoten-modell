@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 115,
-  "settled": 114,
-  "brierModel": 0.24389083140350876,
-  "brierMarket": 0.24503121175438594,
-  "brierRaw": 0.23888939649122806,
+  "settled": 115,
+  "brierModel": 0.2436244697391304,
+  "brierMarket": 0.24547954173913042,
+  "brierRaw": 0.2381043604347826,
   "clvN": 95,
   "clvAvg": -0.0243,
   "clvPos": 0.274,
@@ -31,9 +31,9 @@
    {
     "from": 0.45,
     "to": 0.55,
-    "n": 20,
-    "pred": 0.505,
-    "real": 0.45
+    "n": 21,
+    "pred": 0.506,
+    "real": 0.476
    },
    {
     "from": 0.55,
@@ -197,5 +197,11 @@
   "Spielerwetten Schlussquoten: 0",
   "Abend-Update NBA: 0 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 1 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-12T07:00:53.147218+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 370 Spiele in der Saison",
+  "Spielerwerte: 1 neue Spielberichte, 479 Spieler",
+  "Trefferliste: 1 Prognosen ausgewertet"
  ]
 }
