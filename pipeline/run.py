@@ -303,6 +303,9 @@ def main():
         old = load_json("status.json", {})
         save_json("status.json", {**old, "surveyLog": LOG[-15:]})
         return
+    if mode == "darts_probe":                         # Darts: welche Daten sind erreichbar? (4 OddsPapi-Abfragen)
+        from .darts_probe import main as probe
+        return probe()
     if mode == "discover":
         from .oddspapi_discover import main as discover
         return discover()
