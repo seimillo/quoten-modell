@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 123,
-  "settled": 115,
-  "brierModel": 0.2436244697391304,
-  "brierMarket": 0.24547954173913042,
-  "brierRaw": 0.2381043604347826,
+  "settled": 123,
+  "brierModel": 0.24216575731707318,
+  "brierMarket": 0.24391824073170734,
+  "brierRaw": 0.2371196923577236,
   "clvN": 102,
   "clvAvg": -0.0239,
   "clvPos": 0.275,
@@ -24,30 +24,30 @@
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 22,
-    "pred": 0.394,
-    "real": 0.364
+    "n": 23,
+    "pred": 0.393,
+    "real": 0.348
    },
    {
     "from": 0.45,
     "to": 0.55,
-    "n": 21,
-    "pred": 0.506,
-    "real": 0.476
+    "n": 24,
+    "pred": 0.503,
+    "real": 0.417
    },
    {
     "from": 0.55,
     "to": 0.7,
-    "n": 30,
-    "pred": 0.628,
-    "real": 0.5
+    "n": 33,
+    "pred": 0.623,
+    "real": 0.485
    },
    {
     "from": 0.7,
     "to": 1.0,
-    "n": 25,
-    "pred": 0.782,
-    "real": 0.72
+    "n": 26,
+    "pred": 0.779,
+    "real": 0.731
    }
   ],
   "clvValueN": 4,
@@ -98,9 +98,9 @@
     "roi": -0.1095
    },
    "vorSpiel": {
-    "n": 99,
-    "profit": -72.77,
-    "roi": -0.0735
+    "n": 100,
+    "profit": -53.27,
+    "roi": -0.0533
    },
    "bestaetigt": {
     "n": 22,
@@ -123,19 +123,19 @@
     "roi": 0.0324
    },
    "v2": {
-    "n": 19,
-    "profit": 43.8,
-    "roi": 0.2305,
-    "hit": 0.474
+    "n": 20,
+    "profit": 63.3,
+    "roi": 0.3165,
+    "hit": 0.5
    }
   },
   "clvPos": null,
   "bets": 212,
-  "settled": 211,
-  "profit": -195.37,
-  "roi": -0.0926,
-  "hit": 0.374,
-  "expHit": 0.482,
+  "settled": 212,
+  "profit": -175.87,
+  "roi": -0.083,
+  "hit": 0.377,
+  "expHit": 0.481,
   "clv": null,
   "clvN": 0
  },
@@ -197,5 +197,12 @@
   "Spielerwetten Schlussquoten: 0",
   "Abend-Update NBA: 3 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 6 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-13T07:30:06.359915+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 378 Spiele in der Saison",
+  "Spielerwerte: 8 neue Spielberichte, 480 Spieler",
+  "Trefferliste: 8 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 1"
  ]
 }
