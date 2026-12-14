@@ -3969,10 +3969,10 @@
   "eid": "401910093",
   "home": "Cleveland Cavaliers",
   "away": "Golden State Warriors",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 106,
+  "as": 116
  },
  {
   "date": "2026-12-12",
@@ -3980,10 +3980,10 @@
   "eid": "401910090",
   "home": "Memphis Grizzlies",
   "away": "Milwaukee Bucks",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 136,
+  "as": 103
  },
  {
   "date": "2026-12-12",
@@ -3991,10 +3991,10 @@
   "eid": "401910094",
   "home": "Miami Heat",
   "away": "New York Knicks",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 104,
+  "as": 98
  },
  {
   "date": "2026-12-12",
@@ -4002,10 +4002,10 @@
   "eid": "401910092",
   "home": "Philadelphia 76ers",
   "away": "Orlando Magic",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 100,
+  "as": 118
  },
  {
   "date": "2026-12-12",
@@ -4013,10 +4013,10 @@
   "eid": "401910095",
   "home": "Phoenix Suns",
   "away": "Minnesota Timberwolves",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 119,
+  "as": 131
  },
  {
   "date": "2026-12-12",
@@ -4024,10 +4024,10 @@
   "eid": "401910097",
   "home": "Portland Trail Blazers",
   "away": "Atlanta Hawks",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 114,
+  "as": 121
  },
  {
   "date": "2026-12-12",
@@ -4035,10 +4035,10 @@
   "eid": "401910096",
   "home": "Utah Jazz",
   "away": "Denver Nuggets",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 123,
+  "as": 137
  },
  {
   "date": "2026-12-12",
@@ -4046,6 +4046,193 @@
   "eid": "401910091",
   "home": "Washington Wizards",
   "away": "Charlotte Hornets",
+  "done": true,
+  "neutral": false,
+  "hs": 90,
+  "as": 96
+ },
+ {
+  "date": "2026-12-13",
+  "start": "2026-12-13T20:00Z",
+  "eid": "401910098",
+  "home": "Brooklyn Nets",
+  "away": "Boston Celtics",
+  "done": true,
+  "neutral": false,
+  "hs": 105,
+  "as": 115
+ },
+ {
+  "date": "2026-12-13",
+  "start": "2026-12-13T23:00Z",
+  "eid": "401910101",
+  "home": "Chicago Bulls",
+  "away": "Houston Rockets",
+  "done": true,
+  "neutral": false,
+  "hs": 115,
+  "as": 107
+ },
+ {
+  "date": "2026-12-13",
+  "start": "2026-12-13T22:00Z",
+  "eid": "401910100",
+  "home": "Indiana Pacers",
+  "away": "Detroit Pistons",
+  "done": true,
+  "neutral": false,
+  "hs": 122,
+  "as": 108
+ },
+ {
+  "date": "2026-12-13",
+  "start": "2026-12-13T20:30Z",
+  "eid": "401910099",
+  "home": "Oklahoma City Thunder",
+  "away": "Toronto Raptors",
+  "done": true,
+  "neutral": false,
+  "hs": 116,
+  "as": 110
+ },
+ {
+  "date": "2026-12-13",
+  "start": "2026-12-14T02:00Z",
+  "eid": "401910103",
+  "home": "Sacramento Kings",
+  "away": "New Orleans Pelicans",
+  "done": true,
+  "neutral": false,
+  "hs": 110,
+  "as": 122
+ },
+ {
+  "date": "2026-12-13",
+  "start": "2026-12-14T00:00Z",
+  "eid": "401910102",
+  "home": "San Antonio Spurs",
+  "away": "LA Clippers",
+  "done": true,
+  "neutral": false,
+  "hs": 111,
+  "as": 106
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T00:30Z",
+  "eid": "401910107",
+  "home": "Boston Celtics",
+  "away": "Washington Wizards",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T00:00Z",
+  "eid": "401910104",
+  "home": "Charlotte Hornets",
+  "away": "Toronto Raptors",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T01:00Z",
+  "eid": "401910108",
+  "home": "Chicago Bulls",
+  "away": "Miami Heat",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T01:00Z",
+  "eid": "401910109",
+  "home": "Dallas Mavericks",
+  "away": "Milwaukee Bucks",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T00:00Z",
+  "eid": "401910105",
+  "home": "Detroit Pistons",
+  "away": "Brooklyn Nets",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T01:30Z",
+  "eid": "401910111",
+  "home": "Houston Rockets",
+  "away": "New York Knicks",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T03:00Z",
+  "eid": "401910114",
+  "home": "Los Angeles Lakers",
+  "away": "New Orleans Pelicans",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T01:00Z",
+  "eid": "401910110",
+  "home": "Memphis Grizzlies",
+  "away": "Golden State Warriors",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T00:00Z",
+  "eid": "401910106",
+  "home": "Orlando Magic",
+  "away": "Philadelphia 76ers",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T02:00Z",
+  "eid": "401910112",
+  "home": "Phoenix Suns",
+  "away": "Atlanta Hawks",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-14",
+  "start": "2026-12-15T02:00Z",
+  "eid": "401910113",
+  "home": "Utah Jazz",
+  "away": "Minnesota Timberwolves",
   "done": false,
   "neutral": false,
   "hs": null,
