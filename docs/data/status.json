@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T09:51:29.333916+00:00",
+ "updated": "2026-12-14T10:27:21.491513+00:00",
  "credits": {
-  "remaining": 374.0,
+  "remaining": 371.0,
   "used_now": 3.0
  },
  "stats": {
-  "total": 129,
+  "total": 140,
   "settled": 129,
   "brierModel": 0.24099055682170542,
   "brierMarket": 0.24221452643410854,
@@ -65,30 +65,33 @@
   "flashClvN": 4
  },
  "log": [
-  "Kalshi KXNBAGAME: 34 Events",
+  "Kalshi KXNBAGAME: 29 Events",
   "Polymarket nba: 100 Events",
-  "ESPN-Spielplan: 4 Tage abgefragt, 378 Spiele in der Saison",
-  "ESPN-Boxscores: 8 neue Spiele, Minuten für 480 Spieler",
-  "Spielerwerte: 0 neue Spielberichte, 480 Spieler",
+  "ESPN-Spielplan: 4 Tage abgefragt, 384 Spiele in der Saison",
+  "ESPN-Boxscores: 6 neue Spiele, Minuten für 485 Spieler",
+  "Spielerwerte: 0 neue Spielberichte, 485 Spieler",
   "Basketball-Reference Ratings 2027: 30 Teams",
   "Basketball-Reference Ratings 2026: 30 Teams",
   "Basketball-Reference Tempo 2027: 31 Teams",
-  "Basketball-Reference Spieler 2027: 497 Einträge",
+  "Basketball-Reference Spieler 2027: 503 Einträge",
   "Basketball-Reference Spieler 2026: 661 Einträge",
-  "ESPN Verletzungen: 91 Einträge",
-  "NBA-Verletzungsbericht 13.12. 04:45 ET: 58 Spieler, 0 Teams noch nicht gemeldet",
-  "Quoten basketball_nba: 6 Events, 6 mit Buchmacher-Quoten",
-  "OddsPapi: 1562 Spielerwetten-Linien",
-  "OddsPapi: 12 Buchmacher-Einträge an 6 Spiele gehängt (bet365.de, bwin.de) · Handicap-Linien plausibel 7, verworfen 0 · 85 von 250 Abfragen diesen Monat",
-  "Streuung: Markt 13.4, Modell nutzt 13.2503",
-  "NBA: 6 Spiele bewertet, 0 mit Value-Wette",
-  "Spielerwetten: 1562 Linien in 6 Spielen simuliert, 0 ✓",
+  "ESPN Verletzungen: 96 Einträge",
+  "NBA-Verletzungsbericht 14.12. 05:15 ET: 73 Spieler, 7 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 11 Events, 11 mit Buchmacher-Quoten",
+  "OddsPapi: 2216 Spielerwetten-Linien",
+  "OddsPapi: 20 Buchmacher-Einträge an 11 Spiele gehängt (bet365.de, bwin.de) · Handicap-Linien plausibel 13, verworfen 0 · 103 von 250 Abfragen diesen Monat",
+  "Streuung: Markt 12.6, Modell nutzt 13.2747",
+  "NBA: 11 Spiele bewertet, 1 mit Value-Wette",
+  "Spielerwetten: 2198 Linien in 9 Spielen simuliert, 1 ✓",
   "Trefferliste: 0 Prognosen ausgewertet",
-  "Tagesschein 2026-12-13: 0 Wetten (0.00 €) aus 0 Tipps · Kasse 100.00 €",
-  "Spielerwetten lernen: 2180 Spieler-Einsätze geprüft, Korrektur {'pts': 1.0036, 'reb': 1.0602, 'ast': 0.9739, 'fg3m': 0.9763}",
+  "Tagesschein 2026-12-14: 0 Wetten (0.00 €) aus 0 Tipps · Kasse 100.00 €",
+  "Spielerwetten lernen: 2295 Spieler-Einsätze geprüft, Korrektur {'pts': 1.0037, 'reb': 1.0573, 'ast': 0.9709, 'fg3m': 0.9773}",
   "Vertrauen in die Simulation: 0 neue Linien ausgewertet · Abweichung ab 0 %: 0.62 (n=5003), Abweichung ab 5 %: 0.70 (n=2929), Abweichung ab 10 %: 0.70 (n=1604), Abweichung ab 15 %: 0.30 (n=1043)",
-  "Selbstkorrektur: Tipps trafen 38% (vorhergesagt 49%) → k = 0.32 (bestes 0.00, n=212)",
-  "Kalibrierung: 123 NBA-Spiele ausgewertet, 11 Werte angepasst"
+  "Selbstkorrektur: Tipps trafen 38% (vorhergesagt 48%) → k = 0.32 (bestes 0.00, n=213)",
+  "Kalibrierung: 129 NBA-Spiele ausgewertet, 12 Werte angepasst",
+  "Darts: 4 WM-Matches heute mit bet365-Quoten · Maßstab Betfair-Börse · OddsPapi 105 Abfragen diesen Monat",
+  "Darts: ohne Wikipedia-Average (nur Markt): Haruki Muramatsu, Derek Coulson",
+  "Darts-Tagesschein 2026-12-14: 0 Wetten aus 0 ⚡-Tipps · Kasse 100.00 €"
  ],
  "propStats": {
   "by": {
@@ -130,7 +133,7 @@
    }
   },
   "clvPos": null,
-  "bets": 213,
+  "bets": 214,
   "settled": 213,
   "profit": -185.87,
   "roi": -0.0873,
@@ -158,56 +161,21 @@
  ],
  "params": {
   "nba": {
-   "team_scale": 0.4362,
-   "player_scale": 0.479,
-   "hca": 1.0472,
-   "rest_scale": 0.6317,
-   "inj_scale": 0.6711,
-   "sched_scale": 0.2506,
-   "travel_scale": 1.0782,
-   "form_scale": 0.1659,
-   "sd_margin": 13.2747,
-   "sd_total": 18.8287,
-   "total_bias": -2.2714,
-   "conf": 0.5752
+   "team_scale": 0.4312,
+   "player_scale": 0.4732,
+   "hca": 1.0311,
+   "rest_scale": 0.6291,
+   "inj_scale": 0.6691,
+   "sched_scale": 0.2318,
+   "travel_scale": 1.1099,
+   "form_scale": 0.1623,
+   "sd_margin": 13.2864,
+   "sd_total": 18.7865,
+   "total_bias": -2.2942,
+   "conf": 0.5921
   },
   "n": {
-   "nba": 123
+   "nba": 129
   }
- },
- "pregameUpdated": "2026-12-14T00:18:45.425203+00:00",
- "pregameLog": [
-  "Kalshi KXNBAGAME: 33 Events",
-  "Polymarket nba: 100 Events",
-  "Basketball-Reference Ratings 2027: 30 Teams",
-  "Basketball-Reference Ratings 2026: 30 Teams",
-  "Basketball-Reference Tempo 2027: 31 Teams",
-  "Basketball-Reference Spieler 2027: 498 Einträge",
-  "Basketball-Reference Spieler 2026: 661 Einträge",
-  "ESPN Verletzungen: 96 Einträge",
-  "NBA-Verletzungsbericht 13.12. 19:15 ET: 131 Spieler, 0 Teams noch nicht gemeldet",
-  "Quoten basketball_nba: 5 Events, 5 mit Buchmacher-Quoten",
-  "OddsPapi: 337 Spielerwetten-Linien",
-  "OddsPapi: 5 Buchmacher-Einträge an 2 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 3, verworfen 0 · 89 von 250 Abfragen diesen Monat",
-  "Streuung: Markt None, Modell nutzt 13.2747",
-  "NBA: 2 Spiele bewertet, 1 mit Value-Wette",
-  "Basketball-Reference Saisonwerte 2027: 493 Spieler",
-  "Spielerwetten: 343 Linien in 1 Spielen simuliert, 1 ✓",
-  "Spielerwetten vor Spielbeginn: 0 bestätigt, 0 schwächer, 0 zurückziehen, 0 geprüft",
-  "Spielerwetten Schlussquoten: 0",
-  "Abend-Update NBA: 1 Spiele mit geänderter Empfehlung",
-  "Schlussquoten: 1 Prognosen mit CLV"
- ],
- "resultsUpdated": "2026-12-14T07:40:55.979877+00:00",
- "resultsLog": [
-  "ESPN-Spielplan: 4 Tage abgefragt, 384 Spiele in der Saison",
-  "Spielerwerte: 6 neue Spielberichte, 485 Spieler",
-  "Trefferliste: 6 Prognosen ausgewertet",
-  "Spielerwetten ausgewertet: 1"
- ],
- "dartsLog": [
-  "Darts: 4 WM-Matches heute mit bet365-Quoten · Maßstab Betfair-Börse · OddsPapi 101 Abfragen diesen Monat",
-  "Darts: ohne Wikipedia-Average (nur Markt): Haruki Muramatsu, Derek Coulson",
-  "Darts-Tagesschein 2026-12-14: 0 Wetten aus 0 ⚡-Tipps · Kasse 100.00 €"
- ]
+ }
 }

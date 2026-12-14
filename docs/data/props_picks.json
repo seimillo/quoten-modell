@@ -7816,5 +7816,39 @@
   "commence": "2026-12-14T02:10:00Z",
   "result": "loss",
   "value": 7
+ },
+ "d046e964a12354295244efb4fedeff55|anthony davis|pts|24.5|over": {
+  "src": "mittags",
+  "player": "Anthony Davis",
+  "key": "anthony davis",
+  "team": "WAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 24.5,
+  "side": "over",
+  "odds": 3.4,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.3581,
+  "p": 0.3093,
+  "ev": 0.0517,
+  "stake": 0.0054,
+  "mean": 22.3,
+  "pRaw": 0.3415,
+  "pMkt": 0.3138,
+  "two": false,
+  "v": 2,
+  "safe": false,
+  "risks": [
+   "Verletzungsbericht des Gegners fehlt noch",
+   "Mitspieler Kyshawn George fraglich",
+   "Gegner Payton Pritchard fraglich",
+   "Gegner Paul George fraglich"
+  ],
+  "alt": [],
+  "game": "WAS @ BOS",
+  "commence": "2026-12-15T00:40:00Z",
+  "result": null,
+  "value": null
  }
 }
