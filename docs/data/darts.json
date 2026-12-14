@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:47:14.568203+00:00",
+ "updated": "2026-12-14T09:50:58.842748+00:00",
  "matches": [
   {
    "id": "id1900061677222476",
@@ -17,83 +17,84 @@
     "m1": 5,
     "m2": 0
    },
-   "pMarket": 0.8609,
-   "marketSrc": "bet365",
-   "pStats": 0.6022,
+   "pMarket": 0.838,
+   "marketSrc": "Betfair-Börse",
+   "sharp": "Betfair-Börse",
+   "pStats": 0.5911,
    "wMarket": 1.0,
-   "pModel": 0.8609,
+   "pModel": 0.838,
    "fit": [
-    92.5,
-    86.04
+    92.56,
+    85.97
    ],
    "holds": [
-    0.689,
-    0.543
+    0.691,
+    0.546
    ],
    "score": {
-    "3:0": 0.3603,
-    "3:1": 0.3124,
-    "3:2": 0.1882,
-    "2:3": 0.0645,
-    "1:3": 0.0509,
-    "0:3": 0.0237
+    "3:0": 0.3713,
+    "3:1": 0.2929,
+    "3:2": 0.1738,
+    "2:3": 0.0711,
+    "1:3": 0.0597,
+    "0:3": 0.0312
    },
-   "expLegs": 15.9,
+   "expLegs": 15.7,
    "s180": {
-    "rate1": 0.233,
-    "rate2": 0.078,
-    "exp1": 3.7,
-    "exp2": 1.24,
+    "rate1": 0.234,
+    "rate2": 0.077,
+    "exp1": 3.68,
+    "exp2": 1.21,
     "split": "bet365",
-    "expTotal": 4.94,
-    "p1": 0.7676,
-    "tie": 0.1218,
-    "p2": 0.1106,
+    "expTotal": 4.89,
+    "p1": 0.7687,
+    "tie": 0.1221,
+    "p2": 0.1091,
     "lines": {
      "0.5": {
-      "pOver": 0.9776,
+      "pOver": 0.9758,
       "fairOver": 1.02,
-      "fairUnder": 44.54
+      "fairUnder": 41.32
      },
      "1.5": {
-      "pOver": 0.9101,
+      "pOver": 0.9053,
       "fairOver": 1.1,
-      "fairUnder": 11.12
+      "fairUnder": 10.56
      },
      "2.5": {
-      "pOver": 0.7955,
+      "pOver": 0.7908,
       "fairOver": 1.26,
-      "fairUnder": 4.89
+      "fairUnder": 4.78
      },
      "3.5": {
-      "pOver": 0.6524,
-      "fairOver": 1.53,
-      "fairUnder": 2.88
+      "pOver": 0.6466,
+      "fairOver": 1.55,
+      "fairUnder": 2.83
      },
      "4.5": {
-      "pOver": 0.5032,
-      "fairOver": 1.99,
-      "fairUnder": 2.01
+      "pOver": 0.4958,
+      "fairOver": 2.02,
+      "fairUnder": 1.98
      },
      "5.5": {
-      "pOver": 0.3684,
-      "fairOver": 2.71,
-      "fairUnder": 1.58
+      "pOver": 0.3581,
+      "fairOver": 2.79,
+      "fairUnder": 1.56
      },
      "6.5": {
-      "pOver": 0.2565,
-      "fairOver": 3.9,
-      "fairUnder": 1.34
+      "pOver": 0.2507,
+      "fairOver": 3.99,
+      "fairUnder": 1.33
      },
      "7.5": {
-      "pOver": 0.1736,
-      "fairOver": 5.76,
-      "fairUnder": 1.21
+      "pOver": 0.1683,
+      "fairOver": 5.94,
+      "fairUnder": 1.2
      },
      "8.5": {
-      "pOver": 0.1145,
-      "fairOver": 8.74,
-      "fairUnder": 1.13
+      "pOver": 0.1109,
+      "fairOver": 9.02,
+      "fairUnder": 1.12
      }
     }
    },
@@ -106,17 +107,17 @@
      "side": "1",
      "pick": "Kim Huybrechts",
      "odds": 1.13,
-     "pModel": 0.8609,
+     "pModel": 0.838,
      "pPush": 0,
      "pBook": 0.8609,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0272,
-     "evPin": null,
+     "pPin": 0.838,
+     "pinOdds": 1.193,
+     "ev": -0.053,
+     "evPin": -0.053,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.162
+     "minOdds": 1.193
     },
     {
      "key": "win",
@@ -126,17 +127,17 @@
      "side": "2",
      "pick": "Haruki Muramatsu",
      "odds": 5.0,
-     "pModel": 0.1391,
+     "pModel": 0.162,
      "pPush": 0,
      "pBook": 0.1391,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.3045,
-     "evPin": null,
+     "pPin": 0.162,
+     "pinOdds": 6.173,
+     "ev": -0.1901,
+     "evPin": -0.1901,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 7.189
+     "minOdds": 6.173
     },
     {
      "key": "m180",
@@ -146,17 +147,17 @@
      "side": "1",
      "pick": "Kim Huybrechts",
      "odds": 1.22,
-     "pModel": 0.7676,
+     "pModel": 0.7687,
      "pPush": 0,
      "pBook": 0.7927,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0635,
+     "ev": -0.0622,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.303
+     "minOdds": 1.301
     },
     {
      "key": "m180",
@@ -166,17 +167,17 @@
      "side": "X",
      "pick": "Gleich viele",
      "odds": 7.5,
-     "pModel": 0.1218,
+     "pModel": 0.1221,
      "pPush": 0,
      "pBook": 0.095,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0867,
+     "ev": -0.0841,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 8.212
+     "minOdds": 8.188
     },
     {
      "key": "m180",
@@ -186,17 +187,17 @@
      "side": "2",
      "pick": "Haruki Muramatsu",
      "odds": 6.5,
-     "pModel": 0.1106,
+     "pModel": 0.1091,
      "pPush": 0,
      "pBook": 0.1123,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.2809,
+     "ev": -0.2905,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 9.04
+     "minOdds": 9.162
     },
     {
      "key": "hc-2.5",
@@ -206,17 +207,17 @@
      "side": "1",
      "pick": "Kim Huybrechts -2,5 Sätze",
      "odds": 2.25,
-     "pModel": 0.3603,
+     "pModel": 0.3713,
      "pPush": 0,
      "pBook": 0.3924,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.1893,
-     "evPin": null,
+     "pPin": 0.345,
+     "pinOdds": 2.898,
+     "ev": -0.1645,
+     "evPin": -0.2237,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 2.775
+     "minOdds": 2.693
     },
     {
      "key": "hc-2.5",
@@ -226,17 +227,17 @@
      "side": "2",
      "pick": "Haruki Muramatsu +2,5 Sätze",
      "odds": 1.54,
-     "pModel": 0.6397,
+     "pModel": 0.6287,
      "pPush": 0,
      "pBook": 0.6076,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0149,
-     "evPin": null,
+     "pPin": 0.655,
+     "pinOdds": 1.527,
+     "ev": -0.0319,
+     "evPin": 0.0086,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.563
+     "minOdds": 1.591
     },
     {
      "key": "hc-1.5",
@@ -246,17 +247,17 @@
      "side": "1",
      "pick": "Kim Huybrechts -1,5 Sätze",
      "odds": 1.37,
-     "pModel": 0.6727,
+     "pModel": 0.6643,
      "pPush": 0,
      "pBook": 0.6927,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0784,
-     "evPin": null,
+     "pPin": 0.6379,
+     "pinOdds": 1.568,
+     "ev": -0.09,
+     "evPin": -0.126,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.487
+     "minOdds": 1.505
     },
     {
      "key": "hc-1.5",
@@ -266,17 +267,17 @@
      "side": "2",
      "pick": "Haruki Muramatsu +1,5 Sätze",
      "odds": 2.75,
-     "pModel": 0.3273,
+     "pModel": 0.3357,
      "pPush": 0,
      "pBook": 0.3073,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0999,
-     "evPin": null,
+     "pPin": 0.3621,
+     "pinOdds": 2.762,
+     "ev": -0.0767,
+     "evPin": -0.0043,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 3.055
+     "minOdds": 2.979
     },
     {
      "key": "hc1.5",
@@ -286,17 +287,17 @@
      "side": "1",
      "pick": "Kim Huybrechts +1,5 Sätze",
      "odds": 1.068,
-     "pModel": 0.9254,
+     "pModel": 0.9092,
      "pPush": 0,
      "pBook": 0.9223,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0117,
+     "ev": -0.029,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.081
+     "minOdds": 1.1
     },
     {
      "key": "hc1.5",
@@ -306,17 +307,17 @@
      "side": "2",
      "pick": "Haruki Muramatsu -1,5 Sätze",
      "odds": 8.0,
-     "pModel": 0.0746,
+     "pModel": 0.0908,
      "pPush": 0,
      "pBook": 0.0777,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.4032,
+     "ev": -0.2733,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 13.405
+     "minOdds": 11.008
     }
    ],
    "hasFlash": false,
@@ -338,82 +339,83 @@
     "m1": 15,
     "m2": 0
    },
-   "pMarket": 0.7272,
-   "marketSrc": "bet365",
-   "pStats": 0.856,
+   "pMarket": 0.7031,
+   "marketSrc": "Betfair-Börse",
+   "sharp": "Betfair-Börse",
+   "pStats": 0.8286,
    "wMarket": 1.0,
-   "pModel": 0.7272,
+   "pModel": 0.7031,
    "fit": [
-    93.47,
-    89.88
+    93.46,
+    89.89
    ],
    "holds": [
     0.65,
-    0.48
+    0.479
    ],
    "score": {
-    "3:1": 0.2733,
-    "3:0": 0.24,
-    "3:2": 0.2139,
-    "2:3": 0.1186,
-    "1:3": 0.1005,
-    "0:3": 0.0537
+    "3:1": 0.2585,
+    "3:0": 0.2508,
+    "3:2": 0.1938,
+    "2:3": 0.1201,
+    "1:3": 0.1102,
+    "0:3": 0.0666
    },
-   "expLegs": 16.9,
+   "expLegs": 16.7,
    "s180": {
     "rate1": 0.238,
-    "rate2": 0.207,
-    "exp1": 4.03,
-    "exp2": 3.5,
+    "rate2": 0.208,
+    "exp1": 3.95,
+    "exp2": 3.47,
     "split": "bet365",
-    "expTotal": 7.53,
-    "p1": 0.4941,
-    "tie": 0.1323,
-    "p2": 0.3736,
+    "expTotal": 7.42,
+    "p1": 0.4939,
+    "tie": 0.1319,
+    "p2": 0.3742,
     "lines": {
      "3.5": {
-      "pOver": 0.8676,
-      "fairOver": 1.15,
-      "fairUnder": 7.55
+      "pOver": 0.8596,
+      "fairOver": 1.16,
+      "fairUnder": 7.12
      },
      "4.5": {
-      "pOver": 0.7771,
-      "fairOver": 1.29,
-      "fairUnder": 4.49
+      "pOver": 0.7657,
+      "fairOver": 1.31,
+      "fairUnder": 4.27
      },
      "5.5": {
-      "pOver": 0.6698,
-      "fairOver": 1.49,
-      "fairUnder": 3.03
+      "pOver": 0.6581,
+      "fairOver": 1.52,
+      "fairUnder": 2.92
      },
      "6.5": {
-      "pOver": 0.5564,
-      "fairOver": 1.8,
-      "fairUnder": 2.25
+      "pOver": 0.5418,
+      "fairOver": 1.85,
+      "fairUnder": 2.18
      },
      "7.5": {
-      "pOver": 0.4491,
-      "fairOver": 2.23,
-      "fairUnder": 1.82
+      "pOver": 0.4335,
+      "fairOver": 2.31,
+      "fairUnder": 1.77
      },
      "8.5": {
-      "pOver": 0.3522,
-      "fairOver": 2.84,
-      "fairUnder": 1.54
+      "pOver": 0.3396,
+      "fairOver": 2.94,
+      "fairUnder": 1.51
      },
      "9.5": {
-      "pOver": 0.2677,
-      "fairOver": 3.74,
-      "fairUnder": 1.37
+      "pOver": 0.2587,
+      "fairOver": 3.87,
+      "fairUnder": 1.35
      },
      "10.5": {
-      "pOver": 0.1986,
-      "fairOver": 5.04,
-      "fairUnder": 1.25
+      "pOver": 0.1942,
+      "fairOver": 5.15,
+      "fairUnder": 1.24
      },
      "11.5": {
-      "pOver": 0.1455,
-      "fairOver": 6.87,
+      "pOver": 0.1417,
+      "fairOver": 7.06,
       "fairUnder": 1.17
      }
     }
@@ -427,17 +429,17 @@
      "side": "1",
      "pick": "Rob Cross",
      "odds": 1.33,
-     "pModel": 0.7272,
+     "pModel": 0.7031,
      "pPush": 0,
      "pBook": 0.7272,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0328,
-     "evPin": null,
+     "pPin": 0.7031,
+     "pinOdds": 1.422,
+     "ev": -0.0649,
+     "evPin": -0.0649,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.375
+     "minOdds": 1.422
     },
     {
      "key": "win",
@@ -447,17 +449,17 @@
      "side": "2",
      "pick": "Derek Coulson",
      "odds": 3.2,
-     "pModel": 0.2728,
+     "pModel": 0.2969,
      "pPush": 0,
      "pBook": 0.2728,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.1271,
-     "evPin": null,
+     "pPin": 0.2969,
+     "pinOdds": 3.368,
+     "ev": -0.05,
+     "evPin": -0.05,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 3.666
+     "minOdds": 3.368
     },
     {
      "key": "m180",
@@ -467,17 +469,17 @@
      "side": "1",
      "pick": "Rob Cross",
      "odds": 1.87,
-     "pModel": 0.4941,
+     "pModel": 0.4939,
      "pPush": 0,
      "pBook": 0.4922,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0761,
+     "ev": -0.0764,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 2.024
+     "minOdds": 2.025
     },
     {
      "key": "m180",
@@ -487,17 +489,17 @@
      "side": "X",
      "pick": "Gleich viele",
      "odds": 6.0,
-     "pModel": 0.1323,
+     "pModel": 0.1319,
      "pPush": 0,
      "pBook": 0.1314,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.2062,
+     "ev": -0.2086,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 7.559
+     "minOdds": 7.582
     },
     {
      "key": "m180",
@@ -507,17 +509,17 @@
      "side": "2",
      "pick": "Derek Coulson",
      "odds": 2.37,
-     "pModel": 0.3736,
+     "pModel": 0.3742,
      "pPush": 0,
      "pBook": 0.3764,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.1145,
+     "ev": -0.1131,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 2.676
+     "minOdds": 2.672
     },
     {
      "key": "hc-2.5",
@@ -527,17 +529,17 @@
      "side": "1",
      "pick": "Rob Cross -2,5 Sätze",
      "odds": 3.4,
-     "pModel": 0.24,
+     "pModel": 0.2508,
      "pPush": 0,
      "pBook": 0.242,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.1841,
+     "ev": -0.1471,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 4.167
+     "minOdds": 3.986
     },
     {
      "key": "hc-2.5",
@@ -547,17 +549,17 @@
      "side": "2",
      "pick": "Derek Coulson +2,5 Sätze",
      "odds": 1.27,
-     "pModel": 0.76,
+     "pModel": 0.7492,
      "pPush": 0,
      "pBook": 0.758,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0348,
+     "ev": -0.0486,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.316
+     "minOdds": 1.335
     },
     {
      "key": "hc-1.5",
@@ -567,17 +569,17 @@
      "side": "1",
      "pick": "Rob Cross -1,5 Sätze",
      "odds": 1.77,
-     "pModel": 0.5133,
+     "pModel": 0.5093,
      "pPush": 0,
      "pBook": 0.5159,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0915,
-     "evPin": null,
+     "pPin": 0.5158,
+     "pinOdds": 1.939,
+     "ev": -0.0985,
+     "evPin": -0.0871,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.948
+     "minOdds": 1.963
     },
     {
      "key": "hc-1.5",
@@ -587,17 +589,17 @@
      "side": "2",
      "pick": "Derek Coulson +1,5 Sätze",
      "odds": 1.87,
-     "pModel": 0.4867,
+     "pModel": 0.4907,
      "pPush": 0,
      "pBook": 0.4841,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0898,
-     "evPin": null,
+     "pPin": 0.4842,
+     "pinOdds": 2.065,
+     "ev": -0.0825,
+     "evPin": -0.0945,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 2.055
+     "minOdds": 2.038
     },
     {
      "key": "hc1.5",
@@ -607,17 +609,17 @@
      "side": "1",
      "pick": "Rob Cross +1,5 Sätze",
      "odds": 1.13,
-     "pModel": 0.8458,
+     "pModel": 0.8232,
      "pPush": 0,
      "pBook": 0.8609,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0442,
+     "ev": -0.0698,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.182
+     "minOdds": 1.215
     },
     {
      "key": "hc1.5",
@@ -627,17 +629,17 @@
      "side": "2",
      "pick": "Derek Coulson -1,5 Sätze",
      "odds": 5.0,
-     "pModel": 0.1542,
+     "pModel": 0.1768,
      "pPush": 0,
      "pBook": 0.1391,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.2291,
+     "ev": -0.116,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 6.486
+     "minOdds": 5.656
     },
     {
      "key": "hc2.5",
@@ -647,17 +649,17 @@
      "side": "1",
      "pick": "Rob Cross +2,5 Sätze",
      "odds": 1.04,
-     "pModel": 0.9463,
+     "pModel": 0.9334,
      "pPush": 0,
      "pBook": 0.9517,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0158,
+     "ev": -0.0292,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.057
+     "minOdds": 1.071
     },
     {
      "key": "hc2.5",
@@ -667,17 +669,17 @@
      "side": "2",
      "pick": "Derek Coulson -2,5 Sätze",
      "odds": 11.0,
-     "pModel": 0.0537,
+     "pModel": 0.0666,
      "pPush": 0,
      "pBook": 0.0483,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.4098,
+     "ev": -0.2678,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 18.638
+     "minOdds": 15.022
     }
    ],
    "hasFlash": false,
@@ -699,83 +701,84 @@
     "m1": 14,
     "m2": 3
    },
-   "pMarket": 0.9094,
-   "marketSrc": "bet365",
-   "pStats": 0.8924,
+   "pMarket": 0.9079,
+   "marketSrc": "Betfair-Börse",
+   "sharp": "Betfair-Börse",
+   "pStats": 0.866,
    "wMarket": 0.7,
-   "pModel": 0.9046,
+   "pModel": 0.8967,
    "fit": [
-    94.79,
-    86.95
+    95.11,
+    86.64
    ],
    "holds": [
-    0.716,
-    0.562
+    0.726,
+    0.574
    ],
    "score": {
-    "3:0": 0.4216,
-    "3:1": 0.3171,
-    "3:2": 0.1659,
-    "2:3": 0.0451,
-    "1:3": 0.0349,
-    "0:3": 0.0155
+    "3:0": 0.451,
+    "3:1": 0.2966,
+    "3:2": 0.1492,
+    "2:3": 0.047,
+    "1:3": 0.0379,
+    "0:3": 0.0183
    },
-   "expLegs": 15.3,
+   "expLegs": 15.1,
    "s180": {
-    "rate1": 0.287,
-    "rate2": 0.117,
-    "exp1": 4.4,
-    "exp2": 1.81,
+    "rate1": 0.288,
+    "rate2": 0.116,
+    "exp1": 4.33,
+    "exp2": 1.75,
     "split": "bet365",
-    "expTotal": 6.2,
-    "p1": 0.7538,
-    "tie": 0.1086,
-    "p2": 0.1376,
+    "expTotal": 6.08,
+    "p1": 0.7512,
+    "tie": 0.1099,
+    "p2": 0.1389,
     "lines": {
      "2.5": {
-      "pOver": 0.8799,
+      "pOver": 0.8757,
       "fairOver": 1.14,
-      "fairUnder": 8.32
+      "fairUnder": 8.04
      },
      "3.5": {
-      "pOver": 0.7764,
-      "fairOver": 1.29,
-      "fairUnder": 4.47
+      "pOver": 0.7676,
+      "fairOver": 1.3,
+      "fairUnder": 4.3
      },
      "4.5": {
-      "pOver": 0.6536,
-      "fairOver": 1.53,
-      "fairUnder": 2.89
+      "pOver": 0.6403,
+      "fairOver": 1.56,
+      "fairUnder": 2.78
      },
      "5.5": {
-      "pOver": 0.5271,
-      "fairOver": 1.9,
-      "fairUnder": 2.11
+      "pOver": 0.5077,
+      "fairOver": 1.97,
+      "fairUnder": 2.03
      },
      "6.5": {
-      "pOver": 0.4077,
-      "fairOver": 2.45,
-      "fairUnder": 1.69
+      "pOver": 0.3912,
+      "fairOver": 2.56,
+      "fairUnder": 1.64
      },
      "7.5": {
-      "pOver": 0.3052,
-      "fairOver": 3.28,
-      "fairUnder": 1.44
+      "pOver": 0.2909,
+      "fairOver": 3.44,
+      "fairUnder": 1.41
      },
      "8.5": {
-      "pOver": 0.2225,
-      "fairOver": 4.49,
-      "fairUnder": 1.29
+      "pOver": 0.2095,
+      "fairOver": 4.77,
+      "fairUnder": 1.27
      },
      "9.5": {
-      "pOver": 0.158,
-      "fairOver": 6.33,
-      "fairUnder": 1.19
+      "pOver": 0.1475,
+      "fairOver": 6.78,
+      "fairUnder": 1.17
      },
      "10.5": {
-      "pOver": 0.1102,
-      "fairOver": 9.08,
-      "fairUnder": 1.12
+      "pOver": 0.1019,
+      "fairOver": 9.81,
+      "fairUnder": 1.11
      }
     }
    },
@@ -788,17 +791,17 @@
      "side": "1",
      "pick": "Ross Smith",
      "odds": 1.08,
-     "pModel": 0.9046,
+     "pModel": 0.8967,
      "pPush": 0,
      "pBook": 0.9094,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0231,
-     "evPin": null,
+     "pPin": 0.9079,
+     "pinOdds": 1.101,
+     "ev": -0.0315,
+     "evPin": -0.0195,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.106
+     "minOdds": 1.115
     },
     {
      "key": "win",
@@ -808,17 +811,17 @@
      "side": "2",
      "pick": "Rusty-Jake Rodriguez",
      "odds": 7.0,
-     "pModel": 0.0954,
+     "pModel": 0.1033,
      "pPush": 0,
      "pBook": 0.0906,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.332,
-     "evPin": null,
+     "pPin": 0.0921,
+     "pinOdds": 10.854,
+     "ev": -0.2771,
+     "evPin": -0.3551,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 10.478
+     "minOdds": 9.683
     },
     {
      "key": "m180",
@@ -828,17 +831,17 @@
      "side": "1",
      "pick": "Ross Smith",
      "odds": 1.27,
-     "pModel": 0.7538,
+     "pModel": 0.7512,
      "pPush": 0,
      "pBook": 0.76,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0427,
+     "ev": -0.0459,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.327
+     "minOdds": 1.331
     },
     {
      "key": "m180",
@@ -848,17 +851,17 @@
      "side": "X",
      "pick": "Gleich viele",
      "odds": 7.5,
-     "pModel": 0.1086,
+     "pModel": 0.1099,
      "pPush": 0,
      "pBook": 0.0989,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.1855,
+     "ev": -0.1761,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 9.208
+     "minOdds": 9.103
     },
     {
      "key": "m180",
@@ -868,17 +871,17 @@
      "side": "2",
      "pick": "Rusty-Jake Rodriguez",
      "odds": 5.5,
-     "pModel": 0.1376,
+     "pModel": 0.1389,
      "pPush": 0,
      "pBook": 0.1412,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.2429,
+     "ev": -0.236,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 7.265
+     "minOdds": 7.199
     },
     {
      "key": "hc-2.5",
@@ -888,17 +891,17 @@
      "side": "1",
      "pick": "Ross Smith -2,5 Sätze",
      "odds": 1.69,
-     "pModel": 0.4216,
+     "pModel": 0.451,
      "pPush": 0,
      "pBook": 0.5443,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.2876,
-     "evPin": null,
+     "pPin": 0.5158,
+     "pinOdds": 1.939,
+     "ev": -0.2379,
+     "evPin": -0.1283,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 2.372
+     "minOdds": 2.217
     },
     {
      "key": "hc-2.5",
@@ -908,17 +911,17 @@
      "side": "2",
      "pick": "Rusty-Jake Rodriguez +2,5 Sätze",
      "odds": 1.97,
-     "pModel": 0.5784,
+     "pModel": 0.549,
      "pPush": 0,
      "pBook": 0.4557,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": 0.1395,
-     "evPin": null,
+     "pPin": 0.4842,
+     "pinOdds": 2.065,
+     "ev": 0.0816,
+     "evPin": -0.0461,
      "flash": false,
      "value": true,
      "plausible": true,
-     "minOdds": 1.729
+     "minOdds": 1.821
     },
     {
      "key": "hc-1.5",
@@ -928,17 +931,17 @@
      "side": "1",
      "pick": "Ross Smith -1,5 Sätze",
      "odds": 1.19,
-     "pModel": 0.7387,
+     "pModel": 0.7476,
      "pPush": 0,
      "pBook": 0.8112,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.121,
-     "evPin": null,
+     "pPin": 0.5,
+     "pinOdds": 2.0,
+     "ev": -0.1104,
+     "evPin": -0.405,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.354
+     "minOdds": 1.338
     },
     {
      "key": "hc-1.5",
@@ -948,17 +951,17 @@
      "side": "2",
      "pick": "Rusty-Jake Rodriguez +1,5 Sätze",
      "odds": 4.0,
-     "pModel": 0.2613,
+     "pModel": 0.2524,
      "pPush": 0,
      "pBook": 0.1888,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": 0.0453,
-     "evPin": null,
+     "pPin": 0.5,
+     "pinOdds": 2.0,
+     "ev": 0.0097,
+     "evPin": 1.0,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 3.827
+     "minOdds": 3.961
     },
     {
      "key": "hc1.5",
@@ -968,17 +971,17 @@
      "side": "1",
      "pick": "Ross Smith +1,5 Sätze",
      "odds": 1.04,
-     "pModel": 0.9497,
+     "pModel": 0.9437,
      "pPush": 0,
      "pBook": 0.9517,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0124,
-     "evPin": null,
+     "pPin": 0.5,
+     "pinOdds": 2.0,
+     "ev": -0.0185,
+     "evPin": -0.48,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.053
+     "minOdds": 1.06
     },
     {
      "key": "hc1.5",
@@ -988,17 +991,17 @@
      "side": "2",
      "pick": "Rusty-Jake Rodriguez -1,5 Sätze",
      "odds": 11.0,
-     "pModel": 0.0503,
+     "pModel": 0.0563,
      "pPush": 0,
      "pBook": 0.0483,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.4463,
-     "evPin": null,
+     "pPin": 0.5,
+     "pinOdds": 2.0,
+     "ev": -0.3807,
+     "evPin": 4.5,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 19.865
+     "minOdds": 17.763
     }
    ],
    "hasFlash": false,
@@ -1020,83 +1023,84 @@
     "m1": 6,
     "m2": 1
    },
-   "pMarket": 0.3975,
-   "marketSrc": "bet365",
-   "pStats": 0.5596,
+   "pMarket": 0.4402,
+   "marketSrc": "Betfair-Börse",
+   "sharp": "Betfair-Börse",
+   "pStats": 0.5531,
    "wMarket": 0.85,
-   "pModel": 0.4213,
+   "pModel": 0.457,
    "fit": [
-    90.27,
-    91.44
+    90.5,
+    91.21
    ],
    "holds": [
-    0.562,
-    0.395
+    0.57,
+    0.404
    ],
    "score": {
-    "1:3": 0.2179,
-    "2:3": 0.2034,
-    "3:2": 0.1677,
-    "0:3": 0.1575,
-    "3:1": 0.1571,
-    "3:0": 0.0965
+    "1:3": 0.2026,
+    "2:3": 0.1813,
+    "3:1": 0.1707,
+    "3:2": 0.1647,
+    "0:3": 0.159,
+    "3:0": 0.1217
    },
-   "expLegs": 17.4,
+   "expLegs": 17.1,
    "s180": {
-    "rate1": 0.182,
-    "rate2": 0.22,
-    "exp1": 3.16,
-    "exp2": 3.83,
+    "rate1": 0.18,
+    "rate2": 0.219,
+    "exp1": 3.08,
+    "exp2": 3.74,
     "split": "bet365",
-    "expTotal": 7.0,
-    "p1": 0.3506,
-    "tie": 0.1378,
-    "p2": 0.5116,
+    "expTotal": 6.81,
+    "p1": 0.3511,
+    "tie": 0.1387,
+    "p2": 0.5102,
     "lines": {
      "2.5": {
-      "pOver": 0.92,
-      "fairOver": 1.09,
-      "fairUnder": 12.5
+      "pOver": 0.9123,
+      "fairOver": 1.1,
+      "fairUnder": 11.4
      },
      "3.5": {
-      "pOver": 0.8416,
-      "fairOver": 1.19,
-      "fairUnder": 6.31
+      "pOver": 0.8268,
+      "fairOver": 1.21,
+      "fairUnder": 5.77
      },
      "4.5": {
-      "pOver": 0.7366,
-      "fairOver": 1.36,
-      "fairUnder": 3.8
+      "pOver": 0.7193,
+      "fairOver": 1.39,
+      "fairUnder": 3.56
      },
      "5.5": {
-      "pOver": 0.6196,
-      "fairOver": 1.61,
-      "fairUnder": 2.63
+      "pOver": 0.6011,
+      "fairOver": 1.66,
+      "fairUnder": 2.51
      },
      "6.5": {
-      "pOver": 0.5027,
-      "fairOver": 1.99,
-      "fairUnder": 2.01
+      "pOver": 0.4806,
+      "fairOver": 2.08,
+      "fairUnder": 1.93
      },
      "7.5": {
-      "pOver": 0.392,
-      "fairOver": 2.55,
-      "fairUnder": 1.64
+      "pOver": 0.3742,
+      "fairOver": 2.67,
+      "fairUnder": 1.6
      },
      "8.5": {
-      "pOver": 0.2957,
-      "fairOver": 3.38,
-      "fairUnder": 1.42
+      "pOver": 0.2837,
+      "fairOver": 3.52,
+      "fairUnder": 1.4
      },
      "9.5": {
-      "pOver": 0.2193,
-      "fairOver": 4.56,
-      "fairUnder": 1.28
+      "pOver": 0.2072,
+      "fairOver": 4.83,
+      "fairUnder": 1.26
      },
      "10.5": {
-      "pOver": 0.1586,
-      "fairOver": 6.3,
-      "fairUnder": 1.19
+      "pOver": 0.147,
+      "fairOver": 6.8,
+      "fairUnder": 1.17
      }
     }
    },
@@ -1109,17 +1113,17 @@
      "side": "1",
      "pick": "Michael Smith",
      "odds": 2.3,
-     "pModel": 0.4213,
+     "pModel": 0.457,
      "pPush": 0,
      "pBook": 0.3975,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0311,
-     "evPin": null,
+     "pPin": 0.4402,
+     "pinOdds": 2.272,
+     "ev": 0.0512,
+     "evPin": 0.0125,
      "flash": false,
-     "value": false,
+     "value": true,
      "plausible": true,
-     "minOdds": 2.374
+     "minOdds": 2.188
     },
     {
      "key": "win",
@@ -1129,17 +1133,17 @@
      "side": "2",
      "pick": "Brody Klinge",
      "odds": 1.58,
-     "pModel": 0.5787,
+     "pModel": 0.543,
      "pPush": 0,
      "pBook": 0.6025,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0856,
-     "evPin": null,
+     "pPin": 0.5598,
+     "pinOdds": 1.786,
+     "ev": -0.1421,
+     "evPin": -0.1156,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.728
+     "minOdds": 1.842
     },
     {
      "key": "m180",
@@ -1149,17 +1153,17 @@
      "side": "1",
      "pick": "Michael Smith",
      "odds": 2.5,
-     "pModel": 0.3506,
+     "pModel": 0.3511,
      "pPush": 0,
      "pBook": 0.3587,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.1235,
+     "ev": -0.1223,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 2.852
+     "minOdds": 2.848
     },
     {
      "key": "m180",
@@ -1169,17 +1173,17 @@
      "side": "X",
      "pick": "Gleich viele",
      "odds": 6.5,
-     "pModel": 0.1378,
+     "pModel": 0.1387,
      "pPush": 0,
      "pBook": 0.1232,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.1041,
+     "ev": -0.0985,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 7.256
+     "minOdds": 7.21
     },
     {
      "key": "m180",
@@ -1189,17 +1193,17 @@
      "side": "2",
      "pick": "Brody Klinge",
      "odds": 1.8,
-     "pModel": 0.5116,
+     "pModel": 0.5102,
      "pPush": 0,
      "pBook": 0.5181,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0792,
+     "ev": -0.0816,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.955
+     "minOdds": 1.96
     },
     {
      "key": "hc-2.5",
@@ -1209,17 +1213,17 @@
      "side": "1",
      "pick": "Michael Smith -2,5 Sätze",
      "odds": 8.0,
-     "pModel": 0.0965,
+     "pModel": 0.1217,
      "pPush": 0,
      "pBook": 0.0777,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.2282,
+     "ev": -0.0261,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 10.365
+     "minOdds": 8.215
     },
     {
      "key": "hc-2.5",
@@ -1229,17 +1233,17 @@
      "side": "2",
      "pick": "Brody Klinge +2,5 Sätze",
      "odds": 1.068,
-     "pModel": 0.9035,
+     "pModel": 0.8783,
      "pPush": 0,
      "pBook": 0.9223,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.035,
+     "ev": -0.062,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.107
+     "minOdds": 1.139
     },
     {
      "key": "hc-1.5",
@@ -1249,17 +1253,17 @@
      "side": "1",
      "pick": "Michael Smith -1,5 Sätze",
      "odds": 3.5,
-     "pModel": 0.2536,
+     "pModel": 0.2924,
      "pPush": 0,
      "pBook": 0.2302,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.1125,
+     "ev": 0.0234,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 3.944
+     "minOdds": 3.42
     },
     {
      "key": "hc-1.5",
@@ -1269,17 +1273,17 @@
      "side": "2",
      "pick": "Brody Klinge +1,5 Sätze",
      "odds": 1.25,
-     "pModel": 0.7464,
+     "pModel": 0.7076,
      "pPush": 0,
      "pBook": 0.7698,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.067,
+     "ev": -0.1155,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.34
+     "minOdds": 1.413
     },
     {
      "key": "hc1.5",
@@ -1289,17 +1293,17 @@
      "side": "1",
      "pick": "Michael Smith +1,5 Sätze",
      "odds": 1.54,
-     "pModel": 0.6246,
+     "pModel": 0.6384,
      "pPush": 0,
      "pBook": 0.6076,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.0381,
-     "evPin": null,
+     "pPin": 0.6203,
+     "pinOdds": 1.612,
+     "ev": -0.0169,
+     "evPin": -0.0448,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.601
+     "minOdds": 1.567
     },
     {
      "key": "hc1.5",
@@ -1309,17 +1313,17 @@
      "side": "2",
      "pick": "Brody Klinge -1,5 Sätze",
      "odds": 2.25,
-     "pModel": 0.3754,
+     "pModel": 0.3616,
      "pPush": 0,
      "pBook": 0.3924,
-     "pPin": null,
-     "pinOdds": null,
-     "ev": -0.1554,
-     "evPin": null,
+     "pPin": 0.3797,
+     "pinOdds": 2.634,
+     "ev": -0.1863,
+     "evPin": -0.1456,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 2.664
+     "minOdds": 2.765
     },
     {
      "key": "hc2.5",
@@ -1329,17 +1333,17 @@
      "side": "1",
      "pick": "Michael Smith +2,5 Sätze",
      "odds": 1.15,
-     "pModel": 0.8425,
+     "pModel": 0.841,
      "pPush": 0,
      "pBook": 0.8423,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.0311,
+     "ev": -0.0329,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 1.187
+     "minOdds": 1.189
     },
     {
      "key": "hc2.5",
@@ -1349,21 +1353,21 @@
      "side": "2",
      "pick": "Brody Klinge -2,5 Sätze",
      "odds": 4.5,
-     "pModel": 0.1575,
+     "pModel": 0.159,
      "pPush": 0,
      "pBook": 0.1577,
      "pPin": null,
      "pinOdds": null,
-     "ev": -0.2914,
+     "ev": -0.2844,
      "evPin": null,
      "flash": false,
      "value": false,
      "plausible": true,
-     "minOdds": 6.35
+     "minOdds": 6.288
     }
    ],
    "hasFlash": false,
-   "hasValue": false
+   "hasValue": true
   }
  ],
  "stats": {
@@ -1387,13 +1391,12 @@
    "won": 0,
    "roi": null
   },
-  "open": 1
+  "open": 2
  },
  "players": 218,
  "log": [
-  "Darts-Statistik: 940 Match-Averages aus 6 Turnieren (Wikipedia)",
-  "Darts: OddsPapi pinnacle fehlgeschlagen: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/odds-by-tournaments?tournamentIds=616&bookmaker=pinnacle&oddsFormat=decimal&apiKey=***",
-  "Darts: 4 WM-Matches heute mit bet365-Quoten (bet365.de) · OddsPapi 96 Abfragen diesen Monat",
+  "Darts: Pinnacle ohne WM-Quoten (404 Client Error: Not Found for url: htt)",
+  "Darts: 4 WM-Matches heute mit bet365-Quoten · Maßstab Betfair-Börse · OddsPapi 99 Abfragen diesen Monat",
   "Darts: ohne Wikipedia-Average (nur Markt): Haruki Muramatsu, Derek Coulson",
   "Darts-Tagesschein 2026-12-14: 0 Wetten aus 0 ⚡-Tipps · Kasse 100.00 €"
  ]

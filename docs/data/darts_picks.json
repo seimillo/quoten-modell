@@ -11,10 +11,28 @@
   "market": "Handicap (Sätze)",
   "odds": 1.97,
   "kind": "✓",
-  "ev": 0.1395,
-  "evPin": null,
-  "pModel": 0.5784,
-  "pPin": null,
+  "ev": 0.0816,
+  "evPin": -0.0461,
+  "pModel": 0.549,
+  "pPin": 0.4842,
+  "result": null
+ },
+ "id1900061677222500|win|1": {
+  "start": "2026-12-14T22:15:00.000Z",
+  "p1": "Michael Smith",
+  "p2": "Brody Klinge",
+  "key": "win",
+  "unit": null,
+  "line": null,
+  "side": "1",
+  "pick": "Michael Smith",
+  "market": "Sieg",
+  "odds": 2.3,
+  "kind": "✓",
+  "ev": 0.0512,
+  "evPin": 0.0125,
+  "pModel": 0.457,
+  "pPin": 0.4402,
   "result": null
  }
 }
