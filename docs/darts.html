@@ -135,11 +135,12 @@ $("stand").textContent = D ? `Stand: ${new Date(D.updated).toLocaleString("de-DE
 const ROUND = {3:"Best of 5 Sätze",4:"Best of 7 Sätze",5:"Viertelfinale (Bo9)",6:"Halbfinale (Bo11)",7:"Finale (Bo13)"};
 function betRows(m){
   const rows = m.bets.filter(b=>b.key!=="m180").sort((a,b)=>(b.flash-a.flash)||(b.value-a.value)||(b.ev-a.ev));
-  return `<table><tr><th>Tipp</th><th>bet365</th><th>fair ${esc(m.sharp||"–")}</th><th>Modell</th><th>Vorteil</th><th></th></tr>` +
-    rows.map(b=>`<tr><td class="pick">${esc(b.pick)}<div class="small">${esc(b.market)}${b.pPush?` · Push ${pct(b.pPush)}`:""}</div></td>
-      <td>${f(b.odds,2)}</td><td>${b.pinOdds?f(b.pinOdds,2):"–"}</td><td>${pct(b.pModel)}<div class="small">mind. ${f(b.minOdds,2)}</div></td>
-      <td class="${cls(b.evPin??b.ev)}">${b.evPin!=null?`<b>${sg(b.evPin*100)} %</b><div class="small">Modell ${sg(b.ev*100)} %</div>`:`${sg(b.ev*100)} %`}</td>
-      <td>${b.flash&&b.value?'<span class="tag flash">✓⚡</span>':b.flash?'<span class="tag flash">⚡</span>':b.value?'<span class="tag good">✓</span>':""}${b.plausible?"":'<div class="small">Linie unklar</div>'}</td></tr>`).join("") + `</table>`;
+  return `<table><tr><th>Tipp</th><th>bet365</th><th>fair</th><th>Vorteil</th></tr>` +
+    rows.map(b=>`<tr><td class="pick">${esc(b.pick)} ${b.flash&&b.value?'<span class="tag flash">✓⚡</span>':b.flash?'<span class="tag flash">⚡</span>':b.value?'<span class="tag good">✓</span>':""}
+      <div class="small">${esc(b.market)} · Modell ${pct(b.pModel)}${b.pPush?` (Push ${pct(b.pPush)})`:""} · mind. ${f(b.minOdds,2)}${b.plausible?"":" · Linie unklar"}</div></td>
+      <td>${f(b.odds,2)}</td><td>${b.pinOdds?f(b.pinOdds,2):"–"}</td>
+      <td class="${b.evPin!=null?cls(b.evPin):""}">${b.evPin!=null?`<b>${sg(b.evPin*100)} %</b>`:"–"}<div class="small">Modell ${sg(b.ev*100)} %</div></td></tr>`).join("") +
+    `</table><p class="small">„fair“ = Quote ohne Marge laut ${esc(m.sharp||"–")}. Vorteil fett = bet365 gegen diese faire Quote (⚡ ab +2 %), darunter gegen das Modell. „mind.“ = Mindestquote laut Modell.</p>`;
 }
 function m180(m){
   const s = m.s180, b = m.bets.filter(x=>x.key==="m180");

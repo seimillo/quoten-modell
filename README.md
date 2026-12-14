@@ -42,6 +42,18 @@ Der Gratis-Plan von The Odds API hat 500 Credits pro Monat. Ein Lauf braucht etw
 (NBA mit drei Märkten, mittags und abends je etwa 3 Credits). Der Stand steht oben auf der Website.
 Sinkt das Guthaben unter 15, überspringt die Pipeline weitere Quoten-Abfragen.
 
+## Darts-WM 2026/27 (11.12.–3.1.)
+Läuft im Mittagslauf mit (Seite `docs/darts.html`, Link „🎯 Darts-WM“), morgens werden die Ergebnisse ausgewertet.
+Manuell nur Darts: *Actions* → „Tägliches Update“ → Modus `darts`.
+
+| Datei | Aufgabe |
+|---|---|
+| `pipeline/darts_sim.py` | Simulation: Leg → Satz → Match im WM-Format (Entscheidungssatz mit 2 Legs Vorsprung, Sudden Death), Tagesform, 180er |
+| `pipeline/darts.py` | Quoten (OddsPapi: bet365.de, fair: Pinnacle/Betfair-Börse), Averages und Ergebnisse (Wikipedia), Tipps, Darts-Tagesschein |
+
+Kostet 1–2 OddsPapi-Abfragen am Tag (selten 3). Die NBA hat Vorrang: ab 220 Abfragen im Monat entfällt der faire Maßstab,
+ab 226 Darts ganz. Über/Unter 180er bietet keine erreichbare Schnittstelle an – die Seite zeigt dafür faire Quoten.
+
 ## Grenzen
 - NBA-Verletzungen werden über den BPM-Wert der Spieler grob eingerechnet; Kaderwechsel und Minutenverteilung kennt das Modell nicht.
 - Die Gewichte im Modell sind begründete Schätzungen und noch nicht an alten Spielen getestet.
