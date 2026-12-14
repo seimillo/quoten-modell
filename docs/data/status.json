@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 129,
-  "settled": 123,
-  "brierModel": 0.24216575731707318,
-  "brierMarket": 0.24391824073170734,
-  "brierRaw": 0.2371196923577236,
+  "settled": 129,
+  "brierModel": 0.24099055682170542,
+  "brierMarket": 0.24221452643410854,
+  "brierRaw": 0.23660904387596898,
   "clvN": 104,
   "clvAvg": -0.0252,
   "clvPos": 0.279,
@@ -17,30 +17,30 @@
    {
     "from": 0.0,
     "to": 0.3,
-    "n": 17,
+    "n": 19,
     "pred": 0.233,
-    "real": 0.412
+    "real": 0.421
    },
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 23,
-    "pred": 0.393,
-    "real": 0.348
+    "n": 24,
+    "pred": 0.392,
+    "real": 0.333
    },
    {
     "from": 0.45,
     "to": 0.55,
-    "n": 24,
-    "pred": 0.503,
-    "real": 0.417
+    "n": 25,
+    "pred": 0.504,
+    "real": 0.44
    },
    {
     "from": 0.55,
     "to": 0.7,
-    "n": 33,
-    "pred": 0.623,
-    "real": 0.485
+    "n": 35,
+    "pred": 0.624,
+    "real": 0.514
    },
    {
     "from": 0.7,
@@ -98,9 +98,9 @@
     "roi": -0.1095
    },
    "vorSpiel": {
-    "n": 100,
-    "profit": -53.27,
-    "roi": -0.0533
+    "n": 101,
+    "profit": -63.27,
+    "roi": -0.0626
    },
    "bestaetigt": {
     "n": 22,
@@ -123,18 +123,18 @@
     "roi": 0.0324
    },
    "v2": {
-    "n": 20,
-    "profit": 63.3,
-    "roi": 0.3165,
-    "hit": 0.5
+    "n": 21,
+    "profit": 53.3,
+    "roi": 0.2538,
+    "hit": 0.476
    }
   },
   "clvPos": null,
   "bets": 213,
-  "settled": 212,
-  "profit": -175.87,
-  "roi": -0.083,
-  "hit": 0.377,
+  "settled": 213,
+  "profit": -185.87,
+  "roi": -0.0873,
+  "hit": 0.376,
   "expHit": 0.481,
   "clv": null,
   "clvN": 0
@@ -197,5 +197,12 @@
   "Spielerwetten Schlussquoten: 0",
   "Abend-Update NBA: 1 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 1 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-14T07:40:55.979877+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 384 Spiele in der Saison",
+  "Spielerwerte: 6 neue Spielberichte, 485 Spieler",
+  "Trefferliste: 6 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 1"
  ]
 }
