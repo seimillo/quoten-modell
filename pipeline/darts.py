@@ -1,7 +1,7 @@
 """Darts-WM (PDC World Championship 2026/27): Daten holen → simulieren → mit Quoten vergleichen → Tagesschein.
 
 Quellen
-- Quoten: OddsPapi (bet365.de = wettbarer deutscher Anbieter, Pinnacle = fairer Maßstab), 1–3 Abfragen am Tag.
+- Quoten: OddsPapi (bet365.de = wettbarer deutscher Anbieter, Pinnacle oder Betfair-Börse = fairer Maßstab), 1–3 Abfragen am Tag.
 - Spielstärke: Match-Averages aus Wikipedia (WM 2027 laufend, dazu die TV-Turniere 2026). Kostet nichts.
 - Ergebnisse zum Auswerten: dieselbe Wikipedia-Seite der WM (Satzstand je Match).
 
@@ -21,7 +21,8 @@ from . import darts_sim as D
 
 BERLIN, LONDON = ZoneInfo("Europe/Berlin"), ZoneInfo("Europe/London")
 TOURNAMENT, SPORT = 616, 19                    # OddsPapi: PDC World Championship, Darts
-BOOK, SHARP = "bet365.de", "pinnacle"
+BOOK = "bet365.de"
+SHARPS = {"pinnacle": "Pinnacle", "betfair-ex": "Betfair-Börse"}   # fairer Maßstab: der erste, der Quoten hat
 WIKI_NOW = "2027 PDC World Darts Championship"
 # Ältere TV-Turniere (Gewicht nach Aktualität). World Grand Prix fehlt absichtlich: dort gilt „double in“ → niedrigere Averages.
 WIKI_HIST = {"2026 Grand Slam of Darts": 1.0, "2026 Players Championship Finals": 1.0,
@@ -31,7 +32,7 @@ WIKI_HIST = {"2026 Grand Slam of Darts": 1.0, "2026 Players Championship Finals"
 W_NOW = 1.2                                    # laufende WM zählt am meisten (gleiche Bühne)
 PRIOR_AVG, PRIOR_LEGS = 88.5, 40.0             # Spieler ohne/mit wenig Daten → Richtung 88,5 ziehen
 LEGS_BRACKET = 15.0                            # Legs je Match, wenn die Seite keinen Leg-Stand nennt
-FLASH_MIN, VALUE_MIN = 0.02, 0.05
+FLASH_MIN, VALUE_MIN, VALUE_MIN_LINES = 0.02, 0.05, 0.08     # ✓ bei Handicap/Gesamt erst ab 8 %
 START, EUR, MAX_BETS, FREEZE = 100.0, 10.0, 5, (12, 30)
 BUDGET_ALL, BUDGET_SHARP = 226, 220            # OddsPapi-Monatszähler: NBA hat Vorrang
 
@@ -247,7 +248,7 @@ def _usage():
 
 
 def fetch_odds(now):
-    """Heutige WM-Matches mit bet365.de- und Pinnacle-Preisen. Kostet 1–3 OddsPapi-Abfragen."""
+    """Heutige WM-Matches mit bet365.de-Preisen und fairem Maßstab (Pinnacle/Betfair). Kostet 1–3 OddsPapi-Abfragen."""
     from . import oddspapi as OP
     if not OP._key():
         log("Darts: kein ODDSPAPI_KEY – keine Quoten")
@@ -256,15 +257,38 @@ def fetch_odds(now):
         log(f"Darts: OddsPapi-Kontingent für NBA reserviert ({_usage()} Abfragen) – Darts ohne Quoten")
         return []
     books = {}
-    for slug in (BOOK, SHARP):
-        if slug == SHARP and _usage() >= BUDGET_SHARP:
-            log("Darts: Pinnacle übersprungen (Kontingent)")
-            continue
+    try:
+        data = OP._get("odds-by-tournaments", tournamentIds=TOURNAMENT, bookmaker=BOOK, oddsFormat="decimal")
+        books[BOOK] = data if isinstance(data, list) else data.get("data", [])
+    except Exception as e:  # noqa: BLE001
+        log(f"Darts: OddsPapi {BOOK} fehlgeschlagen: {e}")
+        return []
+    # Fairer Maßstab: zuerst der Anbieter, der zuletzt geklappt hat; höchstens zwei Versuche (404 = keine Quoten)
+    state = load_json("darts_state.json", {})
+    order = sorted(SHARPS, key=lambda k: k != state.get("sharp"))
+    sharp = None
+    today_s = now.astimezone(BERLIN).date().isoformat()
+    fail = state.get("failDay")
+    if fail and (now.astimezone(BERLIN).date() - datetime.fromisoformat(fail).date()).days < 2:
+        order = []                                         # vorgestern/gestern gab es keinen Maßstab → Abfragen sparen
+        log("Darts: kein fairer Maßstab (zuletzt ohne WM-Quoten) – nächster Versuch übermorgen")
+    for slug in order[:2]:
+        if _usage() >= BUDGET_SHARP:
+            log("Darts: fairer Maßstab übersprungen (Kontingent)")
+            break
         try:
             data = OP._get("odds-by-tournaments", tournamentIds=TOURNAMENT, bookmaker=slug, oddsFormat="decimal")
-            books[slug] = data if isinstance(data, list) else data.get("data", [])
+            items = data if isinstance(data, list) else data.get("data", [])
+            if items:
+                books[slug], sharp = items, slug
+                break
         except Exception as e:  # noqa: BLE001
-            log(f"Darts: OddsPapi {slug} fehlgeschlagen: {e}")
+            log(f"Darts: {SHARPS[slug]} ohne WM-Quoten ({str(e)[:40]})")
+    if sharp:
+        state["sharp"], state["failDay"] = sharp, None
+    elif order:
+        state["failDay"] = today_s
+    save_json("darts_state.json", state)
     today = now.astimezone(BERLIN).date()
     fx = {}
     for slug, items in books.items():
@@ -299,9 +323,11 @@ def fetch_odds(now):
     out = []
     for e in fx.values():
         e["n1"], e["n2"] = names.get(e["pid1"]), names.get(e["pid2"])
+        e["sharp"] = sharp
         if e["n1"] and e["n2"] and e["books"].get(BOOK):
             out.append(e)
-    log(f"Darts: {len(out)} WM-Matches heute mit bet365-Quoten ({', '.join(books)}) · OddsPapi {_usage()} Abfragen diesen Monat")
+    log(f"Darts: {len(out)} WM-Matches heute mit bet365-Quoten · Maßstab {SHARPS.get(sharp, 'keiner')} · "
+        f"OddsPapi {_usage()} Abfragen diesen Monat")
     return out
 
 
@@ -387,14 +413,15 @@ def analyse(e, P, rounds):
             N = ROUND_SETS[rnd]
             break
     b365 = market_rows(e["books"][BOOK], N)
-    pin = {r["key"]: r for r in market_rows(e["books"].get(SHARP, {}), N)}
+    sharp = e.get("sharp")
+    pin = {r["key"]: r for r in market_rows(e["books"].get(sharp, {}) if sharp else {}, N)}
     win_b = next((r for r in b365 if r["key"] == "win"), None)
     win_p = pin.get("win")
     p_mkt = devig([o[1] for o in (win_p or win_b)["out"]])[0] if (win_p or win_b) else None
     m1, m2 = (st1 or {}).get("m", 0), (st2 or {}).get("m", 0)
     a1 = st1["avg"] if st1 else PRIOR_AVG
     a2 = st2["avg"] if st2 else PRIOR_AVG
-    p_stats = D.win_prob(a1, a2, N)
+    p_stats = D.win_prob_mix(a1, a2, N)
     if p_mkt is None:
         w = 0.0
     elif min(m1, m2) >= 3:
@@ -405,11 +432,11 @@ def analyse(e, P, rounds):
         w = 1.0
     p = p_stats if p_mkt is None else 1 / (1 + math.exp(-(w * _logit(p_mkt) + (1 - w) * _logit(p_stats))))
     level = (a1 + a2) / 2
-    f1, f2 = D.fit_avgs(p, level, N)                        # Averages, die genau zur Siegchance p passen
+    f1, f2 = D.fit_avgs_mix(p, level, N)                    # Averages, die (mit Tagesform) genau zur Siegchance p passen
     h1, b1 = D.leg_probs(f1, f2)
-    S = D.summarize(D.match_dist(h1, b1, N))
+    S = D.summarize(D.match_dist_mix(f1, f2, N))
     # 180er: Gesamtmenge aus den Averages (eigener Average, wenn genug Daten – sonst der zur Siegchance passende).
-    # Die Aufteilung auf die beiden Spieler kommt aus dem Markt „Meiste 180er“ (Pinnacle, sonst bet365), weil der
+    # Die Aufteilung auf die beiden Spieler kommt aus dem Markt „Meiste 180er“ (Maßstab, sonst bet365), weil der
     # Average allein den Wurfstil nicht kennt (manche werfen viel mehr 180er als andere mit gleichem Average).
     r1 = D.rate180(a1 if m1 >= 2 else f1)
     r2 = D.rate180(a2 if m2 >= 2 else f2)
@@ -428,7 +455,7 @@ def analyse(e, P, rounds):
                 hi = mid
         rho = (lo + hi) / 2
         r1, r2 = tot * rho, tot * (1 - rho)
-        split_src = "Pinnacle" if pin.get("m180") else "bet365"
+        split_src = SHARPS[sharp] if pin.get("m180") else "bet365"
     s180 = D.sims180(S["legs"], r1, r2)
     rows = []
     for r in b365:
@@ -442,11 +469,11 @@ def analyse(e, P, rounds):
             q = pw / (1 - pp) if pp < 1 else 0.0              # Chance ohne Push – vergleichbar mit der Marge-freien Quote
             plaus = abs(q - fair_b[i]) <= 0.25                # Modell und Markt meinen offenbar denselben Markt
             ev_pin = fair_p[i] * (1 - pp) * price + pp - 1 if fair_p else None
-            # ⚡ nur, wenn Pinnacle und bet365 offensichtlich denselben Markt meinen (faire Chancen nah beieinander)
+            # ⚡ nur, wenn Maßstab und bet365 offensichtlich denselben Markt meinen (faire Chancen nah beieinander)
             same = fair_p is not None and abs(fair_p[i] - fair_b[i]) <= 0.12
             flash = ev_pin is not None and ev_pin >= FLASH_MIN and plaus and same
             # „Meiste 180er“: die Aufteilung stammt selbst aus diesem Markt → kein eigenes Modell-✓, nur ⚡ möglich
-            value = ev >= VALUE_MIN and plaus and r["key"] != "m180"
+            value = ev >= (VALUE_MIN if r["key"] == "win" else VALUE_MIN_LINES) and plaus and r["key"] != "m180"
             rows.append({"key": r["key"], "market": r["market"], "line": r["line"], "unit": r["unit"], "side": side,
                          "pick": side_label(r, side, n1, n2), "odds": price, "pModel": round(pw, 4), "pPush": round(pp, 4),
                          "pBook": round(fair_b[i], 4), "pPin": round(fair_p[i], 4) if fair_p else None,
@@ -459,7 +486,7 @@ def analyse(e, P, rounds):
     return {"id": e["id"], "start": e["start"], "p1": n1, "p2": n2, "link": e.get("link"), "setsToWin": N, "round": rnd,
             "stats": {"avg1": round(a1, 2), "avg2": round(a2, 2), "raw1": round(st1["raw"], 2) if st1 else None,
                       "raw2": round(st2["raw"], 2) if st2 else None, "m1": m1, "m2": m2},
-            "pMarket": round(p_mkt, 4) if p_mkt is not None else None, "marketSrc": "Pinnacle" if win_p else "bet365",
+            "pMarket": round(p_mkt, 4) if p_mkt is not None else None, "marketSrc": SHARPS[sharp] if win_p else "bet365", "sharp": SHARPS.get(sharp),
             "pStats": round(p_stats, 4), "wMarket": w, "pModel": round(p, 4), "fit": [round(f1, 2), round(f2, 2)],
             "holds": [round(h1, 3), round(b1, 3)],
             "score": {k: round(v, 4) for k, v in sorted(S["score"].items(), key=lambda kv: -kv[1])},
@@ -571,7 +598,7 @@ def bankroll(S):
 
 
 def build_schein(matches, now):
-    """Darts-Tagesschein: nur ⚡-Wetten (bet365 ≥ 2 % über fairer Pinnacle-Quote), ohne Meiste 180er
+    """Darts-Tagesschein: nur ⚡-Wetten (bet365 ≥ 2 % über fairer Quote des Maßstabs), ohne Meiste 180er
     (nicht auswertbar), 10 € je Wette, höchstens 5, je Match eine. Ab 12:30 Uhr fest."""
     S = load_json("darts_schein.json", {"start": START, "eur": EUR, "days": {}})
     local = now.astimezone(BERLIN)

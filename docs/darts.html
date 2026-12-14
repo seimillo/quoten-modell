@@ -72,7 +72,7 @@ td:not(:first-child){white-space:nowrap}
 <section id="p-heute">
   <h1>Heute bei der WM</h1>
   <p class="small" id="stand">lädt …</p>
-  <div class="card"><p class="hint"><b>So liest du die Seite:</b> <b>⚡</b> = bet365 zahlt mindestens 2 % mehr als die faire Pinnacle-Quote (ohne Marge) auf genau derselben Linie – das ist der Tipp-Typ, der bei der NBA am besten funktioniert hat, und nur daraus wird der Tagesschein gebaut. <b>✓</b> = nur das Modell sieht einen Vorteil (zur Info, nicht im Schein). „Modell“ mischt die Marktchance (70 %) mit der Average-Statistik (30 %); bei Spielern ohne Daten zählt nur der Markt. <b>180er Über/Unter</b> liefert keine Schnittstelle – unter jedem Match stehen deshalb faire Quoten: Bietet bet365 für eine Linie <i>mehr</i> als die faire Quote, wäre das ein Vorteil laut Modell (grob, siehe Methode).</p></div>
+  <div class="card"><p class="hint"><b>So liest du die Seite:</b> <b>⚡</b> = bet365 zahlt mindestens 2 % mehr als die faire Quote (ohne Marge) von Pinnacle bzw. der Betfair-Börse auf genau derselben Linie – das ist der Tipp-Typ, der bei der NBA am besten funktioniert hat, und nur daraus wird der Tagesschein gebaut. <b>✓</b> = nur das Modell sieht einen Vorteil (Sieg ab 5 %, Handicap/Gesamt ab 8 %; zur Info, nicht im Schein). „Modell“ mischt die Marktchance (70 %) mit der Average-Statistik (30 %); bei Spielern ohne Daten zählt nur der Markt. <b>180er Über/Unter</b> liefert keine Schnittstelle – unter jedem Match stehen deshalb faire Quoten: Bietet bet365 für eine Linie <i>mehr</i> als die faire Quote, wäre das ein Vorteil laut Modell (grob, siehe Methode).</p></div>
   <div id="matches"></div>
 </section>
 <section id="p-schein" hidden>
@@ -89,16 +89,16 @@ td:not(:first-child){white-space:nowrap}
   <div class="card info">
   <h2>Daten</h2>
   <ul>
-    <li><b>Quoten:</b> OddsPapi – bet365.de (wettbar) und Pinnacle (fairer Maßstab), einmal mittags. Angeboten werden Sieg, Meiste 180er (1/X/2), Satz-Handicap und Gesamt. Die NBA hat beim Abfrage-Kontingent Vorrang: wird es knapp, fällt zuerst Pinnacle, dann Darts ganz weg.</li>
+    <li><b>Quoten:</b> OddsPapi – bet365.de (wettbar) und als fairer Maßstab Pinnacle, sonst die Betfair-Börse, einmal mittags. Gibt es keinen Maßstab, kann es kein ⚡ geben. Angeboten werden Sieg, Meiste 180er (1/X/2), Satz-Handicap und Gesamt. Die NBA hat beim Abfrage-Kontingent Vorrang: wird es knapp, fällt zuerst Pinnacle, dann Darts ganz weg.</li>
     <li><b>Spielstärke:</b> Match-Averages von Wikipedia: laufende WM (zählt am stärksten), Grand Slam, Players Championship Finals, EM, World Series Finals, World Matchplay, UK Open, World Masters 2026 und die WM 2025/26. Gewichtet nach gespielten Legs und Aktualität, dann Richtung 88,5 gezogen (40 Legs Gewicht) – wer kaum Daten hat, bekommt so keinen Zufallswert. Der World Grand Prix fehlt absichtlich (dort „double in“, niedrigere Averages).</li>
     <li><b>Ergebnisse:</b> dieselbe Wikipedia-Seite (Satzstand und Legs je Satz).</li>
   </ul>
   <h2>Simulation</h2>
   <ul>
     <li><b>Leg:</b> Chance mit eigenem Anwurf = sig(a + 0,075 · Average-Unterschied), ohne Anwurf = sig(−a + 0,075 · Unterschied). a = Anwurf-Vorteil: Bei gleich starken Spielern gewinnt der Anwerfer 58–64 % der Legs (je nach Niveau). Die 0,075 kommen aus 146 WM-Matches (dort ergab sich 0,0975 – weil der Match-Average auch durch gewonnene Legs steigt, wird für Vorhersagen etwa ¾ davon genommen).</li>
-    <li><b>Match:</b> exakt durchgerechnet im WM-Format: Satz = first to 3 Legs, Anwurf wechselt jedes Leg und jeder Satz beginnt mit dem anderen Spieler; im Entscheidungssatz zwei Legs Vorsprung, bei 5:5 Sudden-Death-Leg. Runde 1–2: Best of 5 Sätze, Runde 3–4: Best of 7, Viertelfinale 9, Halbfinale 11, Finale 13. Bullwurf unbekannt → Mittel aus beiden Fällen.</li>
-    <li><b>Siegchance:</b> Marktchance (Pinnacle, sonst bet365, ohne Marge) zu 70 % gemischt mit der Average-Chance (85 % Markt, wenn ein Spieler nur 1–2 Matches Daten hat, 100 % ohne Daten). Danach werden die Averages so angepasst, dass die Simulation genau diese Chance trifft – daraus kommen Satzstände, Handicap und Gesamt.</li>
-    <li><b>180er:</b> je Spieler und Leg ≈ 0,27 · e<sup>0,081 · (Average − 95)</sup>. Geprüft an der WM 2025/26: vorhergesagt 1.134 180er, tatsächlich rund 1.126. Wie sich die 180er auf die beiden Spieler verteilen, kommt aus dem Markt „Meiste 180er“ (Pinnacle, sonst bet365) – der Average kennt den Wurfstil nicht. Dazu zufällige Tagesform (Gamma-Schwankung) und Poisson je Leg, 40.000 Durchläufe. Deshalb gibt es für „Meiste 180er“ kein Modell-✓, nur ⚡.</li>
+    <li><b>Match:</b> exakt durchgerechnet im WM-Format: Satz = first to 3 Legs, Anwurf wechselt jedes Leg und jeder Satz beginnt mit dem anderen Spieler; im Entscheidungssatz zwei Legs Vorsprung, bei 5:5 Sudden-Death-Leg. Runde 1–2: Best of 5 Sätze, Runde 3–4: Best of 7, Viertelfinale 9, Halbfinale 11, Finale 13. Bullwurf unbekannt → Mittel aus beiden Fällen. Dazu Tagesform: Der Average-Unterschied schwankt je Match zufällig (Standardabweichung 3 Punkte) – sonst kämen klare Ergebnisse wie 3:0 zu selten vor. Die 3 passten am besten zu den Satz-Handicap-Preisen von bet365.</li>
+    <li><b>Siegchance:</b> Marktchance (Maßstab, sonst bet365, ohne Marge) zu 70 % gemischt mit der Average-Chance (85 % Markt, wenn ein Spieler nur 1–2 Matches Daten hat, 100 % ohne Daten). Danach werden die Averages so angepasst, dass die Simulation genau diese Chance trifft – daraus kommen Satzstände, Handicap und Gesamt.</li>
+    <li><b>180er:</b> je Spieler und Leg ≈ 0,27 · e<sup>0,081 · (Average − 95)</sup>. Geprüft an der WM 2025/26: vorhergesagt 1.134 180er, tatsächlich rund 1.126. Wie sich die 180er auf die beiden Spieler verteilen, kommt aus dem Markt „Meiste 180er“ (Maßstab, sonst bet365) – der Average kennt den Wurfstil nicht. Dazu zufällige Tagesform (Gamma-Schwankung) und Poisson je Leg, 40.000 Durchläufe. Deshalb gibt es für „Meiste 180er“ kein Modell-✓, nur ⚡.</li>
   </ul>
   <h2>Grenzen</h2>
   <ul>
@@ -135,7 +135,7 @@ $("stand").textContent = D ? `Stand: ${new Date(D.updated).toLocaleString("de-DE
 const ROUND = {3:"Best of 5 Sätze",4:"Best of 7 Sätze",5:"Viertelfinale (Bo9)",6:"Halbfinale (Bo11)",7:"Finale (Bo13)"};
 function betRows(m){
   const rows = m.bets.filter(b=>b.key!=="m180").sort((a,b)=>(b.flash-a.flash)||(b.value-a.value)||(b.ev-a.ev));
-  return `<table><tr><th>Tipp</th><th>bet365</th><th>fair Pinnacle</th><th>Modell</th><th>Vorteil</th><th></th></tr>` +
+  return `<table><tr><th>Tipp</th><th>bet365</th><th>fair ${esc(m.sharp||"–")}</th><th>Modell</th><th>Vorteil</th><th></th></tr>` +
     rows.map(b=>`<tr><td class="pick">${esc(b.pick)}<div class="small">${esc(b.market)}${b.pPush?` · Push ${pct(b.pPush)}`:""}</div></td>
       <td>${f(b.odds,2)}</td><td>${b.pinOdds?f(b.pinOdds,2):"–"}</td><td>${pct(b.pModel)}<div class="small">mind. ${f(b.minOdds,2)}</div></td>
       <td class="${cls(b.evPin??b.ev)}">${b.evPin!=null?`<b>${sg(b.evPin*100)} %</b><div class="small">Modell ${sg(b.ev*100)} %</div>`:`${sg(b.ev*100)} %`}</td>
@@ -151,7 +151,7 @@ function m180(m){
     <div class="kpi"><div class="k">${esc(m.p2)}</div><div class="v">${f(s.exp2,1)}</div></div>
     <div class="kpi"><div class="k">Zusammen (erwartet)</div><div class="v">${f(s.expTotal,1)}</div></div></div>
     <p class="small">Meiste 180er (Aufteilung laut ${esc(s.split)}):</p>
-    <table><tr><th></th><th>Modell</th><th>bet365</th><th>fair Pin.</th><th></th></tr>
+    <table><tr><th></th><th>Modell</th><th>bet365</th><th>fair</th><th></th></tr>
       <tr><td>${esc(m.p1)}</td>${cell("1",s.p1)}</tr><tr><td>Gleich viele</td>${cell("X",s.tie)}</tr><tr><td>${esc(m.p2)}</td>${cell("2",s.p2)}</tr></table>
     <p class="small">Über/Unter 180er gesamt – faire Quoten laut Modell (kein Anbieter über die Schnittstelle; bet365 selbst vergleichen, lohnt erst deutlich <i>über</i> fair):</p>
     <table><tr><th>Linie</th><th>Chance Über</th><th>fair Über</th><th>fair Unter</th></tr>

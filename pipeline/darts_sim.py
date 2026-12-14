@@ -149,3 +149,44 @@ def sims180(legs_dist, r1, r2, n=40000, shape=8.0, seed=7):
     return {"exp1": float(c1.mean()), "exp2": float(c2.mean()), "expTotal": mean,
             "p1": float((c1 > c2).mean()), "tie": float((c1 == c2).mean()), "p2": float((c1 < c2).mean()),
             "over": lines}
+
+
+# ---------------- Tagesform: Mischung über zufällige Stärke-Verschiebung je Match ----------------
+# Ein reines Leg-für-Leg-Modell (jedes Leg unabhängig) unterschätzt klare Ergebnisse wie 3:0: an manchen Tagen ist
+# ein Spieler einfach viel besser oder schlechter. Darum wird über eine Verschiebung δ ~ N(0, FORM_SD) des
+# Average-Unterschieds gemittelt (Gauß-Hermite, 9 Punkte). FORM_SD = 3 passte am besten zu den Satz-Handicap-Preisen
+# von bet365 (21 Linien aus 6 WM-Matches; 0 → Fehler 0,039, 3 → 0,028, 6 → 0,084).
+FORM_SD = 3.0
+_GH = [(-4.512745863, 2.23458440e-05), (-3.205429002, 2.78914132e-03), (-2.076847979, 4.99164068e-02),
+       (-1.023255664, 2.44097503e-01), (0.0, 4.06349206e-01), (1.023255664, 2.44097503e-01),
+       (2.076847979, 4.99164068e-02), (3.205429002, 2.78914132e-03), (4.512745863, 2.23458440e-05)]
+
+
+def match_dist_mix(avg1, avg2, sets_to_win, sd=None):
+    sd = FORM_SD if sd is None else sd
+    if sd <= 0:
+        return match_dist(*leg_probs(avg1, avg2), sets_to_win)
+    total = {}
+    for x, w in _GH:                                   # Knoten für N(0,1): δ = x · sd
+        d = x * sd
+        for k, p in match_dist(*leg_probs(avg1 + d / 2, avg2 - d / 2), sets_to_win).items():
+            total[k] = total.get(k, 0) + w * p
+    s = sum(total.values())
+    return {k: v / s for k, v in total.items()}
+
+
+def win_prob_mix(avg1, avg2, sets_to_win, sd=None):
+    return sum(p for (s1, s2, _, _), p in match_dist_mix(avg1, avg2, sets_to_win, sd).items() if s1 > s2)
+
+
+def fit_avgs_mix(p_target, level, sets_to_win, sd=None):
+    p_target = min(max(p_target, 0.003), 0.997)
+    lo, hi = -60.0, 60.0
+    for _ in range(36):
+        d = (lo + hi) / 2
+        if win_prob_mix(level + d / 2, level - d / 2, sets_to_win, sd) < p_target:
+            lo = d
+        else:
+            hi = d
+    d = (lo + hi) / 2
+    return level + d / 2, level - d / 2

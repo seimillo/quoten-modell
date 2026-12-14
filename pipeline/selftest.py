@@ -178,6 +178,11 @@ def darts_test():
     assert DS.win_prob(100, 92, 3) < DS.win_prob(100, 92, 7), "Darts: längere Matches müssen den Favoriten stärken"
     f1, f2 = DS.fit_avgs(0.8, 93, 3)
     assert abs(DS.win_prob(f1, f2, 3) - 0.8) < 1e-3, "Darts: Anpassung an die Marktchance ungenau"
+    f1, f2 = DS.fit_avgs_mix(0.85, 93, 4)
+    mix = DS.match_dist_mix(f1, f2, 4)
+    assert abs(sum(mix.values()) - 1) < 1e-9 and abs(DS.summarize(mix)["win"] - 0.85) < 1e-3, "Darts: Tagesform-Mischung"
+    assert DS.summarize(mix)["score"]["4:0"] > DS.summarize(DS.match_dist(*DS.leg_probs(*DS.fit_avgs(0.85, 93, 4)), 4))["score"]["4:0"], \
+        "Darts: Tagesform muss klare Siege häufiger machen"
     row = ("| '''03''' || '''[[Luke Littler]]''' 102.10 || {{dart score|3|0}} || [[Christian Kist]] 91.75 || "
            "{{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}")
     r = DA.parse_rows(row)[0]
