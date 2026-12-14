@@ -78,6 +78,7 @@ def patch():
 
 
 def main():
+    os.environ["NO_DARTS"] = "1"                      # Darts hat einen eigenen Offline-Test (darts_test) – kein Netz hier
     os.environ["NO_NOTIFY"] = "1"
     tmp = tempfile.mkdtemp()
     common.DATA_DIR = tmp
@@ -158,7 +159,47 @@ def main():
     print("--- Spieler A (34 Min × 0,5 Pkt):", {l: (p["mean"], p["pSim"]) for l, p in pp.items()})
     assert 14 < pp[16.5]["mean"] < 20, "Simulierter Mittelwert unplausibel"
     assert pp[12.5]["pSim"] > pp[16.5]["pSim"] > pp[20.5]["pSim"], "Chancen nicht monoton"
+    darts_test()
     print("SELBSTTEST OK")
+
+
+def darts_test():
+    """Darts-WM: Format-Regeln, Wahrscheinlichkeiten, Wikipedia-Zeile, Märkte, Auswertung."""
+    from . import darts_sim as DS, darts as DA
+    for N in (3, 4, 7):
+        dist = DS.match_dist(*DS.leg_probs(95, 95), N)
+        assert abs(sum(dist.values()) - 1) < 1e-9, "Darts: Verteilung summiert nicht auf 1"
+        assert abs(DS.summarize(dist)["win"] - 0.5) < 1e-9, "Darts: gleich starke Spieler nicht 50:50"
+        assert all(max(s1, s2) == N and min(s1, s2) < N for (s1, s2, _, _) in dist), "Darts: falscher Endstand"
+    dec = DS._set_outcomes(0.6, 0.4, 1, True)
+    assert all((max(a, b) >= 3 and abs(a - b) >= 2) or a + b == 11 for (_, a, b) in dec), "Darts: Entscheidungssatz falsch"
+    assert any(a + b == 11 for (_, a, b) in dec), "Darts: Sudden-Death-Leg fehlt"
+    assert all(max(a, b) == 3 for (_, a, b) in DS._set_outcomes(0.6, 0.4, 1, False)), "Darts: normaler Satz falsch"
+    assert DS.win_prob(100, 92, 3) < DS.win_prob(100, 92, 7), "Darts: längere Matches müssen den Favoriten stärken"
+    f1, f2 = DS.fit_avgs(0.8, 93, 3)
+    assert abs(DS.win_prob(f1, f2, 3) - 0.8) < 1e-3, "Darts: Anpassung an die Marktchance ungenau"
+    f1, f2 = DS.fit_avgs_mix(0.85, 93, 4)
+    mix = DS.match_dist_mix(f1, f2, 4)
+    assert abs(sum(mix.values()) - 1) < 1e-9 and abs(DS.summarize(mix)["win"] - 0.85) < 1e-3, "Darts: Tagesform-Mischung"
+    assert DS.summarize(mix)["score"]["4:0"] > DS.summarize(DS.match_dist(*DS.leg_probs(*DS.fit_avgs(0.85, 93, 4)), 4))["score"]["4:0"], \
+        "Darts: Tagesform muss klare Siege häufiger machen"
+    row = ("| '''03''' || '''[[Luke Littler]]''' 102.10 || {{dart score|3|0}} || [[Christian Kist]] 91.75 || "
+           "{{dart score|3|0}} || {{dart score|3|1}} || {{dart score|3|2}}  || colspan=2{{n/a}}")
+    r = DA.parse_rows(row)[0]
+    assert (r["p1"], r["a1"], r["s1"], r["s2"], r["legs1"], r["legs2"]) == ("Luke Littler", 102.1, 3, 0, 9, 3), r
+    bet = {"key": "hc-1.5", "unit": "Sätze", "line": -1.5, "side": "1", "p1": "Littler, Luke", "p2": "Christian Kist"}
+    assert DA._result(bet, [r]) == "win" and DA._result({**bet, "line": -3.5}, [r]) == "loss", "Darts: Handicap-Auswertung"
+    assert DA._result({**bet, "key": "tot3.5", "side": "over", "line": 3.5}, [r]) == "loss", "Darts: Gesamt-Auswertung"
+    assert DA._result({**bet, "key": "win", "side": "2", "p1": "Kist, Christian", "p2": "Luke Littler"}, [r]) == "win"
+    assert DA._result({**bet, "key": "m180"}, [r]) is None, "Darts: 180er dürfen nicht ausgewertet werden"
+    mk = {"191": {"outcomes": {"191": {"players": {"0": {"price": 1.4}}}, "192": {"players": {"0": {"price": 2.9}}}}},
+          "1968": {"outcomes": {"1968": {"players": {"0": {"price": 1.9}}}, "1969": {"players": {"0": {"price": 1.9}}}}},
+          "1910": {"outcomes": {"1910": {"players": {"0": {"price": 1.8}}}, "1911": {"players": {"0": {"price": 2.0}}}}},
+          "1914": {"outcomes": {"1914": {"players": {"0": {"price": 1.8}}}, "1915": {"players": {"0": {"price": 2.0}}}}},
+          "1934": {"outcomes": {"1934": {"players": {"0": {"price": 1.8}}}, "1935": {"players": {"0": {"price": 2.0}}}}}}
+    rows = {x["key"]: x for x in DA.market_rows(mk, 3)}
+    assert rows["hc-1.5"]["unit"] == "Sätze" and rows["tot4.5"]["unit"] == "Sätze" and "tot5.5" not in rows and rows["tot10.5"]["unit"] == "Legs" and rows["win"]["out"][1] == ("2", 2.9)
+    print("--- Darts: Format, Anpassung, Auswertung ok")
 
 
 if __name__ == "__main__":

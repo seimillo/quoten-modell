@@ -303,6 +303,11 @@ def main():
         old = load_json("status.json", {})
         save_json("status.json", {**old, "surveyLog": LOG[-15:]})
         return
+    if mode == "darts":                               # nur Darts-WM rechnen (1–3 OddsPapi-Abfragen, keine The-Odds-API-Credits)
+        darts_block(now_utc())
+        old = load_json("status.json", {})
+        save_json("status.json", {**old, "dartsLog": LOG[-25:]})
+        return
     if mode == "discover":
         from .oddspapi_discover import main as discover
         return discover()
@@ -366,6 +371,7 @@ def main():
 
     save_json("nba.json", nba)
     save_json("picks.json", picks)
+    darts_block(now)
     old = load_json("status.json", {})
     save_json("status.json", {"updated": now.isoformat(), "credits": S.CREDITS, "stats": stats(picks), "log": LOG[-60:],
                               "propStats": PR.stats(),
@@ -373,6 +379,17 @@ def main():
                               "params": {k: params[k] for k in ("nba", "n")}})
     notify_problems(LOG, S.CREDITS, "Mittagslauf")
     log("Fertig.")
+
+
+def darts_block(now, results_only=False):
+    """Darts-WM (nur während des Turniers, 11.12.–3.1.): eigener Teil, darf die NBA nie stören."""
+    if not ((now.month == 12 and now.day >= 10) or (now.month == 1 and now.day <= 4)) or os.environ.get("NO_DARTS"):
+        return
+    try:
+        from . import darts
+        darts.run_results(now) if results_only else darts.run(now)
+    except Exception as e:  # noqa: BLE001
+        log(f"Darts fehlgeschlagen: {e}")
 
 
 def main_close(pregame=False):
@@ -442,6 +459,7 @@ def main_results():
     old = load_json("status.json", {})
     save_json("status.json", {**old, "resultsUpdated": now.isoformat(), "stats": stats(picks), "propStats": PR.stats(),
                               "resultsLog": LOG[-20:]})
+    darts_block(now, results_only=True)
     notify_problems(LOG, S.CREDITS, "Morgenlauf")
     log(f"Fertig (Morgenlauf, {sum(1 for k in open_ids if picks[k].get('result'))} Spiele ausgewertet).")
 
