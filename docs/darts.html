@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Darts-WM · Quoten-Modell</title>
+<style>
+:root{--chart:#2e7d46;--bg:#f6f6f3;--card:#fff;--ink:#1c1f23;--muted:#626873;--line:#e1e0db;--accent:#2f6b3f;--soft:#e3efe5;--bad:#a23b2f;--warn:#9a5b00;--warnsoft:#fbf0de}
+@media (prefers-color-scheme:dark){:root{--chart:#46a05b;--bg:#131517;--card:#1c1f22;--ink:#e9eaea;--muted:#9aa0a6;--line:#2e3236;--accent:#7cc48d;--soft:#213a28;--bad:#ec8a7e;--warn:#e2a64a;--warnsoft:#3a2e1a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+header .in{max-width:900px;margin:0 auto;padding:10px 14px 0}
+.brand{font-weight:700}
+nav{display:flex;gap:2px;overflow-x:auto;margin-top:6px}
+nav a{flex:1;text-align:center;padding:10px 8px;font-size:.9rem;font-weight:600;color:var(--muted);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+nav a.on{color:var(--accent);border-bottom-color:var(--accent)}
+main{max-width:900px;margin:0 auto;padding:14px 14px 60px}
+h1{font-size:1.5rem;margin:8px 0 4px}
+h2{font-size:1.05rem;margin:0 0 10px}
+h3{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:14px 0 6px}
+.muted,.hint{color:var(--muted)} .hint{font-size:.8rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.item{border:1px solid var(--line);border-radius:12px;background:var(--bg);margin-bottom:10px}
+.item summary{list-style:none;cursor:pointer;padding:12px;display:flex;justify-content:space-between;gap:8px}
+.item summary::-webkit-details-marker{display:none}
+.item .body{padding:0 12px 12px}
+.t{font-weight:700}
+.small{font-size:.8rem;color:var(--muted)}
+.tag{font-size:.75rem;padding:3px 8px;border-radius:20px;white-space:nowrap;align-self:flex-start}
+.tag.good{background:var(--soft);color:var(--accent)} .tag.none{border:1px solid var(--line);color:var(--muted)} .tag.warn{background:var(--warnsoft);color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+th,td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left}
+th{font-size:.72rem;color:var(--muted);font-weight:600}
+.pos{color:var(--accent);font-weight:600}.neg{color:var(--bad)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.kpi{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px}
+.kpi .k{font-size:.72rem;color:var(--muted)} .kpi .v{font-size:1.25rem;font-weight:700}
+@media (max-width:620px){.kpis{grid-template-columns:1fr 1fr}}
+[hidden]{display:none!important}
+footer{max-width:900px;margin:0 auto;padding:0 14px 40px;font-size:.78rem;color:var(--muted)}
+.info li,.info p{font-size:.92rem}
+.chart{position:relative;margin:6px 0 4px} .chart svg{width:100%;height:auto;display:block}
+.chart .tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:.78rem;box-shadow:0 2px 8px rgba(0,0,0,.12);display:none;white-space:nowrap}
+.form{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.form select,.form input{font:inherit;font-size:.85rem;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:inherit}
+.form select{flex:1 1 180px;min-width:0} .form input{width:80px}
+.btn{font:inherit;font-size:.85rem;padding:6px 12px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)} .btn.x{border:none;background:none;color:var(--muted);padding:2px 6px}
+</style>
+<style>
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .kpi{flex:1 1 120px}
+.flash{background:var(--warnsoft);color:var(--warn)}
+td.pick{font-weight:600}
+td:not(:first-child){white-space:nowrap}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;background:var(--accent)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="brand">🎯 Darts-WM 2026/27 · Quoten-Modell</div>
+  <nav>
+    <a href="#heute" data-nav="heute">Heute</a>
+    <a href="#schein" data-nav="schein">Tagesschein</a>
+    <a href="#treffer" data-nav="treffer">Treffer</a>
+    <a href="#methode" data-nav="methode">Methode</a>
+    <a href="index.html">NBA</a>
+  </nav>
+</div></header>
+<main>
+<section id="p-heute">
+  <h1>Heute bei der WM</h1>
+  <p class="small" id="stand">lädt …</p>
+  <div class="card"><p class="hint"><b>So liest du die Seite:</b> <b>⚡</b> = bet365 zahlt mindestens 2 % mehr als die faire Pinnacle-Quote (ohne Marge) auf genau derselben Linie – das ist der Tipp-Typ, der bei der NBA am besten funktioniert hat, und nur daraus wird der Tagesschein gebaut. <b>✓</b> = nur das Modell sieht einen Vorteil (zur Info, nicht im Schein). „Modell“ mischt die Marktchance (70 %) mit der Average-Statistik (30 %); bei Spielern ohne Daten zählt nur der Markt. <b>180er Über/Unter</b> liefert keine Schnittstelle – unter jedem Match stehen deshalb faire Quoten: Bietet bet365 für eine Linie <i>mehr</i> als die faire Quote, wäre das ein Vorteil laut Modell (grob, siehe Methode).</p></div>
+  <div id="matches"></div>
+</section>
+<section id="p-schein" hidden>
+  <h1>Darts-Tagesschein</h1>
+  <p class="hint">Eigene virtuelle Kasse (Start 100 €), 10 € je Wette, höchstens 5, je Match eine. Nur ⚡-Wetten auf Sieg, Satz-Handicap und Gesamt – „Meiste 180er“ bleibt draußen, weil keine Quelle die 180er je Match liefert und die Wette sich nicht automatisch auswerten lässt. Ab 12:30 Uhr fest, ausgewertet wird aus den Wikipedia-Ergebnissen.</p>
+  <div id="schein"></div>
+</section>
+<section id="p-treffer" hidden>
+  <h1>Trefferliste</h1>
+  <div id="treffer"></div>
+</section>
+<section id="p-methode" hidden>
+  <h1>Methode</h1>
+  <div class="card info">
+  <h2>Daten</h2>
+  <ul>
+    <li><b>Quoten:</b> OddsPapi – bet365.de (wettbar) und Pinnacle (fairer Maßstab), einmal mittags. Angeboten werden Sieg, Meiste 180er (1/X/2), Satz-Handicap und Gesamt. Die NBA hat beim Abfrage-Kontingent Vorrang: wird es knapp, fällt zuerst Pinnacle, dann Darts ganz weg.</li>
+    <li><b>Spielstärke:</b> Match-Averages von Wikipedia: laufende WM (zählt am stärksten), Grand Slam, Players Championship Finals, EM, World Series Finals, World Matchplay, UK Open, World Masters 2026 und die WM 2025/26. Gewichtet nach gespielten Legs und Aktualität, dann Richtung 88,5 gezogen (40 Legs Gewicht) – wer kaum Daten hat, bekommt so keinen Zufallswert. Der World Grand Prix fehlt absichtlich (dort „double in“, niedrigere Averages).</li>
+    <li><b>Ergebnisse:</b> dieselbe Wikipedia-Seite (Satzstand und Legs je Satz).</li>
+  </ul>
+  <h2>Simulation</h2>
+  <ul>
+    <li><b>Leg:</b> Chance mit eigenem Anwurf = sig(a + 0,075 · Average-Unterschied), ohne Anwurf = sig(−a + 0,075 · Unterschied). a = Anwurf-Vorteil: Bei gleich starken Spielern gewinnt der Anwerfer 58–64 % der Legs (je nach Niveau). Die 0,075 kommen aus 146 WM-Matches (dort ergab sich 0,0975 – weil der Match-Average auch durch gewonnene Legs steigt, wird für Vorhersagen etwa ¾ davon genommen).</li>
+    <li><b>Match:</b> exakt durchgerechnet im WM-Format: Satz = first to 3 Legs, Anwurf wechselt jedes Leg und jeder Satz beginnt mit dem anderen Spieler; im Entscheidungssatz zwei Legs Vorsprung, bei 5:5 Sudden-Death-Leg. Runde 1–2: Best of 5 Sätze, Runde 3–4: Best of 7, Viertelfinale 9, Halbfinale 11, Finale 13. Bullwurf unbekannt → Mittel aus beiden Fällen.</li>
+    <li><b>Siegchance:</b> Marktchance (Pinnacle, sonst bet365, ohne Marge) zu 70 % gemischt mit der Average-Chance (85 % Markt, wenn ein Spieler nur 1–2 Matches Daten hat, 100 % ohne Daten). Danach werden die Averages so angepasst, dass die Simulation genau diese Chance trifft – daraus kommen Satzstände, Handicap und Gesamt.</li>
+    <li><b>180er:</b> je Spieler und Leg ≈ 0,27 · e<sup>0,081 · (Average − 95)</sup>. Geprüft an der WM 2025/26: vorhergesagt 1.134 180er, tatsächlich rund 1.126. Wie sich die 180er auf die beiden Spieler verteilen, kommt aus dem Markt „Meiste 180er“ (Pinnacle, sonst bet365) – der Average kennt den Wurfstil nicht. Dazu zufällige Tagesform (Gamma-Schwankung) und Poisson je Leg, 40.000 Durchläufe. Deshalb gibt es für „Meiste 180er“ kein Modell-✓, nur ⚡.</li>
+  </ul>
+  <h2>Grenzen</h2>
+  <ul>
+    <li>Die Average-Daten stammen nur aus TV-Turnieren – Qualifikanten ohne solche Turniere haben keine Daten, dort zählt nur der Markt.</li>
+    <li>Die 180er-Menge hängt allein am Average; Spieler mit sehr eigenem Stil weichen ab. Faire Über/Unter-Quoten sind deshalb eine grobe Orientierung, keine sichere Wette.</li>
+    <li>Wenig Spiele: Die WM dauert nur bis zum 3. Januar – eine Trefferliste mit wenigen Dutzend Tipps sagt noch nichts Verlässliches aus.</li>
+  </ul>
+  <p class="small">Keine Wettempfehlung. Wetten ist erst ab 18 erlaubt. Hilfe: check-dein-spiel.de · 0800 1 37 27 00</p>
+  </div>
+</section>
+</main>
+<footer>Lernprojekt · Daten: OddsPapi, Wikipedia</footer>
+<script type="module">
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const f = (x,d=1) => x===null||x===undefined||isNaN(x) ? "–" : (Math.round(x*10**d)/10**d).toFixed(d).replace(".",",");
+const pct = (x,d=0) => x===null||x===undefined ? "–" : f(x*100,d) + " %";
+const sg = (x,d=1) => x===null||x===undefined ? "–" : (x>0?"+":x<0?"−":"±") + f(Math.abs(x),d);
+const cls = x => x>0.0005?"pos":x<-0.0005?"neg":"";
+const time = iso => new Date(iso).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"});
+const day = iso => new Date(iso).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",timeZone:"Europe/Berlin"});
+async function load(n, d){ try{ const r = await fetch("data/"+n+"?v="+Date.now()); return r.ok ? await r.json() : d; }catch(e){ return d; } }
+const [D, S, T] = await Promise.all([load("darts.json",null), load("darts_schein.json",null), load("darts_picks.json",{})]);
+
+function show(){
+  const h = (location.hash||"#heute").slice(1);
+  for (const s of document.querySelectorAll("main section")) s.hidden = s.id !== "p-"+h;
+  for (const a of document.querySelectorAll("nav a[data-nav]")) a.classList.toggle("on", a.dataset.nav===h);
+}
+addEventListener("hashchange", show); show();
+
+$("stand").textContent = D ? `Stand: ${new Date(D.updated).toLocaleString("de-DE")} · ${D.matches.length} Matches · Averages für ${D.players} Spieler` : "Noch keine Darts-Daten – der nächste Mittagslauf rechnet die WM mit.";
+
+const ROUND = {3:"Best of 5 Sätze",4:"Best of 7 Sätze",5:"Viertelfinale (Bo9)",6:"Halbfinale (Bo11)",7:"Finale (Bo13)"};
+function betRows(m){
+  const rows = m.bets.filter(b=>b.key!=="m180").sort((a,b)=>(b.flash-a.flash)||(b.value-a.value)||(b.ev-a.ev));
+  return `<table><tr><th>Tipp</th><th>bet365</th><th>fair Pinnacle</th><th>Modell</th><th>Vorteil</th><th></th></tr>` +
+    rows.map(b=>`<tr><td class="pick">${esc(b.pick)}<div class="small">${esc(b.market)}${b.pPush?` · Push ${pct(b.pPush)}`:""}</div></td>
+      <td>${f(b.odds,2)}</td><td>${b.pinOdds?f(b.pinOdds,2):"–"}</td><td>${pct(b.pModel)}<div class="small">mind. ${f(b.minOdds,2)}</div></td>
+      <td class="${cls(b.evPin??b.ev)}">${b.evPin!=null?`<b>${sg(b.evPin*100)} %</b><div class="small">Modell ${sg(b.ev*100)} %</div>`:`${sg(b.ev*100)} %`}</td>
+      <td>${b.flash&&b.value?'<span class="tag flash">✓⚡</span>':b.flash?'<span class="tag flash">⚡</span>':b.value?'<span class="tag good">✓</span>':""}${b.plausible?"":'<div class="small">Linie unklar</div>'}</td></tr>`).join("") + `</table>`;
+}
+function m180(m){
+  const s = m.s180, b = m.bets.filter(x=>x.key==="m180");
+  const by = Object.fromEntries(b.map(x=>[x.side,x]));
+  const cell = (side,p) => { const x = by[side]; return `<td>${pct(p)}</td><td>${x?f(x.odds,2):"–"}</td><td>${x&&x.pinOdds?f(x.pinOdds,2):"–"}</td><td>${x&&x.flash?'<span class="tag flash">⚡</span>':""}</td>`; };
+  const lines = Object.entries(s.lines).filter(([l,v])=>v.pOver>0.08&&v.pOver<0.92);
+  return `<h3>180er</h3>
+    <div class="row"><div class="kpi"><div class="k">${esc(m.p1)}</div><div class="v">${f(s.exp1,1)}</div></div>
+    <div class="kpi"><div class="k">${esc(m.p2)}</div><div class="v">${f(s.exp2,1)}</div></div>
+    <div class="kpi"><div class="k">Zusammen (erwartet)</div><div class="v">${f(s.expTotal,1)}</div></div></div>
+    <p class="small">Meiste 180er (Aufteilung laut ${esc(s.split)}):</p>
+    <table><tr><th></th><th>Modell</th><th>bet365</th><th>fair Pin.</th><th></th></tr>
+      <tr><td>${esc(m.p1)}</td>${cell("1",s.p1)}</tr><tr><td>Gleich viele</td>${cell("X",s.tie)}</tr><tr><td>${esc(m.p2)}</td>${cell("2",s.p2)}</tr></table>
+    <p class="small">Über/Unter 180er gesamt – faire Quoten laut Modell (kein Anbieter über die Schnittstelle; bet365 selbst vergleichen, lohnt erst deutlich <i>über</i> fair):</p>
+    <table><tr><th>Linie</th><th>Chance Über</th><th>fair Über</th><th>fair Unter</th></tr>
+    ${lines.map(([l,v])=>`<tr><td>${l.replace(".",",")}</td><td>${pct(v.pOver)}</td><td>${f(v.fairOver,2)}</td><td>${f(v.fairUnder,2)}</td></tr>`).join("")}</table>`;
+}
+function scoreTable(m){
+  return `<h3>Satzstand (Modell)</h3><table><tr>${Object.keys(m.score).map(k=>`<th>${k}</th>`).join("")}</tr><tr>${Object.values(m.score).map(v=>`<td>${pct(v)}</td>`).join("")}</tr></table>`;
+}
+const now = Date.now();
+$("matches").innerHTML = !D || !D.matches.length ? `<div class="card"><p>Heute keine WM-Matches mit Quoten (Ruhetag, Turnier vorbei oder Kontingent aufgebraucht).</p></div>` :
+  D.matches.map(m=>{
+    const st = m.stats, done = new Date(m.start).getTime() < now;
+    const tags = m.hasFlash ? '<span class="tag flash">⚡</span>' : m.hasValue ? '<span class="tag good">✓</span>' : '<span class="tag none">kein Vorteil</span>';
+    return `<details class="item"${m.hasFlash?" open":""}><summary><div><div class="t">${esc(m.p1)} – ${esc(m.p2)}</div>
+      <div class="small">${day(m.start)} ${time(m.start)} · ${ROUND[m.setsToWin]||""}${done?" · läuft/vorbei":""}</div>
+      <div class="bar"><i style="width:${(m.pModel*100).toFixed(1)}%"></i></div><div class="small">Modell ${pct(m.pModel)} : ${pct(1-m.pModel)}</div></div>${tags}</summary>
+      <div class="body">
+        <table><tr><th>Siegchance ${esc(m.p1)}</th><th>Markt (${esc(m.marketSrc)})</th><th>Averages</th><th>Modell</th></tr>
+          <tr><td></td><td>${pct(m.pMarket,1)}</td><td>${pct(m.pStats,1)}</td><td><b>${pct(m.pModel,1)}</b></td></tr></table>
+        <p class="small">Average (gezogen Richtung 88,5): ${esc(m.p1)} ${f(st.avg1,2)}${st.m1?` (roh ${f(st.raw1,2)}, ${st.m1} Matches)`:" (keine Daten)"} · ${esc(m.p2)} ${f(st.avg2,2)}${st.m2?` (roh ${f(st.raw2,2)}, ${st.m2} Matches)`:" (keine Daten)"} · Gewicht Markt ${pct(m.wMarket)} · erwartet ${f(m.expLegs,1)} Legs${m.link?` · <a href="${esc(m.link)}" target="_blank" rel="noopener">bet365 öffnen</a>`:""}</p>
+        <h3>Märkte</h3>${betRows(m)}
+        ${m180(m)}
+        ${scoreTable(m)}
+      </div></details>`;
+  }).join("");
+
+// Tagesschein
+if (!S || !Object.keys(S.days||{}).length) $("schein").innerHTML = `<div class="card"><p>Noch kein Darts-Tagesschein.</p></div>`;
+else {
+  const days = Object.entries(S.days).sort((a,b)=>b[0].localeCompare(a[0]));
+  const todayKey = new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Berlin"});
+  const nowHM = new Date().toLocaleTimeString("de-DE",{timeZone:"Europe/Berlin",hour:"2-digit",minute:"2-digit"});
+  const res = r => r==="win"?"✅":r==="loss"?"❌":r==="push"?"↺":"⏳";
+  $("schein").innerHTML = `<div class="kpis"><div class="kpi"><div class="k">Kasse</div><div class="v">${f(S.kasse ?? S.start,2)} €</div></div>
+    <div class="kpi"><div class="k">Start</div><div class="v">${f(S.start,0)} €</div></div>
+    <div class="kpi"><div class="k">Wetten</div><div class="v">${days.reduce((n,[,d])=>n+d.bets.length,0)}</div></div>
+    <div class="kpi"><div class="k">Offen</div><div class="v">${days.reduce((n,[,d])=>n+d.bets.filter(b=>!b.result).length,0)}</div></div></div>` +
+  days.map(([k,d])=>`<div class="card"><h2>${new Date(k+"T12:00:00").toLocaleDateString("de-DE",{weekday:"long",day:"2-digit",month:"2-digit"})}${d.gain!=null?` · <span class="${cls(d.gain)}">${sg(d.gain,2)} €</span>`:""}</h2>
+    ${d.bets.length?`<table><tr><th>Wette</th><th>Quote</th><th>Einsatz</th><th></th></tr>${d.bets.map(b=>`<tr><td class="pick">${b.nr}. ${esc(b.kind)} ${esc(b.pick)}<div class="small">${esc(b.game)} · ${time(b.start)} · Vorteil ${sg(b.ev*100)} %</div></td><td>${f(b.odds,2)}</td><td>${f(b.stake,2)} €</td><td>${res(b.result)}${b.value?`<div class="small">${esc(b.value)}</div>`:""}</td></tr>`).join("")}</table>`:`<p class="small">Keine ⚡-Wette an diesem Tag (${d.candidates} Kandidaten) – das ist gewollt.</p>`}
+    <p class="small">Gebaut ${new Date(d.built).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})} · ${(d.frozen || k < todayKey || nowHM >= "12:30") ? "fest" : "bis 12:30 Uhr kann ein neuer Lauf ihn neu bauen"}</p></div>`).join("");
+}
+
+// Trefferliste
+const st = D && D.stats;
+const list = Object.values(T).sort((a,b)=>b.start.localeCompare(a.start));
+$("treffer").innerHTML = (st ? `<div class="card"><table><tr><th>Art</th><th>Tipps</th><th>Treffer</th><th>Rendite je 1 €</th></tr>
+  ${["⚡","✓⚡","✓","alle"].map(k=>`<tr><td>${k}</td><td>${st[k].n}</td><td>${st[k].n?pct(st[k].won/st[k].n):"–"}</td><td class="${cls(st[k].roi)}">${st[k].roi==null?"–":sg(st[k].roi*100)+" %"}</td></tr>`).join("")}</table>
+  <p class="small">${st.open} offen. Sieg, Handicap und Gesamt; „Meiste 180er“ wird nicht gezählt (keine 180er-Zahlen in der Quelle).</p></div>` : "") +
+  (list.length ? `<div class="card"><table><tr><th>Tipp</th><th>Quote</th><th>Ergebnis</th></tr>${list.map(e=>`<tr><td class="pick">${esc(e.kind)} ${esc(e.pick)}<div class="small">${esc(e.p1)} – ${esc(e.p2)} · ${day(e.start)}</div></td><td>${f(e.odds,2)}</td><td>${e.result==="win"?"✅":e.result==="loss"?"❌":e.result==="push"?"↺":"⏳"}${e.value?`<div class="small">${esc(e.value)}</div>`:""}</td></tr>`).join("")}</table></div>` : `<div class="card"><p>Noch keine Tipps.</p></div>`);
+</script>
+</body>
+</html>

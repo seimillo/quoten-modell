@@ -15,9 +15,9 @@ on:
   workflow_dispatch:           # manuell starten: Reiter „Actions“ → „Tägliches Update“ → „Run workflow“
     inputs:
       mode:
-        description: "full = Modell rechnen, close = Abend-Update + Schlussquoten, backtest = Rücktest (keine Credits)"
+        description: "full = Modell rechnen, close = Abend-Update + Schlussquoten, backtest = Rücktest (keine Credits), darts = nur Darts-WM"
         type: choice
-        options: [full, close, pregame, late, results, backtest, histodds, discover, props_survey, props_survey_sharp, props_probe, props_backtest, darts_probe, darts_probe2]
+        options: [full, close, pregame, late, results, backtest, histodds, discover, props_survey, props_survey_sharp, props_probe, props_backtest, darts]
         default: full
 
 permissions:
