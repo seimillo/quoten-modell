@@ -36,5 +36,41 @@
   "pPin": 0.4402,
   "result": "win",
   "value": "3:0"
+ },
+ "id1900061677222398|win|2": {
+  "start": "2026-12-15T21:15:00.000Z",
+  "p1": "Jonny Clayton",
+  "p2": "Joe Hunt",
+  "key": "win",
+  "unit": null,
+  "line": null,
+  "side": "2",
+  "pick": "Joe Hunt",
+  "market": "Sieg",
+  "odds": 4.0,
+  "kind": "✓",
+  "ev": 0.0714,
+  "evPin": -0.0425,
+  "pModel": 0.2679,
+  "pPin": 0.2394,
+  "result": null
+ },
+ "id1900061677222398|hc-1.5|2": {
+  "start": "2026-12-15T21:15:00.000Z",
+  "p1": "Jonny Clayton",
+  "p2": "Joe Hunt",
+  "key": "hc-1.5",
+  "unit": "Sätze",
+  "line": -1.5,
+  "side": "2",
+  "pick": "Joe Hunt +1,5 Sätze",
+  "market": "Handicap (Sätze)",
+  "odds": 2.37,
+  "kind": "✓",
+  "ev": 0.0916,
+  "evPin": null,
+  "pModel": 0.4606,
+  "pPin": null,
+  "result": null
  }
 }
