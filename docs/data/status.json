@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-15T10:06:13.952179+00:00",
+ "updated": "2026-12-16T09:00:18.143766+00:00",
  "credits": {
-  "remaining": 353.0,
+  "remaining": 350.0,
   "used_now": 3.0
  },
  "stats": {
-  "total": 142,
-  "settled": 141,
-  "brierModel": 0.23795691056737586,
-  "brierMarket": 0.23930221312056738,
-  "brierRaw": 0.23385297588652484,
+  "total": 155,
+  "settled": 142,
+  "brierModel": 0.23767820809859155,
+  "brierMarket": 0.23909548795774646,
+  "brierRaw": 0.23354790035211268,
   "clvN": 117,
   "clvAvg": -0.024,
   "clvPos": 0.291,
@@ -24,9 +24,9 @@
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 27,
-    "pred": 0.388,
-    "real": 0.296
+    "n": 28,
+    "pred": 0.39,
+    "real": 0.286
    },
    {
     "from": 0.45,
@@ -57,7 +57,7 @@
   "roi": -1.0,
   "kellyBets": 6,
   "kellyGrowth": -0.1014,
-  "flashBets": 6,
+  "flashBets": 7,
   "flashSettled": 6,
   "flashProfit": 1.8,
   "flashRoi": 0.03,
@@ -65,33 +65,35 @@
   "flashClvN": 4
  },
  "log": [
-  "Kalshi KXNBAGAME: 30 Events",
+  "Kalshi KXNBAGAME: 34 Events",
   "Polymarket nba: 100 Events",
-  "ESPN-Spielplan: 4 Tage abgefragt, 395 Spiele in der Saison",
-  "ESPN-Boxscores: 11 neue Spiele, Minuten für 489 Spieler",
-  "Spielerwerte: 0 neue Spielberichte, 489 Spieler",
+  "ESPN-Spielplan: 4 Tage abgefragt, 397 Spiele in der Saison",
+  "ESPN-Boxscores: 2 neue Spiele, Minuten für 489 Spieler",
+  "Spielerwerte: 1 neue Spielberichte, 489 Spieler",
   "Basketball-Reference Ratings 2027: 30 Teams",
   "Basketball-Reference Ratings 2026: 30 Teams",
   "Basketball-Reference Tempo 2027: 31 Teams",
   "Basketball-Reference Spieler 2027: 506 Einträge",
   "Basketball-Reference Spieler 2026: 661 Einträge",
-  "ESPN Verletzungen: 94 Einträge",
-  "NBA-Verletzungsbericht 15.12. 05:00 ET: 18 Spieler, 0 Teams noch nicht gemeldet",
-  "Quoten basketball_nba: 2 Events, 2 mit Buchmacher-Quoten",
-  "OddsPapi: 11 Spielerwetten-Linien",
-  "OddsPapi: 2 Buchmacher-Einträge an 2 Spiele gehängt (bet365.de, bwin.de) · Handicap-Linien plausibel 0, verworfen 0 · 111 von 250 Abfragen diesen Monat",
-  "Streuung: Markt None, Modell nutzt 13.2864",
-  "NBA: 2 Spiele bewertet, 0 mit Value-Wette",
-  "Spielerwetten: 22 Linien in 1 Spielen simuliert, 0 ✓",
-  "Trefferliste: 0 Prognosen ausgewertet",
-  "Tagesschein 2026-12-15: 0 Wetten (0.00 €) aus 0 Tipps · Kasse 100.00 €",
-  "Spielerwetten lernen: 2480 Spieler-Einsätze geprüft, Korrektur {'pts': 1.0056, 'reb': 1.0537, 'ast': 0.97, 'fg3m': 0.9817}",
-  "Vertrauen in die Simulation: 31 neue Linien ausgewertet · Abweichung ab 0 %: 0.67 (n=5034), Abweichung ab 5 %: 0.70 (n=2929), Abweichung ab 10 %: 0.70 (n=1604), Abweichung ab 15 %: 0.30 (n=1043)",
-  "Selbstkorrektur: Tipps trafen 39% (vorhergesagt 48%) → k = 0.35 (bestes 0.05, n=218)",
-  "Kalibrierung: 140 NBA-Spiele ausgewertet, 12 Werte angepasst",
-  "Darts: 8 WM-Matches heute mit bet365-Quoten · Maßstab Betfair-Börse · OddsPapi 113 Abfragen diesen Monat",
-  "Darts: ohne Wikipedia-Average (nur Markt): Daniel Larsson, Andras Borbely, Archie Self",
-  "Darts-Tagesschein 2026-12-15: 0 Wetten aus 0 ⚡-Tipps · Kasse 100.00 €"
+  "ESPN Verletzungen: 99 Einträge",
+  "NBA-Verletzungsbericht 16.12. 04:00 ET: 114 Spieler, 2 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 13 Events, 13 mit Buchmacher-Quoten",
+  "OddsPapi: 3735 Spielerwetten-Linien",
+  "OddsPapi: 26 Buchmacher-Einträge an 13 Spiele gehängt (bet365.de, bwin.de) · Handicap-Linien plausibel 14, verworfen 0 · 119 von 250 Abfragen diesen Monat",
+  "Streuung: Markt 12.7, Modell nutzt 13.3015",
+  "NBA: 13 Spiele bewertet, 0 mit Value-Wette",
+  "Spielerwetten: 3698 Linien in 13 Spielen simuliert, 0 ✓",
+  "Trefferliste: 1 Prognosen ausgewertet",
+  "Tagesschein 2026-12-16: 1 Wetten (10.00 €) aus 1 Tipps · Kasse 100.00 €",
+  "Push-Nachricht „Tagesschein des Modells“: gesendet",
+  "Spielerwetten lernen: 2500 Spieler-Einsätze geprüft, Korrektur {'pts': 1.0077, 'reb': 1.05, 'ast': 0.9693, 'fg3m': 0.9861}",
+  "Vertrauen in die Simulation: 10 neue Linien ausgewertet · Abweichung ab 0 %: 0.67 (n=5036), Abweichung ab 5 %: 0.70 (n=2929), Abweichung ab 10 %: 0.70 (n=1608), Abweichung ab 15 %: 0.30 (n=1047)",
+  "Selbstkorrektur: Tipps trafen 39% (vorhergesagt 48%) → k = 0.38 (bestes 0.10, n=219)",
+  "Kalibrierung: 142 NBA-Spiele ausgewertet, 12 Werte angepasst",
+  "Darts: 8 WM-Matches heute mit bet365-Quoten · Maßstab Betfair-Börse · OddsPapi 121 Abfragen diesen Monat",
+  "Darts: ohne Wikipedia-Average (nur Markt): Christian Perez, Dawid Herberg",
+  "Darts-Tagesschein 2026-12-16: 1 Wetten aus 1 ⚡-Tipps · Kasse 100.00 €",
+  "Push-Nachricht „🎯 Darts-WM Tagesschein“: gesendet"
  ],
  "propStats": {
   "by": {
@@ -161,52 +163,21 @@
  ],
  "params": {
   "nba": {
-   "team_scale": 0.4276,
-   "player_scale": 0.4683,
-   "hca": 1.0424,
-   "rest_scale": 0.6175,
-   "inj_scale": 0.6625,
-   "sched_scale": 0.2134,
-   "travel_scale": 1.1409,
-   "form_scale": 0.1596,
-   "sd_margin": 13.3015,
-   "sd_total": 18.7422,
-   "total_bias": -2.261,
-   "conf": 0.6086
+   "team_scale": 0.4238,
+   "player_scale": 0.4646,
+   "hca": 1.0491,
+   "rest_scale": 0.6071,
+   "inj_scale": 0.6571,
+   "sched_scale": 0.1963,
+   "travel_scale": 1.1697,
+   "form_scale": 0.1573,
+   "sd_margin": 13.3084,
+   "sd_total": 18.6908,
+   "total_bias": -2.2276,
+   "conf": 0.624
   },
   "n": {
-   "nba": 140
+   "nba": 142
   }
- },
- "pregameUpdated": "2026-12-16T00:29:26.509399+00:00",
- "pregameLog": [
-  "Kalshi KXNBAGAME: 35 Events",
-  "Polymarket nba: 100 Events",
-  "Basketball-Reference Ratings 2027: 30 Teams",
-  "Basketball-Reference Ratings 2026: 30 Teams",
-  "Basketball-Reference Tempo 2027: 31 Teams",
-  "Basketball-Reference Spieler 2027: 506 Einträge",
-  "Basketball-Reference Spieler 2026: 661 Einträge",
-  "ESPN Verletzungen: 101 Einträge",
-  "NBA-Verletzungsbericht 15.12. 19:15 ET: 134 Spieler, 0 Teams noch nicht gemeldet",
-  "Quoten basketball_nba: 8 Events, 8 mit Buchmacher-Quoten",
-  "OddsPapi: 1319 Spielerwetten-Linien",
-  "OddsPapi: 29 Buchmacher-Einträge an 8 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 24, verworfen 0 · 117 von 250 Abfragen diesen Monat",
-  "Streuung: Markt None, Modell nutzt 13.3015",
-  "NBA: 8 Spiele bewertet, 1 mit Value-Wette",
-  "Basketball-Reference Saisonwerte 2027: 498 Spieler",
-  "Spielerwetten: 1418 Linien in 6 Spielen simuliert, 1 ✓",
-  "Spielerwetten vor Spielbeginn: 0 bestätigt, 0 schwächer, 0 zurückziehen, 0 geprüft",
-  "Spielerwetten Schlussquoten: 0",
-  "Abend-Update NBA: 2 Spiele mit geänderter Empfehlung",
-  "Schlussquoten: 2 Prognosen mit CLV"
- ],
- "lateUpdated": "2026-12-16T03:26:18.292542+00:00",
- "resultsUpdated": "2026-12-16T06:24:19.218762+00:00",
- "resultsLog": [
-  "ESPN-Spielplan: 4 Tage abgefragt, 396 Spiele in der Saison",
-  "Spielerwerte: 1 neue Spielberichte, 489 Spieler",
-  "Trefferliste: 1 Prognosen ausgewertet",
-  "Spielerwetten ausgewertet: 1"
- ]
+ }
 }

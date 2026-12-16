@@ -58,6 +58,35 @@
    "candidates": 0,
    "bets": [],
    "frozen": false
+  },
+  "2026-12-16": {
+   "built": "2026-12-16T09:00+00:00",
+   "kasse": 100.0,
+   "frei": 100.0,
+   "candidates": 1,
+   "bets": [
+    {
+     "type": "game",
+     "gameId": "e746cc4d682ab4de0e5f5f8d43e995c2",
+     "game": "UTA @ CHI",
+     "commence": "2026-12-17T01:10:00Z",
+     "kind": "⚡",
+     "market": "Sieg",
+     "side": "away",
+     "line": null,
+     "pick": "Utah Jazz",
+     "odds": 2.15,
+     "book": "888sport",
+     "ev": 0.0201,
+     "p": 0.4745,
+     "est": false,
+     "safe": null,
+     "stake": 10.0,
+     "result": null,
+     "nr": 1
+    }
+   ],
+   "frozen": false
   }
  },
  "previous": [

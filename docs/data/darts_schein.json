@@ -17,6 +17,35 @@
    "candidates": 0,
    "bets": [],
    "frozen": false
+  },
+  "2026-12-16": {
+   "built": "2026-12-16T09:00+00:00",
+   "kasse": 100.0,
+   "frei": 100.0,
+   "candidates": 1,
+   "bets": [
+    {
+     "matchId": "id1900061677222382",
+     "start": "2026-12-16T21:15:00.000Z",
+     "p1": "Luke Humphries",
+     "p2": "Owen Bates",
+     "game": "Luke Humphries – Owen Bates",
+     "key": "hc-2.5",
+     "unit": "Sätze",
+     "line": -2.5,
+     "side": "2",
+     "pick": "Owen Bates +2,5 Sätze",
+     "odds": 2.75,
+     "book": "bet365",
+     "kind": "✓⚡",
+     "ev": 0.022,
+     "p": 0.3716,
+     "stake": 10.0,
+     "result": null,
+     "nr": 1
+    }
+   ],
+   "frozen": false
   }
  },
  "kasse": 100.0,
