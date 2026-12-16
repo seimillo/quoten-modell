@@ -7972,5 +7972,36 @@
   "commence": "2026-12-15T01:40:00Z",
   "result": "win",
   "value": 26
+ },
+ "e57194a2289b9f9bbc6466242a468a0b|devin vassell|pts|14.5|over": {
+  "src": "vor Spielbeginn",
+  "player": "Devin Vassell",
+  "key": "devin vassell",
+  "team": "SAS",
+  "stat": "pts",
+  "statName": "Punkte",
+  "line": 14.5,
+  "side": "over",
+  "odds": 2.6,
+  "book": "op_bet365",
+  "bookName": "bet365",
+  "pSim": 0.5637,
+  "p": 0.4381,
+  "ev": 0.139,
+  "stake": 0.01,
+  "mean": 16.3,
+  "pRaw": 0.5378,
+  "pMkt": 0.4773,
+  "two": false,
+  "v": 2,
+  "safe": false,
+  "risks": [
+   "Gegner Evan Mobley fraglich"
+  ],
+  "alt": [],
+  "game": "SAS @ CLE",
+  "commence": "2026-12-16T01:11:00Z",
+  "result": null,
+  "value": null
  }
 }
