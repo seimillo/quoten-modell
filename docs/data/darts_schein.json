@@ -41,13 +41,15 @@
      "ev": 0.022,
      "p": 0.3716,
      "stake": 10.0,
-     "result": null,
-     "nr": 1
+     "result": "loss",
+     "nr": 1,
+     "value": "3:0"
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": -10.0
   }
  },
- "kasse": 100.0,
- "frei": 100.0
+ "kasse": 90.0,
+ "frei": 90.0
 }

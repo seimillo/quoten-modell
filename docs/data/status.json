@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 155,
-  "settled": 142,
-  "brierModel": 0.23767820809859155,
-  "brierMarket": 0.23909548795774646,
-  "brierRaw": 0.23354790035211268,
+  "settled": 155,
+  "brierModel": 0.2339655718064516,
+  "brierMarket": 0.23569638832258064,
+  "brierRaw": 0.22998508877419355,
   "clvN": 130,
   "clvAvg": -0.025,
   "clvPos": 0.285,
@@ -24,30 +24,30 @@
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 28,
+    "n": 31,
     "pred": 0.39,
-    "real": 0.286
+    "real": 0.258
    },
    {
     "from": 0.45,
     "to": 0.55,
-    "n": 28,
-    "pred": 0.502,
-    "real": 0.5
+    "n": 32,
+    "pred": 0.503,
+    "real": 0.531
    },
    {
     "from": 0.55,
     "to": 0.7,
-    "n": 37,
-    "pred": 0.622,
-    "real": 0.514
+    "n": 40,
+    "pred": 0.619,
+    "real": 0.5
    },
    {
     "from": 0.7,
     "to": 1.0,
-    "n": 30,
-    "pred": 0.774,
-    "real": 0.733
+    "n": 33,
+    "pred": 0.778,
+    "real": 0.758
    }
   ],
   "clvValueN": 5,
@@ -58,9 +58,9 @@
   "kellyBets": 6,
   "kellyGrowth": -0.1014,
   "flashBets": 7,
-  "flashSettled": 6,
-  "flashProfit": 1.8,
-  "flashRoi": 0.03,
+  "flashSettled": 7,
+  "flashProfit": -8.2,
+  "flashRoi": -0.1171,
   "flashClv": 0.0833,
   "flashClvN": 5
  },
@@ -103,9 +103,9 @@
     "roi": -0.0873
    },
    "vorSpiel": {
-    "n": 106,
-    "profit": -2.27,
-    "roi": -0.0021
+    "n": 121,
+    "profit": 66.43,
+    "roi": 0.0549
    },
    "bestaetigt": {
     "n": 22,
@@ -128,19 +128,19 @@
     "roi": 0.0779
    },
    "v2": {
-    "n": 27,
-    "profit": 138.3,
-    "roi": 0.5122,
-    "hit": 0.556
+    "n": 42,
+    "profit": 207.0,
+    "roi": 0.4929,
+    "hit": 0.571
    }
   },
   "clvPos": null,
   "bets": 235,
-  "settled": 219,
-  "profit": -100.87,
-  "roi": -0.0461,
-  "hit": 0.388,
-  "expHit": 0.478,
+  "settled": 234,
+  "profit": -32.17,
+  "roi": -0.0137,
+  "hit": 0.402,
+  "expHit": 0.476,
   "clv": null,
   "clvN": 0
  },
@@ -201,5 +201,14 @@
   "Spielerwetten Schlussquoten: 0",
   "Abend-Update NBA: 10 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 13 Prognosen mit CLV"
+ ],
+ "resultsUpdated": "2026-12-17T06:25:52.976582+00:00",
+ "resultsLog": [
+  "ESPN-Spielplan: 4 Tage abgefragt, 410 Spiele in der Saison",
+  "Spielerwerte: 13 neue Spielberichte, 491 Spieler",
+  "Trefferliste: 13 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 15",
+  "Tagesschein 2026-12-16 abgerechnet: -10.00 € · Kasse jetzt 90.00 €",
+  "Push-Nachricht „Tagesschein 16,12,: -10,00 €“: gesendet"
  ]
 }

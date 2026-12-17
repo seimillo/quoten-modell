@@ -91,7 +91,8 @@
   "evPin": -0.0441,
   "pModel": 0.3317,
   "pPin": 0.2987,
-  "result": null
+  "result": "loss",
+  "value": "3:0"
  },
  "id1900061677222432|hc-2.5|2": {
   "start": "2026-12-16T14:45:00.000Z",
@@ -109,7 +110,8 @@
   "evPin": 0.0157,
   "pModel": 0.3748,
   "pPin": 0.2987,
-  "result": null
+  "result": "loss",
+  "value": "3:0"
  },
  "id1900061677222472|hc-2.5|2": {
   "start": "2026-12-16T19:15:00.000Z",
@@ -127,7 +129,8 @@
   "evPin": -0.1604,
   "pModel": 0.5583,
   "pPin": 0.4262,
-  "result": null
+  "result": "loss",
+  "value": "3:0"
  },
  "id1900061677222450|hc-1.5|2": {
   "start": "2026-12-16T20:15:00.000Z",
@@ -145,7 +148,8 @@
   "evPin": null,
   "pModel": 0.3365,
   "pPin": null,
-  "result": null
+  "result": "loss",
+  "value": "3:1"
  },
  "id1900061677222382|hc-2.5|2": {
   "start": "2026-12-16T21:15:00.000Z",
@@ -163,7 +167,8 @@
   "evPin": 0.022,
   "pModel": 0.4537,
   "pPin": 0.3716,
-  "result": null
+  "result": "loss",
+  "value": "3:0"
  },
  "id1900061677222382|hc-1.5|2": {
   "start": "2026-12-16T21:15:00.000Z",
@@ -181,6 +186,7 @@
   "evPin": null,
   "pModel": 0.1701,
   "pPin": null,
-  "result": null
+  "result": "loss",
+  "value": "3:0"
  }
 }

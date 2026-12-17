@@ -82,11 +82,14 @@
      "est": false,
      "safe": null,
      "stake": 10.0,
-     "result": null,
-     "nr": 1
+     "result": "loss",
+     "nr": 1,
+     "value": "131:96"
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": -10.0,
+   "done": "2026-12-17T06:25+00:00"
   }
  },
  "previous": [
@@ -97,6 +100,6 @@
    "tage": 9
   }
  ],
- "kasse": 100.0,
- "frei": 100.0
+ "kasse": 90.0,
+ "frei": 90.0
 }
