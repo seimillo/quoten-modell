@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-18T08:55:03.508003+00:00",
  "credits": {
-  "remaining": 329.0,
+  "remaining": 326.0,
   "used_now": 3.0
  },
  "stats": {
@@ -11,7 +11,7 @@
   "brierMarket": 0.2354711714556962,
   "brierRaw": 0.23137669594936708,
   "clvN": 145,
-  "clvAvg": -0.0266,
+  "clvAvg": -0.0275,
   "clvPos": 0.283,
   "calibration": [
    {
@@ -134,14 +134,14 @@
    }
   },
   "clvPos": 0.0,
-  "bets": 240,
+  "bets": 272,
   "settled": 238,
   "profit": -7.97,
   "roi": -0.0033,
   "hit": 0.408,
   "expHit": 0.475,
-  "clv": -0.0753,
-  "clvN": 2
+  "clv": -0.0755,
+  "clvN": 11
  },
  "closeUpdated": "2026-12-18T23:07:23.015961+00:00",
  "closeLog": [
@@ -178,5 +178,27 @@
   "n": {
    "nba": 158
   }
- }
+ },
+ "pregameUpdated": "2026-12-18T23:49:58.025218+00:00",
+ "pregameLog": [
+  "Kalshi KXNBAGAME: 40 Events",
+  "Polymarket nba: 100 Events",
+  "Basketball-Reference Ratings 2027: 30 Teams",
+  "Basketball-Reference Ratings 2026: 30 Teams",
+  "Basketball-Reference Tempo 2027: 31 Teams",
+  "Basketball-Reference Spieler 2027: 507 Einträge",
+  "Basketball-Reference Spieler 2026: 661 Einträge",
+  "ESPN Verletzungen: 109 Einträge",
+  "NBA-Verletzungsbericht 18.12. 18:45 ET: 158 Spieler, 0 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 12 Events, 12 mit Buchmacher-Quoten",
+  "OddsPapi: 4427 Spielerwetten-Linien",
+  "OddsPapi: 48 Buchmacher-Einträge an 12 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 36, verworfen 0 · 141 von 250 Abfragen diesen Monat",
+  "Streuung: Markt 13.1, Modell nutzt 13.3427",
+  "NBA: 12 Spiele bewertet, 3 mit Value-Wette",
+  "Spielerwetten: 4505 Linien in 12 Spielen simuliert, 32 ✓",
+  "Spielerwetten vor Spielbeginn: 0 bestätigt, 0 schwächer, 0 zurückziehen, 1 geprüft",
+  "Spielerwetten Schlussquoten: 9",
+  "Abend-Update NBA: 7 Spiele mit geänderter Empfehlung",
+  "Schlussquoten: 12 Prognosen mit CLV"
+ ]
 }
