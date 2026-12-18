@@ -72,8 +72,9 @@
      "ev": 0.0269,
      "p": 0.4564,
      "stake": 10.0,
-     "result": null,
-     "nr": 1
+     "result": "loss",
+     "nr": 1,
+     "value": "3:0"
     },
     {
      "matchId": "id1900061677222384",
@@ -92,8 +93,9 @@
      "ev": 0.024,
      "p": 0.5785,
      "stake": 10.0,
-     "result": null,
-     "nr": 2
+     "result": "win",
+     "nr": 2,
+     "value": "3:2"
     },
     {
      "matchId": "id1900061677222444",
@@ -112,13 +114,15 @@
      "ev": 0.0227,
      "p": 0.6274,
      "stake": 10.0,
-     "result": null,
-     "nr": 3
+     "result": "win",
+     "nr": 3,
+     "value": "2:3"
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": 4.0
   }
  },
- "kasse": 90.0,
- "frei": 90.0
+ "kasse": 94.0,
+ "frei": 94.0
 }
