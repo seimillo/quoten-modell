@@ -129,6 +129,35 @@
    "candidates": 0,
    "bets": [],
    "frozen": false
+  },
+  "2026-12-19": {
+   "built": "2026-12-19T08:45+00:00",
+   "kasse": 94.0,
+   "frei": 94.0,
+   "candidates": 1,
+   "bets": [
+    {
+     "matchId": "id1900061677222292",
+     "start": "2026-12-19T13:40:00.000Z",
+     "p1": "Dave Chisnall",
+     "p2": "Lisa Ashton",
+     "game": "Dave Chisnall – Lisa Ashton",
+     "key": "hc-2.5",
+     "unit": "Sätze",
+     "line": -2.5,
+     "side": "2",
+     "pick": "Lisa Ashton +2,5 Sätze",
+     "odds": 2.1,
+     "book": "bet365",
+     "kind": "✓⚡",
+     "ev": 0.0336,
+     "p": 0.4922,
+     "stake": 10.0,
+     "result": null,
+     "nr": 1
+    }
+   ],
+   "frozen": false
   }
  },
  "kasse": 94.0,

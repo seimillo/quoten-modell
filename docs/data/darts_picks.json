@@ -337,5 +337,41 @@
   "pModel": 0.1354,
   "pPin": null,
   "result": null
+ },
+ "id1900061677222292|hc-2.5|2": {
+  "start": "2026-12-19T13:40:00.000Z",
+  "p1": "Dave Chisnall",
+  "p2": "Lisa Ashton",
+  "key": "hc-2.5",
+  "unit": "Sätze",
+  "line": -2.5,
+  "side": "2",
+  "pick": "Lisa Ashton +2,5 Sätze",
+  "market": "Handicap (Sätze)",
+  "odds": 2.1,
+  "kind": "✓⚡",
+  "ev": 0.1822,
+  "evPin": 0.0336,
+  "pModel": 0.563,
+  "pPin": 0.4922,
+  "result": null
+ },
+ "id1900061677222292|hc-1.5|2": {
+  "start": "2026-12-19T13:40:00.000Z",
+  "p1": "Dave Chisnall",
+  "p2": "Lisa Ashton",
+  "key": "hc-1.5",
+  "unit": "Sätze",
+  "line": -1.5,
+  "side": "2",
+  "pick": "Lisa Ashton +1,5 Sätze",
+  "market": "Handicap (Sätze)",
+  "odds": 4.33,
+  "kind": "✓",
+  "ev": 0.1536,
+  "evPin": null,
+  "pModel": 0.2664,
+  "pPin": null,
+  "result": null
  }
 }
