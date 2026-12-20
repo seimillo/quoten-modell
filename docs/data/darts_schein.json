@@ -158,6 +158,35 @@
     }
    ],
    "frozen": false
+  },
+  "2026-12-20": {
+   "built": "2026-12-20T08:48+00:00",
+   "kasse": 94.0,
+   "frei": 84.0,
+   "candidates": 1,
+   "bets": [
+    {
+     "matchId": "id1900061677222286",
+     "start": "2026-12-20T21:15:00.000Z",
+     "p1": "Luke Littler",
+     "p2": "Adam Sevada",
+     "game": "Luke Littler – Adam Sevada",
+     "key": "hc-2.5",
+     "unit": "Sätze",
+     "line": -2.5,
+     "side": "2",
+     "pick": "Adam Sevada +2,5 Sätze",
+     "odds": 4.5,
+     "book": "bet365",
+     "kind": "✓⚡",
+     "ev": 0.1769,
+     "p": 0.2615,
+     "stake": 10.0,
+     "result": null,
+     "nr": 1
+    }
+   ],
+   "frozen": false
   }
  },
  "kasse": 94.0,
