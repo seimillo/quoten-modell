@@ -1,17 +1,17 @@
 {
  "nba": {
-  "team_scale": 0.4045,
-  "player_scale": 0.4479,
-  "hca": 1.1025,
-  "rest_scale": 0.5098,
-  "inj_scale": 0.6724,
-  "sched_scale": 0.1356,
-  "travel_scale": 1.2719,
-  "form_scale": 0.1267,
-  "sd_margin": 13.3377,
-  "sd_total": 18.4134,
-  "total_bias": -1.9541,
-  "conf": 0.6785
+  "team_scale": 0.4009,
+  "player_scale": 0.4438,
+  "hca": 1.0842,
+  "rest_scale": 0.5165,
+  "inj_scale": 0.6676,
+  "sched_scale": 0.1227,
+  "travel_scale": 1.2936,
+  "form_scale": 0.1198,
+  "sd_margin": 13.3102,
+  "sd_total": 18.3564,
+  "total_bias": -1.8958,
+  "conf": 0.69
  },
  "history": [
   {
@@ -2421,10 +2421,99 @@
      "target": 0.8
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "changes": [
+    {
+     "sport": "NBA",
+     "key": "team_scale",
+     "old": 0.4045,
+     "new": 0.4009,
+     "target": 0.367
+    },
+    {
+     "sport": "NBA",
+     "key": "hca",
+     "old": 1.1025,
+     "new": 1.0842,
+     "target": 0.91
+    },
+    {
+     "sport": "NBA",
+     "key": "rest_scale",
+     "old": 0.5098,
+     "new": 0.5165,
+     "target": 0.58
+    },
+    {
+     "sport": "NBA",
+     "key": "inj_scale",
+     "old": 0.6724,
+     "new": 0.6676,
+     "target": 0.622
+    },
+    {
+     "sport": "NBA",
+     "key": "player_scale",
+     "old": 0.4479,
+     "new": 0.4438,
+     "target": 0.405
+    },
+    {
+     "sport": "NBA",
+     "key": "sched_scale",
+     "old": 0.1356,
+     "new": 0.1227,
+     "target": -0.261
+    },
+    {
+     "sport": "NBA",
+     "key": "travel_scale",
+     "old": 1.2719,
+     "new": 1.2936,
+     "target": 1.849
+    },
+    {
+     "sport": "NBA",
+     "key": "form_scale",
+     "old": 0.1267,
+     "new": 0.1198,
+     "target": 0.054
+    },
+    {
+     "sport": "NBA",
+     "key": "sd_margin",
+     "old": 13.3377,
+     "new": 13.3102,
+     "target": 13.048
+    },
+    {
+     "sport": "NBA",
+     "key": "sd_total",
+     "old": 18.4134,
+     "new": 18.3564,
+     "target": 17.814
+    },
+    {
+     "sport": "NBA",
+     "key": "total_bias",
+     "old": -1.9541,
+     "new": -1.8958,
+     "target": -1.341
+    },
+    {
+     "sport": "NBA",
+     "key": "conf",
+     "old": 0.6785,
+     "new": 0.69,
+     "target": 0.8
+    }
+   ]
   }
  ],
  "n": {
-  "nba": 174
+  "nba": 184
  },
  "version": 2,
  "backtest": "2026-11-23"

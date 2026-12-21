@@ -187,6 +187,35 @@
     }
    ],
    "frozen": false
+  },
+  "2026-12-21": {
+   "built": "2026-12-21T09:04+00:00",
+   "kasse": 94.0,
+   "frei": 74.0,
+   "candidates": 1,
+   "bets": [
+    {
+     "matchId": "id1900061677222258",
+     "start": "2026-12-21T19:15:00.000Z",
+     "p1": "Martin Schindler",
+     "p2": "Karel Sedlacek",
+     "game": "Martin Schindler – Karel Sedlacek",
+     "key": "hc-1.5",
+     "unit": "Sätze",
+     "line": -1.5,
+     "side": "1",
+     "pick": "Martin Schindler -1,5 Sätze",
+     "odds": 1.8,
+     "book": "bet365",
+     "kind": "⚡",
+     "ev": 0.0918,
+     "p": 0.6065,
+     "stake": 10.0,
+     "result": null,
+     "nr": 1
+    }
+   ],
+   "frozen": false
   }
  },
  "kasse": 94.0,
