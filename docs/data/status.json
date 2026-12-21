@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-21T09:04:06.236220+00:00",
  "credits": {
-  "remaining": 302.0,
+  "remaining": 299.0,
   "used_now": 3.0
  },
  "stats": {
@@ -11,7 +11,7 @@
   "brierMarket": 0.23549361445652175,
   "brierRaw": 0.23070313635869563,
   "clvN": 164,
-  "clvAvg": -0.0283,
+  "clvAvg": -0.0279,
   "clvPos": 0.299,
   "calibration": [
    {
@@ -51,7 +51,7 @@
    }
   ],
   "clvValueN": 8,
-  "clvValueAvg": -0.0566,
+  "clvValueAvg": -0.0568,
   "valueBets": 6,
   "profit": -60,
   "roi": -1.0,
@@ -61,7 +61,7 @@
   "flashSettled": 7,
   "flashProfit": -8.2,
   "flashRoi": -0.1171,
-  "flashClv": 0.0053,
+  "flashClv": 0.0042,
   "flashClvN": 7
  },
  "log": [
@@ -136,14 +136,14 @@
    }
   },
   "clvPos": 0.0,
-  "bets": 290,
+  "bets": 306,
   "settled": 290,
   "profit": 5.43,
   "roi": 0.0019,
   "hit": 0.41,
   "expHit": 0.472,
-  "clv": -0.077,
-  "clvN": 14
+  "clv": -0.0765,
+  "clvN": 16
  },
  "closeUpdated": "2026-12-21T23:14:09.545834+00:00",
  "closeLog": [
@@ -180,5 +180,27 @@
   "n": {
    "nba": 184
   }
- }
+ },
+ "pregameUpdated": "2026-12-21T23:52:11.401791+00:00",
+ "pregameLog": [
+  "Kalshi KXNBAGAME: 33 Events",
+  "Polymarket nba: 100 Events",
+  "Basketball-Reference Ratings 2027: 30 Teams",
+  "Basketball-Reference Ratings 2026: 30 Teams",
+  "Basketball-Reference Tempo 2027: 31 Teams",
+  "Basketball-Reference Spieler 2027: 513 Einträge",
+  "Basketball-Reference Spieler 2026: 661 Einträge",
+  "ESPN Verletzungen: 113 Einträge",
+  "NBA-Verletzungsbericht 21.12. 18:45 ET: 132 Spieler, 0 Teams noch nicht gemeldet",
+  "Quoten basketball_nba: 10 Events, 10 mit Buchmacher-Quoten",
+  "OddsPapi: 3505 Spielerwetten-Linien",
+  "OddsPapi: 39 Buchmacher-Einträge an 10 Spiele gehängt (bet365.de, bwin.de, betano.de, 888sport.de) · Handicap-Linien plausibel 29, verworfen 0 · 165 von 250 Abfragen diesen Monat",
+  "Streuung: Markt 13.0, Modell nutzt 13.3102",
+  "NBA: 10 Spiele bewertet, 3 mit Value-Wette",
+  "Spielerwetten: 3593 Linien in 10 Spielen simuliert, 16 ✓",
+  "Spielerwetten vor Spielbeginn: 0 bestätigt, 0 schwächer, 0 zurückziehen, 0 geprüft",
+  "Spielerwetten Schlussquoten: 2",
+  "Abend-Update NBA: 5 Spiele mit geänderter Empfehlung",
+  "Schlussquoten: 10 Prognosen mit CLV"
+ ]
 }
