@@ -216,6 +216,35 @@
     }
    ],
    "frozen": false
+  },
+  "2026-12-22": {
+   "built": "2026-12-22T08:56+00:00",
+   "kasse": 94.0,
+   "frei": 64.0,
+   "candidates": 1,
+   "bets": [
+    {
+     "matchId": "id1900061677222262",
+     "start": "2026-12-22T22:15:00.000Z",
+     "p1": "Ross Smith",
+     "p2": "Rob Owen",
+     "game": "Ross Smith – Rob Owen",
+     "key": "hc1.5",
+     "unit": "Sätze",
+     "line": 1.5,
+     "side": "1",
+     "pick": "Ross Smith +1,5 Sätze",
+     "odds": 1.08,
+     "book": "bet365",
+     "kind": "⚡",
+     "ev": 0.0465,
+     "p": 0.969,
+     "stake": 10.0,
+     "result": null,
+     "nr": 1
+    }
+   ],
+   "frozen": false
   }
  },
  "kasse": 94.0,

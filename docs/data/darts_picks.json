@@ -445,5 +445,41 @@
   "pModel": 0.4711,
   "pPin": 0.6065,
   "result": null
+ },
+ "id1900061677222264|hc-1.5|2": {
+  "start": "2026-12-22T13:45:00.000Z",
+  "p1": "Niels Zonneveld",
+  "p2": "Paolo Nebrida",
+  "key": "hc-1.5",
+  "unit": "Sätze",
+  "line": -1.5,
+  "side": "2",
+  "pick": "Paolo Nebrida +1,5 Sätze",
+  "market": "Handicap (Sätze)",
+  "odds": 3.25,
+  "kind": "✓",
+  "ev": 0.19,
+  "evPin": null,
+  "pModel": 0.3661,
+  "pPin": null,
+  "result": null
+ },
+ "id1900061677222262|hc1.5|1": {
+  "start": "2026-12-22T22:15:00.000Z",
+  "p1": "Ross Smith",
+  "p2": "Rob Owen",
+  "key": "hc1.5",
+  "unit": "Sätze",
+  "line": 1.5,
+  "side": "1",
+  "pick": "Ross Smith +1,5 Sätze",
+  "market": "Handicap (Sätze)",
+  "odds": 1.08,
+  "kind": "⚡",
+  "ev": -0.0439,
+  "evPin": 0.0465,
+  "pModel": 0.8853,
+  "pPin": 0.969,
+  "result": null
  }
 }
