@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-21T09:04:06.236220+00:00",
  "credits": {
-  "remaining": 299.0,
+  "remaining": 296.0,
   "used_now": 3.0
  },
  "stats": {
@@ -11,7 +11,7 @@
   "brierMarket": 0.23549361445652175,
   "brierRaw": 0.23070313635869563,
   "clvN": 164,
-  "clvAvg": -0.0279,
+  "clvAvg": -0.0274,
   "clvPos": 0.299,
   "calibration": [
    {
@@ -51,7 +51,7 @@
    }
   ],
   "clvValueN": 8,
-  "clvValueAvg": -0.0568,
+  "clvValueAvg": -0.0461,
   "valueBets": 6,
   "profit": -60,
   "roi": -1.0,
@@ -61,7 +61,7 @@
   "flashSettled": 7,
   "flashProfit": -8.2,
   "flashRoi": -0.1171,
-  "flashClv": 0.0042,
+  "flashClv": 0.0163,
   "flashClvN": 7
  },
  "log": [
@@ -202,5 +202,6 @@
   "Spielerwetten Schlussquoten: 2",
   "Abend-Update NBA: 5 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 10 Prognosen mit CLV"
- ]
+ ],
+ "lateUpdated": "2026-12-22T03:32:55.840100+00:00"
 }
