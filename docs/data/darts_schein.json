@@ -246,6 +246,55 @@
     }
    ],
    "frozen": false
+  },
+  "2026-12-23": {
+   "built": "2026-12-23T08:56+00:00",
+   "kasse": 94.0,
+   "frei": 64.0,
+   "candidates": 2,
+   "bets": [
+    {
+     "matchId": "id1900061677222344",
+     "start": "2026-12-23T13:45:00.000Z",
+     "p1": "Ryan Joyce",
+     "p2": "Nitin Kumar",
+     "game": "Ryan Joyce – Nitin Kumar",
+     "key": "hc-1.5",
+     "unit": "Sätze",
+     "line": -1.5,
+     "side": "2",
+     "pick": "Nitin Kumar +1,5 Sätze",
+     "odds": 3.25,
+     "book": "bet365",
+     "kind": "✓⚡",
+     "ev": 0.0303,
+     "p": 0.317,
+     "stake": 10.0,
+     "result": null,
+     "nr": 1
+    },
+    {
+     "matchId": "id1900061677222354",
+     "start": "2026-12-23T19:15:00.000Z",
+     "p1": "Wessel Nijman",
+     "p2": "Max Hopp",
+     "game": "Wessel Nijman – Max Hopp",
+     "key": "hc-2.5",
+     "unit": "Sätze",
+     "line": -2.5,
+     "side": "2",
+     "pick": "Max Hopp +2,5 Sätze",
+     "odds": 1.63,
+     "book": "bet365",
+     "kind": "⚡",
+     "ev": 0.0343,
+     "p": 0.6345,
+     "stake": 10.0,
+     "result": null,
+     "nr": 2
+    }
+   ],
+   "frozen": false
   }
  },
  "kasse": 94.0,

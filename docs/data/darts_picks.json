@@ -481,5 +481,41 @@
   "pModel": 0.8853,
   "pPin": 0.969,
   "result": null
+ },
+ "id1900061677222344|hc-1.5|2": {
+  "start": "2026-12-23T13:45:00.000Z",
+  "p1": "Ryan Joyce",
+  "p2": "Nitin Kumar",
+  "key": "hc-1.5",
+  "unit": "Sätze",
+  "line": -1.5,
+  "side": "2",
+  "pick": "Nitin Kumar +1,5 Sätze",
+  "market": "Handicap (Sätze)",
+  "odds": 3.25,
+  "kind": "✓⚡",
+  "ev": 0.12,
+  "evPin": 0.0303,
+  "pModel": 0.3446,
+  "pPin": 0.317,
+  "result": null
+ },
+ "id1900061677222354|hc-2.5|2": {
+  "start": "2026-12-23T19:15:00.000Z",
+  "p1": "Wessel Nijman",
+  "p2": "Max Hopp",
+  "key": "hc-2.5",
+  "unit": "Sätze",
+  "line": -2.5,
+  "side": "2",
+  "pick": "Max Hopp +2,5 Sätze",
+  "market": "Handicap (Sätze)",
+  "odds": 1.63,
+  "kind": "⚡",
+  "ev": -0.0743,
+  "evPin": 0.0343,
+  "pModel": 0.5679,
+  "pPin": 0.6345,
+  "result": null
  }
 }
