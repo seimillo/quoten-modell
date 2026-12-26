@@ -6,10 +6,10 @@
  },
  "stats": {
   "total": 217,
-  "settled": 212,
-  "brierModel": 0.2308737388207547,
-  "brierMarket": 0.2341803287735849,
-  "brierRaw": 0.2275706411792453,
+  "settled": 217,
+  "brierModel": 0.23151286460829493,
+  "brierMarket": 0.23512778705069123,
+  "brierRaw": 0.22813480852534562,
   "clvN": 175,
   "clvAvg": -0.0265,
   "clvPos": 0.314,
@@ -24,9 +24,9 @@
    {
     "from": 0.3,
     "to": 0.45,
-    "n": 42,
-    "pred": 0.384,
-    "real": 0.238
+    "n": 44,
+    "pred": 0.385,
+    "real": 0.227
    },
    {
     "from": 0.45,
@@ -38,16 +38,16 @@
    {
     "from": 0.55,
     "to": 0.7,
-    "n": 53,
+    "n": 55,
     "pred": 0.62,
     "real": 0.491
    },
    {
     "from": 0.7,
     "to": 1.0,
-    "n": 45,
-    "pred": 0.774,
-    "real": 0.756
+    "n": 46,
+    "pred": 0.773,
+    "real": 0.739
    }
   ],
   "clvValueN": 9,
@@ -103,9 +103,9 @@
     "roi": -0.0142
    },
    "vorSpiel": {
-    "n": 197,
-    "profit": 97.23,
-    "roi": 0.0494
+    "n": 199,
+    "profit": 77.23,
+    "roi": 0.0388
    },
    "bestaetigt": {
     "n": 22,
@@ -128,19 +128,19 @@
     "roi": 0.211
    },
    "v2": {
-    "n": 131,
-    "profit": 318.5,
-    "roi": 0.2431,
-    "hit": 0.481
+    "n": 133,
+    "profit": 298.5,
+    "roi": 0.2244,
+    "hit": 0.474
    }
   },
   "clvPos": 0.0,
   "bets": 327,
-  "settled": 325,
-  "profit": 79.33,
-  "roi": 0.0246,
-  "hit": 0.412,
-  "expHit": 0.464,
+  "settled": 327,
+  "profit": 59.33,
+  "roi": 0.0183,
+  "hit": 0.409,
+  "expHit": 0.463,
   "clv": -0.0765,
   "clvN": 16
  },
@@ -203,10 +203,11 @@
   "Abend-Update NBA: 1 Spiele mit geänderter Empfehlung",
   "Schlussquoten: 1 Prognosen mit CLV"
  ],
- "resultsUpdated": "2026-12-25T12:40:12.477625+00:00",
+ "resultsUpdated": "2026-12-26T11:57:34.219915+00:00",
  "resultsLog": [
-  "ESPN-Spielplan: 4 Tage abgefragt, 467 Spiele in der Saison",
-  "Spielerwerte: 0 neue Spielberichte, 505 Spieler",
-  "Trefferliste: 0 Prognosen ausgewertet"
+  "ESPN-Spielplan: 4 Tage abgefragt, 472 Spiele in der Saison",
+  "Spielerwerte: 5 neue Spielberichte, 506 Spieler",
+  "Trefferliste: 5 Prognosen ausgewertet",
+  "Spielerwetten ausgewertet: 2"
  ]
 }

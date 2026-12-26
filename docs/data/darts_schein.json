@@ -243,11 +243,12 @@
      "ev": 0.0465,
      "p": 0.969,
      "stake": 10.0,
-     "result": null,
+     "result": "push",
      "nr": 1
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": 0.0
   },
   "2026-12-23": {
    "built": "2026-12-23T08:56+00:00",
@@ -300,5 +301,5 @@
   }
  },
  "kasse": 94.0,
- "frei": 64.0
+ "frei": 74.0
 }
