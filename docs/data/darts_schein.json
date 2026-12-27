@@ -273,7 +273,7 @@
      "ev": 0.0303,
      "p": 0.317,
      "stake": 10.0,
-     "result": null,
+     "result": "push",
      "nr": 1
     },
     {
@@ -293,13 +293,14 @@
      "ev": 0.0343,
      "p": 0.6345,
      "stake": 10.0,
-     "result": null,
+     "result": "push",
      "nr": 2
     }
    ],
-   "frozen": false
+   "frozen": false,
+   "gain": 0.0
   }
  },
  "kasse": 94.0,
- "frei": 74.0
+ "frei": 94.0
 }
