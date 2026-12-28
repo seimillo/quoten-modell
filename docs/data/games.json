@@ -5179,10 +5179,10 @@
   "eid": "401910196",
   "home": "Cleveland Cavaliers",
   "away": "Washington Wizards",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 123,
+  "as": 104
  },
  {
   "date": "2026-12-27",
@@ -5190,10 +5190,10 @@
   "eid": "401910203",
   "home": "Denver Nuggets",
   "away": "Indiana Pacers",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 125,
+  "as": 102
  },
  {
   "date": "2026-12-27",
@@ -5201,10 +5201,10 @@
   "eid": "401910201",
   "home": "Detroit Pistons",
   "away": "Portland Trail Blazers",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 104,
+  "as": 97
  },
  {
   "date": "2026-12-27",
@@ -5212,10 +5212,10 @@
   "eid": "401910204",
   "home": "Golden State Warriors",
   "away": "Minnesota Timberwolves",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 105,
+  "as": 104
  },
  {
   "date": "2026-12-27",
@@ -5223,10 +5223,10 @@
   "eid": "401910195",
   "home": "Houston Rockets",
   "away": "Oklahoma City Thunder",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 102,
+  "as": 119
  },
  {
   "date": "2026-12-27",
@@ -5234,10 +5234,10 @@
   "eid": "401910205",
   "home": "LA Clippers",
   "away": "Philadelphia 76ers",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 117,
+  "as": 119
  },
  {
   "date": "2026-12-27",
@@ -5245,10 +5245,10 @@
   "eid": "401910206",
   "home": "Los Angeles Lakers",
   "away": "Memphis Grizzlies",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 110,
+  "as": 98
  },
  {
   "date": "2026-12-27",
@@ -5256,10 +5256,10 @@
   "eid": "401910197",
   "home": "Miami Heat",
   "away": "Charlotte Hornets",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 123,
+  "as": 129
  },
  {
   "date": "2026-12-27",
@@ -5267,10 +5267,10 @@
   "eid": "401910198",
   "home": "New York Knicks",
   "away": "Brooklyn Nets",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 115,
+  "as": 106
  },
  {
   "date": "2026-12-27",
@@ -5278,10 +5278,10 @@
   "eid": "401910199",
   "home": "Orlando Magic",
   "away": "Milwaukee Bucks",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 113,
+  "as": 92
  },
  {
   "date": "2026-12-27",
@@ -5289,10 +5289,10 @@
   "eid": "401910200",
   "home": "Sacramento Kings",
   "away": "Utah Jazz",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 117,
+  "as": 122
  },
  {
   "date": "2026-12-27",
@@ -5300,6 +5300,50 @@
   "eid": "401910202",
   "home": "San Antonio Spurs",
   "away": "Atlanta Hawks",
+  "done": true,
+  "neutral": false,
+  "hs": 132,
+  "as": 96
+ },
+ {
+  "date": "2026-12-28",
+  "start": "2026-12-29T01:00Z",
+  "eid": "401910208",
+  "home": "Boston Celtics",
+  "away": "Cleveland Cavaliers",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-28",
+  "start": "2026-12-29T03:30Z",
+  "eid": "401910210",
+  "home": "Denver Nuggets",
+  "away": "Minnesota Timberwolves",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-28",
+  "start": "2026-12-29T02:00Z",
+  "eid": "401910209",
+  "home": "Phoenix Suns",
+  "away": "Golden State Warriors",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2026-12-28",
+  "start": "2026-12-29T00:30Z",
+  "eid": "401910207",
+  "home": "Toronto Raptors",
+  "away": "New Orleans Pelicans",
   "done": false,
   "neutral": false,
   "hs": null,
