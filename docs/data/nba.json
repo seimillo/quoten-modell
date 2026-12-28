@@ -1,5 +1,403 @@
 [
  {
+  "id": "ceaad85f17bd8cb38c3d891b53f18dc7",
+  "sportKey": "basketball_nba",
+  "sport": "NBA",
+  "commence": "2026-12-29T00:40:00Z",
+  "away": "New Orleans Pelicans",
+  "home": "Toronto Raptors",
+  "abbrA": "NOP",
+  "abbrH": "TOR",
+  "margin": 3.3,
+  "total": 223.0,
+  "poss": 97.9,
+  "ptsA": 109.8,
+  "ptsH": 113.1,
+  "pModelHome": 0.598,
+  "pMarketHome": 0.6639,
+  "pFinalHome": 0.6171,
+  "parts": [
+   {
+    "n": "Team-Stärke & Tempo",
+    "m": 4.3,
+    "info": "Gewicht 0.84"
+   },
+   {
+    "n": "Verletzungen (gegen Team-Ratings)",
+    "m": -1.2,
+    "info": "NOP −0.0, TOR −1.1 Punkte · Gewicht 1.10"
+   },
+   {
+    "n": "Heimvorteil",
+    "m": 1.0
+   },
+   {
+    "n": "Ruhe & Zeitzone",
+    "m": 0.2,
+    "info": "Ruhetage NOP 1, TOR 1"
+   },
+   {
+    "n": "Reise",
+    "m": -0.7,
+    "info": "NOP 277 km, TOR 844 km (gewichtet)"
+   },
+   {
+    "n": "Form (letzte 10)",
+    "m": -0.3,
+    "info": "Abweichung vom erwarteten Ergebnis, zur Null gezogen"
+   }
+  ],
+  "ratings": {
+   "away": {
+    "off": -2.45,
+    "def": -2.99,
+    "pace": 99.3,
+    "w": 0.62,
+    "netCur": -6.87,
+    "netPrior": -4.4
+   },
+   "home": {
+    "off": -0.07,
+    "def": -0.08,
+    "pace": 96.4,
+    "w": 0.61,
+    "netCur": -1.39,
+    "netPrior": 2.52
+   }
+  },
+  "lineup": {
+   "away": {
+    "net": null,
+    "min": 0
+   },
+   "home": {
+    "net": null,
+    "min": 0
+   }
+  },
+  "schedule": {
+   "away": {
+    "rest": 1,
+    "dens": 0,
+    "km": 276.7793519432441,
+    "n": 34
+   },
+   "home": {
+    "rest": 1,
+    "dens": 0,
+    "km": 844.489034117132,
+    "n": 33
+   }
+  },
+  "kalshi": {
+   "a": 33.5,
+   "b": 66.5,
+   "vol": 7430
+  },
+  "polymarket": {
+   "pA": 0.335,
+   "pB": 0.665,
+   "volume": 7620
+  },
+  "bookKey": "winamax_de",
+  "bookName": "Winamax",
+  "whales": {
+   "trades": [
+    {
+     "side": "B",
+     "team": "Toronto Raptors",
+     "usd": 1076,
+     "price": 0.64,
+     "buy": true,
+     "ts": 1798368923,
+     "wallet": "Weighty-Observatory-Skeleton (0x43b1…a984)"
+    }
+   ],
+   "usdA": 0,
+   "usdB": 1076
+  },
+  "injuries": {
+   "away": [
+    {
+     "player": "Malik Dia",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0
+    },
+    {
+     "player": "AJ Johnson",
+     "status": "Out",
+     "info": "G League - On Assignment",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.0,
+     "bpm": -3.5,
+     "mpg": 8.6,
+     "loss": 0.0
+    },
+    {
+     "player": "Jaron Pierre Jr.",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0
+    },
+    {
+     "player": "Julian Reese",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.0,
+     "bpm": -2.6,
+     "mpg": 30.9,
+     "loss": 0.0
+    }
+   ],
+   "home": [
+    {
+     "player": "Scottie Barnes",
+     "status": "Out",
+     "info": "Injury/Illness - Right Knee Strain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 3.7,
+     "bpm": 3.2,
+     "mpg": 33.5,
+     "loss": 1.01
+    },
+    {
+     "player": "Jamison Battle",
+     "status": "Questionable",
+     "info": "Injury/Illness - Left Ankle Sprain",
+     "src": "NBA",
+     "pOut": 0.45,
+     "value": 0.0,
+     "bpm": -1.7,
+     "mpg": 8.5,
+     "loss": 0.01
+    },
+    {
+     "player": "Trayce Jackson-Davis",
+     "status": "Out",
+     "info": "Injury/Illness - Left Ankle Sprain",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 0.3,
+     "bpm": -0.8,
+     "mpg": 11.4,
+     "loss": 0.08
+    },
+    {
+     "player": "Tyreke Key",
+     "status": "Out",
+     "info": "G League - Two-Way",
+     "src": "NBA",
+     "pOut": 1.0
+    },
+    {
+     "player": "Kawhi Leonard",
+     "status": "Out",
+     "info": "Injury/Illness - Left Knee Surgery",
+     "src": "NBA",
+     "pOut": 1.0,
+     "value": 5.3,
+     "bpm": 6.0,
+     "mpg": 32.1,
+     "loss": 0.0
+    }
+   ]
+  },
+  "bets": [
+   {
+    "market": "Sieg",
+    "pick": "New Orleans Pelicans",
+    "odds": 3.0,
+    "line": null,
+    "side": "away",
+    "book": "leovegas_se",
+    "bookName": "LeoVegas",
+    "pModel": 0.402,
+    "pMarket": 0.3361,
+    "p": 0.3829,
+    "ev": 0.1488,
+    "evRaw": 0.206,
+    "evPin": 0.0117,
+    "pPin": 0.3372,
+    "mainOdds": 2.9,
+    "mainBook": "Winamax",
+    "nBooks": 5,
+    "why": "Spiel erst in einer späteren Nacht – Tipp kommt dann",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Sieg",
+    "pick": "Toronto Raptors",
+    "odds": 1.43,
+    "line": null,
+    "side": "home",
+    "book": "betway",
+    "bookName": "Betway",
+    "pModel": 0.598,
+    "pMarket": 0.6639,
+    "p": 0.6171,
+    "ev": -0.1176,
+    "evRaw": -0.1449,
+    "evPin": -0.0522,
+    "pPin": 0.6628,
+    "mainOdds": 1.43,
+    "mainBook": "Winamax",
+    "nBooks": 5,
+    "why": "EV unter 3 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "New Orleans Pelicans +6.5",
+    "odds": 1.91,
+    "line": 6.5,
+    "side": "away",
+    "book": "leovegas_se",
+    "bookName": "LeoVegas",
+    "pModel": 0.5952,
+    "pMarket": 0.4942,
+    "p": 0.566,
+    "ev": 0.081,
+    "evRaw": 0.1368,
+    "evPin": null,
+    "pPin": null,
+    "mainOdds": null,
+    "mainBook": "Winamax",
+    "nBooks": 2,
+    "why": "nur eine Wette pro Spiel: New Orleans Pelicans ist besser",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Handicap",
+    "pick": "Toronto Raptors -6.5",
+    "odds": 2.0,
+    "line": -6.5,
+    "side": "home",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.4048,
+    "pMarket": 0.5058,
+    "p": 0.434,
+    "ev": -0.1319,
+    "evRaw": -0.1903,
+    "evPin": null,
+    "pPin": null,
+    "mainOdds": null,
+    "mainBook": "Winamax",
+    "nBooks": 2,
+    "why": "ohne Pinnacle EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Über 223.5",
+    "odds": 1.91,
+    "line": 223.5,
+    "side": "over",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.4887,
+    "pMarket": 0.5,
+    "p": 0.492,
+    "ev": -0.0603,
+    "evRaw": -0.0666,
+    "evPin": null,
+    "pPin": null,
+    "mainOdds": null,
+    "mainBook": "Winamax",
+    "nBooks": 1,
+    "why": "ohne Pinnacle EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   },
+   {
+    "market": "Gesamtpunkte",
+    "pick": "Unter 223.5",
+    "odds": 1.91,
+    "line": 223.5,
+    "side": "under",
+    "book": "sport888",
+    "bookName": "888sport",
+    "pModel": 0.5113,
+    "pMarket": 0.5,
+    "p": 0.508,
+    "ev": -0.0297,
+    "evRaw": -0.0234,
+    "evPin": null,
+    "pPin": null,
+    "mainOdds": null,
+    "mainBook": "Winamax",
+    "nBooks": 1,
+    "why": "ohne Pinnacle EV unter 5 %",
+    "value": false,
+    "stake": 0.0
+   }
+  ],
+  "best": {
+   "market": "Sieg",
+   "pick": "New Orleans Pelicans",
+   "odds": 3.0,
+   "line": null,
+   "side": "away",
+   "book": "leovegas_se",
+   "bookName": "LeoVegas",
+   "pModel": 0.402,
+   "pMarket": 0.3361,
+   "p": 0.3829,
+   "ev": 0.1488,
+   "evRaw": 0.206,
+   "evPin": 0.0117,
+   "pPin": 0.3372,
+   "mainOdds": 2.9,
+   "mainBook": "Winamax",
+   "nBooks": 5,
+   "why": "Spiel erst in einer späteren Nacht – Tipp kommt dann",
+   "value": false,
+   "stake": 0.0
+  },
+  "hasValue": false,
+  "flash": null,
+  "sideA": "Toronto Raptors",
+  "pickLabel": "New Orleans Pelicans @ Toronto Raptors",
+  "conf": 0.7106,
+  "feat": {
+   "team": 5.173,
+   "player": 0.0,
+   "alt": 0.0,
+   "rest": 0.3,
+   "inj": -1.093,
+   "sched": 0,
+   "travel": -0.568,
+   "form": -2.16,
+   "TOTraw": 224.81,
+   "pModelRaw": 0.598,
+   "pMarket": 0.6639
+  },
+  "links": {},
+  "injuryReport": "2026-12-27 21:15 ET",
+  "reportMissing": {
+   "home": false,
+   "away": false
+  },
+  "sdUsed": 13.2909,
+  "sdMarket": null,
+  "laterNight": true,
+  "middayBest": null,
+  "eveningUpdate": "2026-12-28T02:21:34.679954+00:00",
+  "updateKind": "abends",
+  "changed": false
+ },
+ {
   "id": "905903cb978f25e3d19378be9f4d166a",
   "sportKey": "basketball_nba",
   "sport": "NBA",
