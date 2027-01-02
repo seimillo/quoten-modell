@@ -5619,10 +5619,10 @@
   "eid": "401910236",
   "home": "Detroit Pistons",
   "away": "Orlando Magic",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 119,
+  "as": 104
  },
  {
   "date": "2027-01-01",
@@ -5630,10 +5630,10 @@
   "eid": "401910239",
   "home": "Houston Rockets",
   "away": "Dallas Mavericks",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 104,
+  "as": 114
  },
  {
   "date": "2027-01-01",
@@ -5641,10 +5641,10 @@
   "eid": "401910238",
   "home": "Milwaukee Bucks",
   "away": "Philadelphia 76ers",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 101,
+  "as": 113
  },
  {
   "date": "2027-01-01",
@@ -5652,10 +5652,10 @@
   "eid": "401910237",
   "home": "Toronto Raptors",
   "away": "LA Clippers",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 130,
+  "as": 95
  },
  {
   "date": "2027-01-01",
@@ -5663,10 +5663,10 @@
   "eid": "401910240",
   "home": "Utah Jazz",
   "away": "Boston Celtics",
-  "done": false,
+  "done": true,
   "neutral": false,
-  "hs": null,
-  "as": null
+  "hs": 107,
+  "as": 121
  },
  {
   "date": "2027-01-01",
@@ -5674,6 +5674,116 @@
   "eid": "401910235",
   "home": "Washington Wizards",
   "away": "San Antonio Spurs",
+  "done": true,
+  "neutral": false,
+  "hs": 101,
+  "as": 120
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T00:30Z",
+  "eid": "401910245",
+  "home": "Atlanta Hawks",
+  "away": "Dallas Mavericks",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-02T18:00Z",
+  "eid": "401910241",
+  "home": "Charlotte Hornets",
+  "away": "Cleveland Cavaliers",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T01:00Z",
+  "eid": "401910246",
+  "home": "Chicago Bulls",
+  "away": "Los Angeles Lakers",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-02T22:00Z",
+  "eid": "401910242",
+  "home": "Denver Nuggets",
+  "away": "New York Knicks",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T01:30Z",
+  "eid": "401910248",
+  "home": "Golden State Warriors",
+  "away": "Brooklyn Nets",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T00:00Z",
+  "eid": "401910243",
+  "home": "Indiana Pacers",
+  "away": "Minnesota Timberwolves",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T00:00Z",
+  "eid": "401910244",
+  "home": "New Orleans Pelicans",
+  "away": "Miami Heat",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T01:00Z",
+  "eid": "401910247",
+  "home": "Oklahoma City Thunder",
+  "away": "Utah Jazz",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T02:00Z",
+  "eid": "401910249",
+  "home": "Phoenix Suns",
+  "away": "Sacramento Kings",
+  "done": false,
+  "neutral": false,
+  "hs": null,
+  "as": null
+ },
+ {
+  "date": "2027-01-02",
+  "start": "2027-01-03T03:00Z",
+  "eid": "401910250",
+  "home": "Portland Trail Blazers",
+  "away": "Boston Celtics",
   "done": false,
   "neutral": false,
   "hs": null,
